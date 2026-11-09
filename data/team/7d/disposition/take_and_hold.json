@@ -1,783 +1,421 @@
 {
   "disposition": "Take and Hold",
   "slug": "take_and_hold",
-  "lists": 254,
-  "games": 1471,
-  "win_rate": 51.7,
-  "avg_vp": 10.3,
-  "x0_pct": 7.1,
-  "x1_pct": 13.0,
+  "lists": 93,
+  "games": 456,
+  "win_rate": 57.9,
+  "avg_vp": 10.8,
+  "x0_pct": 17.2,
+  "x1_pct": 16.1,
   "factions": [
     {
       "faction": "Adeptus Custodes",
-      "lists": 58,
-      "games": 341,
-      "win_rate": 58.1,
-      "x0_pct": 12.1,
-      "play_rate": 22.8
-    },
-    {
-      "faction": "Orks",
-      "lists": 30,
-      "games": 174,
-      "win_rate": 55.2,
-      "x0_pct": 3.3,
-      "play_rate": 11.8
+      "lists": 22,
+      "games": 110,
+      "win_rate": 51.4,
+      "x0_pct": 4.5,
+      "play_rate": 23.7
     },
     {
       "faction": "Space Marines (Astartes)",
-      "lists": 26,
-      "games": 146,
-      "win_rate": 64.0,
-      "x0_pct": 15.4,
-      "play_rate": 10.2
-    },
-    {
-      "faction": "Tyranids",
-      "lists": 22,
-      "games": 128,
-      "win_rate": 44.5,
-      "x0_pct": 13.6,
-      "play_rate": 8.7
-    },
-    {
-      "faction": "Death Guard",
-      "lists": 18,
-      "games": 106,
-      "win_rate": 43.9,
-      "x0_pct": 0.0,
-      "play_rate": 7.1
+      "lists": 12,
+      "games": 60,
+      "win_rate": 74.2,
+      "x0_pct": 50.0,
+      "play_rate": 12.9
     },
     {
       "faction": "Dark Angels",
-      "lists": 15,
-      "games": 89,
-      "win_rate": 49.4,
-      "x0_pct": 0.0,
-      "play_rate": 5.9
+      "lists": 8,
+      "games": 39,
+      "win_rate": 64.1,
+      "x0_pct": 12.5,
+      "play_rate": 8.6
     },
     {
-      "faction": "Necrons",
-      "lists": 13,
-      "games": 76,
-      "win_rate": 28.3,
-      "x0_pct": 0.0,
-      "play_rate": 5.1
+      "faction": "Orks",
+      "lists": 8,
+      "games": 40,
+      "win_rate": 57.5,
+      "x0_pct": 37.5,
+      "play_rate": 8.6
     },
     {
-      "faction": "Space Wolves",
-      "lists": 12,
-      "games": 69,
-      "win_rate": 45.7,
+      "faction": "Tyranids",
+      "lists": 6,
+      "games": 29,
+      "win_rate": 51.7,
       "x0_pct": 0.0,
-      "play_rate": 4.7
+      "play_rate": 6.5
     },
     {
       "faction": "Adeptus Mechanicus",
-      "lists": 11,
-      "games": 59,
-      "win_rate": 68.6,
-      "x0_pct": 9.1,
+      "lists": 5,
+      "games": 25,
+      "win_rate": 90.0,
+      "x0_pct": 40.0,
+      "play_rate": 5.4
+    },
+    {
+      "faction": "Space Wolves",
+      "lists": 5,
+      "games": 23,
+      "win_rate": 34.8,
+      "x0_pct": 0.0,
+      "play_rate": 5.4
+    },
+    {
+      "faction": "Necrons",
+      "lists": 4,
+      "games": 20,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "play_rate": 4.3
+    },
+    {
+      "faction": "World Eaters",
+      "lists": 4,
+      "games": 20,
+      "win_rate": 52.5,
+      "x0_pct": 0.0,
+      "play_rate": 4.3
+    },
+    {
+      "faction": "Death Guard",
+      "lists": 4,
+      "games": 16,
+      "win_rate": 37.5,
+      "x0_pct": 0.0,
       "play_rate": 4.3
     },
     {
       "faction": "Grey Knights",
-      "lists": 7,
-      "games": 40,
-      "win_rate": 76.2,
-      "x0_pct": 28.6,
-      "play_rate": 2.8
-    },
-    {
-      "faction": "Blood Angels",
-      "lists": 7,
-      "games": 41,
-      "win_rate": 53.7,
-      "x0_pct": 0.0,
-      "play_rate": 2.8
+      "lists": 3,
+      "games": 14,
+      "win_rate": 78.6,
+      "x0_pct": 33.3,
+      "play_rate": 3.2
     },
     {
       "faction": "Chaos Daemons",
-      "lists": 7,
-      "games": 41,
-      "win_rate": 47.6,
+      "lists": 2,
+      "games": 10,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
-      "play_rate": 2.8
-    },
-    {
-      "faction": "Chaos Space Marines",
-      "lists": 5,
-      "games": 27,
-      "win_rate": 40.7,
-      "x0_pct": 0.0,
-      "play_rate": 2.0
-    },
-    {
-      "faction": "Aeldari",
-      "lists": 4,
-      "games": 24,
-      "win_rate": 54.2,
-      "x0_pct": 0.0,
-      "play_rate": 1.6
-    },
-    {
-      "faction": "Astra Militarum",
-      "lists": 4,
-      "games": 24,
-      "win_rate": 33.3,
-      "x0_pct": 0.0,
-      "play_rate": 1.6
-    },
-    {
-      "faction": "World Eaters",
-      "lists": 3,
-      "games": 18,
-      "win_rate": 27.8,
-      "x0_pct": 0.0,
-      "play_rate": 1.2
-    },
-    {
-      "faction": "Black Templars",
-      "lists": 3,
-      "games": 18,
-      "win_rate": 41.7,
-      "x0_pct": 0.0,
-      "play_rate": 1.2
-    },
-    {
-      "faction": "Imperial Knights",
-      "lists": 3,
-      "games": 17,
-      "win_rate": 44.1,
-      "x0_pct": 0.0,
-      "play_rate": 1.2
+      "play_rate": 2.2
     },
     {
       "faction": "Leagues of Votann",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
+      "lists": 2,
+      "games": 10,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
-      "play_rate": 0.4
+      "play_rate": 2.2
     },
     {
-      "faction": "Genestealer Cults",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0,
-      "play_rate": 0.4
+      "faction": "Astra Militarum",
+      "lists": 2,
+      "games": 10,
+      "win_rate": 55.0,
+      "x0_pct": 50.0,
+      "play_rate": 2.2
     },
     {
-      "faction": "Thousand Sons",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 0.0,
-      "x0_pct": 0.0,
-      "play_rate": 0.4
-    },
-    {
-      "faction": "T'au Empire",
-      "lists": 1,
-      "games": 5,
+      "faction": "Blood Angels",
+      "lists": 2,
+      "games": 10,
       "win_rate": 60.0,
       "x0_pct": 0.0,
-      "play_rate": 0.4
+      "play_rate": 2.2
     },
     {
-      "faction": "Chaos Knights",
+      "faction": "Chaos Space Marines",
       "lists": 1,
       "games": 5,
-      "win_rate": 30.0,
+      "win_rate": 90.0,
       "x0_pct": 0.0,
-      "play_rate": 0.4
+      "play_rate": 1.1
     },
     {
       "faction": "Adepta Sororitas",
       "lists": 1,
       "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0,
+      "play_rate": 1.1
+    },
+    {
+      "faction": "Black Templars",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "play_rate": 1.1
+    },
+    {
+      "faction": "Aeldari",
+      "lists": 1,
+      "games": 5,
       "win_rate": 20.0,
       "x0_pct": 0.0,
-      "play_rate": 0.4
+      "play_rate": 1.1
     }
   ],
   "detachments": [
     {
-      "base_archetype": "Death Guard \u2014 Virulent Vectorium",
-      "lists": 16,
-      "games": 94,
-      "win_rate": 46.8,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Tyranids \u2014 Invasion Fleet",
-      "lists": 11,
-      "games": 65,
-      "win_rate": 47.7,
-      "x0_pct": 27.3
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Deathwatch Support + Terminator Storm Force",
-      "lists": 10,
-      "games": 56,
-      "win_rate": 71.4,
-      "x0_pct": 20.0
-    },
-    {
-      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Eradication Cohort",
-      "lists": 9,
-      "games": 47,
-      "win_rate": 64.9,
-      "x0_pct": 11.1
-    },
-    {
       "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Lions Of The Emperor + Might Of The Moritoi",
-      "lists": 8,
-      "games": 48,
-      "win_rate": 66.7,
+      "lists": 5,
+      "games": 25,
+      "win_rate": 56.0,
       "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Necrons \u2014 Awakened Dynasty",
-      "lists": 8,
-      "games": 46,
-      "win_rate": 16.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Grey Knights \u2014 Warpbane Task Force",
-      "lists": 7,
-      "games": 40,
-      "win_rate": 76.2,
-      "x0_pct": 28.6
-    },
-    {
-      "base_archetype": "Tyranids \u2014 Assimilation Swarm + Talons Of The Norn Queen",
-      "lists": 7,
-      "games": 39,
-      "win_rate": 35.9,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Lions Of The Emperor + and Might of the Moritoi",
-      "lists": 6,
-      "games": 34,
-      "win_rate": 72.1,
-      "x0_pct": 16.7
     },
     {
       "base_archetype": "Dark Angels \u2014 Assault Brethren + Wrath Of The Rock",
-      "lists": 6,
-      "games": 36,
-      "win_rate": 40.3,
+      "lists": 5,
+      "games": 25,
+      "win_rate": 68.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Deathwatch Support + and Terminator Storm Force",
-      "lists": 4,
-      "games": 23,
-      "win_rate": 73.9,
-      "x0_pct": 25.0
+      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Deathwatch Support + Terminator Storm Force",
+      "lists": 5,
+      "games": 25,
+      "win_rate": 88.0,
+      "x0_pct": 80.0
     },
     {
-      "base_archetype": "Chaos Daemons \u2014 Daemonic Incursion",
+      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Lions Of The Emperor + and Might of the Moritoi",
       "lists": 4,
-      "games": 24,
-      "win_rate": 45.8,
+      "games": 20,
+      "win_rate": 65.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Orks \u2014 War Horde",
+      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Eradication Cohort",
       "lists": 4,
-      "games": 22,
-      "win_rate": 56.8,
+      "games": 20,
+      "win_rate": 92.5,
+      "x0_pct": 50.0
+    },
+    {
+      "base_archetype": "Tyranids \u2014 Assimilation Swarm + Talons Of The Norn Queen",
+      "lists": 4,
+      "games": 19,
+      "win_rate": 52.6,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Death Guard \u2014 Virulent Vectorium",
+      "lists": 4,
+      "games": 16,
+      "win_rate": 37.5,
       "x0_pct": 0.0
     },
     {
       "base_archetype": "Adeptus Custodes \u2014 Lions Of The Emperor + Might Of The Moritoi + Solar Watch",
       "lists": 3,
-      "games": 17,
-      "win_rate": 82.4,
-      "x0_pct": 66.7
+      "games": 15,
+      "win_rate": 60.0,
+      "x0_pct": 33.3
     },
     {
-      "base_archetype": "Dark Angels \u2014 Inner Circle Task Force + Wrath Of The Rock",
+      "base_archetype": "Grey Knights \u2014 Warpbane Task Force",
       "lists": 3,
-      "games": 18,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
+      "games": 14,
+      "win_rate": 78.6,
+      "x0_pct": 33.3
     },
     {
-      "base_archetype": "Space Wolves \u2014 Assault Brethren + Saga Of The Beastslayer + Stormlance Task Force",
+      "base_archetype": "World Eaters \u2014 Berzerker Warband + Butchers Of Khorne",
       "lists": 3,
-      "games": 16,
-      "win_rate": 81.2,
+      "games": 15,
+      "win_rate": 43.3,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Imperial Knights \u2014 Questoris Companions",
-      "lists": 3,
-      "games": 17,
-      "win_rate": 44.1,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Gravis Siege Force + Terminator Storm Force",
-      "lists": 3,
-      "games": 16,
-      "win_rate": 31.2,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Brute Bosses + Bully Boyz + Green Tide",
+      "base_archetype": "Necrons \u2014 Canoptek Court + Hand Of The Dynasty",
       "lists": 2,
-      "games": 11,
-      "win_rate": 72.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Dark Angels \u2014 Assault Brethren + Inner Circle Task Force + Terminator Storm Force",
-      "lists": 2,
-      "games": 12,
-      "win_rate": 70.8,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Auric Champions + Might Of The Moritoi + Solar Watch",
-      "lists": 2,
-      "games": 12,
-      "win_rate": 58.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Honoured Companions + Might Of The Moritoi",
-      "lists": 2,
-      "games": 12,
-      "win_rate": 54.2,
+      "games": 10,
+      "win_rate": 40.0,
       "x0_pct": 0.0
     },
     {
       "base_archetype": "Space Wolves \u2014 Assault Brethren + Saga Of The Great Wolf",
       "lists": 2,
-      "games": 12,
-      "win_rate": 41.7,
+      "games": 10,
+      "win_rate": 30.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adeptus Custodes \u2014 Dread Host + Lions Of The Emperor + Might Of The Moritoi",
+      "base_archetype": "Adeptus Custodes \u2014 Aquilan Shield + Lions Of The Emperor + Might Of The Moritoi",
       "lists": 2,
-      "games": 11,
-      "win_rate": 40.9,
+      "games": 10,
+      "win_rate": 20.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Tacticus Attack Force + Terminator Storm Force",
+      "base_archetype": "Necrons \u2014 Awakened Dynasty",
       "lists": 2,
-      "games": 11,
+      "games": 10,
+      "win_rate": 40.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Deathwatch Support + and Terminator Storm Force",
+      "lists": 2,
+      "games": 10,
       "win_rate": 50.0,
       "x0_pct": 0.0
     },
     {
+      "base_archetype": "Blood Angels \u2014 Assault Brethren + Ironclad Champions + Tacticus Attack Force",
+      "lists": 2,
+      "games": 10,
+      "win_rate": 60.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Space Marines (Astartes) \u2014 Ceramite Sentinels + Terminator Storm Force",
+      "lists": 2,
+      "games": 10,
+      "win_rate": 80.0,
+      "x0_pct": 50.0
+    },
+    {
+      "base_archetype": "Orks \u2014 War Horde",
+      "lists": 2,
+      "games": 10,
+      "win_rate": 10.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Tyranids \u2014 No Detachment",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 60.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Orks \u2014 Blitz Brigade + Bully Boyz + and Wreckas",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
+      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Lords Of The Forge",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 80.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Chaos Daemons \u2014 Daemonic Incursion",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 60.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Space Marines (Astartes) \u2014 Devastator Brethren + Gravis Siege Force + and Ironstorm Spearhead",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 50.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Leagues of Votann \u2014 Hearthguard Covenant + Mercenary Oathband",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 20.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Astra Militarum \u2014 Abhuman Auxiliaries",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
       "base_archetype": "Chaos Space Marines \u2014 Cabal Of Chaos + Veterans Of The Long War",
-      "lists": 2,
-      "games": 11,
-      "win_rate": 45.5,
+      "lists": 1,
+      "games": 5,
+      "win_rate": 90.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adeptus Custodes \u2014 Dread Host + Honoured Companions + and Lions of the Emperor",
-      "lists": 2,
-      "games": 12,
-      "win_rate": 16.7,
+      "base_archetype": "World Eaters \u2014 Berzerker Warband",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 80.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adeptus Custodes \u2014 Auric Champions + Might Of The Moritoi + and Solar Watch",
+      "base_archetype": "Dark Angels \u2014 Assault Brethren + Deathwatch Support + and Terminator Storm Force",
       "lists": 1,
-      "games": 6,
-      "win_rate": 100.0,
-      "x0_pct": 100.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Deathwatch Support + Gravis Siege Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 100.0,
-      "x0_pct": 100.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Honoured Companions + and Might of the Moritoi",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 100.0,
-      "x0_pct": 100.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Dread Host + Lions Of The Emperor + and Might of the Moritoi",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 100.0,
-      "x0_pct": 100.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Phobos Shadow Force + Terminator Storm Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 91.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Honoured Companions + Lions Of The Emperor + and Solar Watch",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Blood Angels \u2014 Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 60.0,
       "x0_pct": 0.0
     },
     {
       "base_archetype": "Chaos Daemons \u2014 Plague Legion + Warptide",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 60.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Skitarii Hunter Cohort",
+      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Honoured Companions + and Might of the Moritoi",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 60.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Orks \u2014 Bully Boyz + Da Big Hunt + Green Tide",
+      "base_archetype": "Space Wolves \u2014 Assault Brethren + Saga Of The Beastslayer + and Terminator Storm Force",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 20.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Blood Angels \u2014 Assault Brethren + Stormlance Task Force + Tacticus Attack Force",
+      "base_archetype": "Adepta Sororitas \u2014 Bringers Of Flame + Sacred Champions",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
+      "base_archetype": "Adeptus Custodes \u2014 Lions Of The Emperor + Might Of The Moritoi + and Solar Watch",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 80.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Orks \u2014 Bully Boyz + Green Tide + Runt Swarm",
+      "base_archetype": "Black Templars \u2014 Assault Brethren + Vow-sworn Crusaders",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 80.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Necrons \u2014 Hand Of The Dynasty + Hypercrypt Legion",
+      "base_archetype": "Orks \u2014 Brute Bosses + Green Tide + Taktikal Brigade",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
+      "games": 5,
+      "win_rate": 60.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Blood Angels \u2014 Assault Brethren + Ironclad Champions + and Terminator Storm Force",
+      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Gravis Linebreaker Force + and Terminator Storm Force",
       "lists": 1,
-      "games": 6,
-      "win_rate": 83.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Bully Boyz + and Runt Swarm",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 75.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Auric Champions + Solar Watch + and Might of the Moritoi",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Dread Mob + Wreckas",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Ceramite Sentinels + Terminator Storm Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Wolves \u2014 Assault Brethren + Champions Of Fenris + and Stormlance Task Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Dread Mob + Runt Swarm",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Auric Champions + Honoured Companions + Solar Watch",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 66.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "World Eaters \u2014 Goretrack Onslaught + Vessels Of Wrath",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironclad Champions + and Terminator Storm Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
+      "games": 5,
+      "win_rate": 40.0,
       "x0_pct": 0.0
     },
     {
       "base_archetype": "Tyranids \u2014 Synaptic Nexus + Talons Of The Norn Queen",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Bully Boyz + Dread Mob + Green Tide",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Honoured Companions + Might Of The Moritoi + Shadowkeepers",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Chaos Space Marines \u2014 Creations of Bile",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Green Tide + Taktikal Brigade + Wreckas",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 41.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Da Big Hunt + Dread Mob + Green Tide",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 41.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Death Guard \u2014 Champions Of Contagion + Paragons Of Putrescence",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 41.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Bully Boyz + Green Tide + Wreckas",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Wolves \u2014 Assault Brethren + Saga Of The Beastslayer + and Stormlance Task Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Blood Angels \u2014 Assault Brethren + Ironclad Champions + Terminator Storm Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Astra Militarum \u2014 Abhuman Auxiliaries + Combined Arms",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Green Tide + and Taktikal Brigade",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Wolves \u2014 Saga of the Beastslayer",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Leagues of Votann \u2014 Armoured Trailblazers + Brandfast Oathband",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Ironstorm Spearhead + Tacticus Attack Force",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Honoured Companions + Lions Of The Emperor + Shadowkeepers",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Shoota Boyz + and Wreckas",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Emissaries Imperatus + Honoured Companions + and Lions of the Emperor",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 33.3,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Necrons \u2014 Cursed Legion + Hand Of The Dynasty",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Lions of the Emperor",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "World Eaters \u2014 Butchers Of Khorne + Khorne Daemonkin",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Wolves \u2014 Champions Of Fenris + Saga Of The Great Wolf",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Aeldari \u2014 Path Of The Outcast + Spirit Conclave",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Astra Militarum \u2014 Abhuman Auxiliaries + Hammer Of The Emperor",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 16.7,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Thousand Sons \u2014 Hexwarp Thrallband",
-      "lists": 1,
-      "games": 6,
-      "win_rate": 0.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "T'au Empire \u2014 Mont'ka",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 60.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Bully Boyz + Green Tide + Shoota Boyz",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 60.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Lions Of The Emperor + Solar Watch + and Might of the Moritoi",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 60.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Adeptus Custodes \u2014 Grav-Assault Force + Honoured Companions + Solar Watch",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 50.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Chaos Space Marines \u2014 Creations Of Bile",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 40.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Dark Angels \u2014 Assault Brethren + Deathwatch Support + Inner Circle Task Force",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 40.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Chaos Daemons \u2014 Lords Of The Warp + Shadow Legion",
       "lists": 1,
       "games": 5,
       "win_rate": 40.0,
@@ -787,218 +425,274 @@
       "base_archetype": "Space Wolves \u2014 Saga Of The Great Wolf + Terminator Storm Force",
       "lists": 1,
       "games": 5,
+      "win_rate": 20.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Adeptus Custodes \u2014 Auric Champions + Might Of The Moritoi + Solar Watch",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 20.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Astra Militarum \u2014 Armoured Infantry + Designation Force",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 10.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Adeptus Custodes \u2014 Emperor's Chosen + Honoured Companions + and Lions of the Emperor",
+      "lists": 1,
+      "games": 5,
       "win_rate": 0.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Space Marines (Astartes) \u2014 Ceramite Sentinels + Devastator Brethren",
+      "base_archetype": "Orks \u2014 Blitz Brigade + Brute Bosses + Bully Boyz",
       "lists": 1,
       "games": 5,
-      "win_rate": 90.0,
-      "x0_pct": 0.0
+      "win_rate": 100.0,
+      "x0_pct": 100.0
     },
     {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Bully Boyz + Green Tide",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 60.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Orks \u2014 Blitz Brigade + Shoota Boyz + Wreckas",
+      "base_archetype": "Adeptus Custodes \u2014 Dread Host + Honoured Companions + Lions Of The Emperor",
       "lists": 1,
       "games": 5,
       "win_rate": 60.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adeptus Custodes \u2014 Emissaries Imperatus + Lions Of The Emperor + and Might of the Moritoi",
+      "base_archetype": "Adeptus Custodes \u2014 No Detachment",
       "lists": 1,
       "games": 5,
       "win_rate": 50.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Blood Angels \u2014 Assault Brethren + Ironclad Champions + Tacticus Attack Force",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 30.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Chaos Knights \u2014 Lords of Dread",
-      "lists": 1,
-      "games": 5,
-      "win_rate": 30.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Chaos Space Marines \u2014 Cabal Of Chaos + Fellhammer Siege-Host",
+      "base_archetype": "Leagues of Votann \u2014 No Detachment",
       "lists": 1,
       "games": 5,
       "win_rate": 20.0,
       "x0_pct": 0.0
     },
     {
-      "base_archetype": "Adepta Sororitas \u2014 Hallowed Martyrs",
+      "base_archetype": "Dark Angels \u2014 No Detachment",
       "lists": 1,
-      "games": 5,
-      "win_rate": 20.0,
-      "x0_pct": 0.0
-    },
-    {
-      "base_archetype": "Space Marines (Astartes) \u2014 Spearpoint Task Force + Tacticus Attack Force",
-      "lists": 1,
-      "games": 5,
+      "games": 4,
       "win_rate": 0.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Orks \u2014 Blitz Brigade + Green Tide + Runt Swarm",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
+      "base_archetype": "Dark Angels \u2014 Stormlance Task Force + Wrath Of The Rock",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
+      "base_archetype": "Space Marines (Astartes) \u2014 Assault Brethren + Ironclad Champions + Stormlance Task Force",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 100.0,
+      "x0_pct": 100.0
+    },
+    {
+      "base_archetype": "Adeptus Custodes \u2014 Dread Host + Lions Of The Emperor + Might Of The Moritoi",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 60.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Space Wolves \u2014 Assault Brethren + Saga Of The Beastslayer + Stormlance Task Force",
+      "lists": 1,
+      "games": 3,
+      "win_rate": 100.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Orks \u2014 Bully Boyz + Green Tide + Runt Swarm",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 40.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Adeptus Custodes \u2014 Might Of The Moritoi",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 40.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Orks \u2014 Brute Bosses + Bully Boyz + Green Tide",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 40.0,
+      "x0_pct": 0.0
+    },
+    {
+      "base_archetype": "Aeldari \u2014 Armoured Warhost + Spirit Conclave",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 20.0,
       "x0_pct": 0.0
     }
   ],
   "matchups": [
     {
       "opponent": "Disruption",
-      "wins": 124,
-      "games": 239,
-      "win_rate": 52.1
+      "wins": 48,
+      "games": 87,
+      "win_rate": 55.2
     },
     {
       "opponent": "Priority Assets",
-      "wins": 156,
-      "games": 289,
-      "win_rate": 54.0
+      "wins": 58,
+      "games": 93,
+      "win_rate": 62.9
     },
     {
       "opponent": "Purge the Foe",
-      "wins": 151,
-      "games": 285,
-      "win_rate": 53.0
+      "wins": 57,
+      "games": 96,
+      "win_rate": 59.4
     },
     {
       "opponent": "Reconnaissance",
-      "wins": 143,
-      "games": 286,
-      "win_rate": 50.2
+      "wins": 59,
+      "games": 103,
+      "win_rate": 57.8
     }
   ],
   "top_players": [
     {
-      "player_name": "Alvaro Perez",
+      "player_name": "Calvin Samples",
       "faction": "Space Marines (Astartes)",
       "detachment": "Assault Brethren + Deathwatch Support + Terminator Storm Force",
-      "list_url": "https://www.bestcoastpairings.com/list/BkRiOWAuAe6A",
+      "list_url": "https://www.bestcoastpairings.com/list/rZrTPFGm8M9N",
       "source": "bcp",
-      "wins": 6,
+      "wins": 5,
       "losses": 0,
       "draws": 0,
-      "games": 6,
+      "games": 5,
       "win_rate": 100.0
     },
     {
-      "player_name": "Jul Champion",
+      "player_name": "Alex Brudnicki",
+      "faction": "Orks",
+      "detachment": "Blitz Brigade + Bully Boyz + and Wreckas",
+      "list_url": "https://www.bestcoastpairings.com/list/2O3hsbu4CHtV",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Preston Southan",
+      "faction": "Adeptus Mechanicus",
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "list_url": "https://www.bestcoastpairings.com/list/oacAYJDK8YD1",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Thomas Byrd",
       "faction": "Space Marines (Astartes)",
-      "detachment": "Assault Brethren + Deathwatch Support + and Terminator Storm Force",
-      "list_url": "https://www.bestcoastpairings.com/list/E2B6Zm4BVx7d",
+      "detachment": "Assault Brethren + Deathwatch Support + Terminator Storm Force",
+      "list_url": "https://www.bestcoastpairings.com/list/PUdDAbFQh79q",
       "source": "bcp",
-      "wins": 6,
+      "wins": 5,
       "losses": 0,
       "draws": 0,
-      "games": 6,
+      "games": 5,
       "win_rate": 100.0
     },
     {
-      "player_name": "Lewis Aepda",
-      "faction": "Adeptus Custodes",
-      "detachment": "",
-      "list_url": "https://www.bestcoastpairings.com/list/glbky24xMfeI",
+      "player_name": "Jeremy Graham",
+      "faction": "Astra Militarum",
+      "detachment": "Abhuman Auxiliaries",
+      "list_url": "https://www.bestcoastpairings.com/list/NsEf3JhW33ou",
       "source": "bcp",
-      "wins": 6,
+      "wins": 5,
       "losses": 0,
       "draws": 0,
-      "games": 6,
+      "games": 5,
       "win_rate": 100.0
     },
     {
-      "player_name": "Jose DRAKST",
-      "faction": "Adeptus Custodes",
-      "detachment": "Auric Champions + Might Of The Moritoi + and Solar Watch",
-      "list_url": "https://www.bestcoastpairings.com/list/di4YIvLS5z9k",
+      "player_name": "Sam Lonbaken",
+      "faction": "Adepta Sororitas",
+      "detachment": "Bringers Of Flame + Sacred Champions",
+      "list_url": "https://www.bestcoastpairings.com/list/mMbOf1yqb09z",
       "source": "bcp",
-      "wins": 6,
+      "wins": 5,
       "losses": 0,
       "draws": 0,
-      "games": 6,
+      "games": 5,
       "win_rate": 100.0
     },
     {
-      "player_name": "Arcuos - Pedro Delgado",
-      "faction": "Space Marines (Astartes)",
-      "detachment": "Assault Brethren + Deathwatch Support + Gravis Siege Force",
-      "list_url": "https://www.bestcoastpairings.com/list/NuA8IlloXi9o",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Guillermo L\u00f3pez",
-      "faction": "Grey Knights",
-      "detachment": "Warpbane Task Force",
-      "list_url": "https://www.bestcoastpairings.com/list/1l6Y1rQNXWsv",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Raul Luars Perez",
-      "faction": "Adeptus Custodes",
-      "detachment": "Emperor's Chosen + Honoured Companions + and Might of the Moritoi",
-      "list_url": "https://www.bestcoastpairings.com/list/M16ibXC8uQ7W",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Rub\u00e9n Cort\u00e9s",
-      "faction": "Tyranids",
-      "detachment": "Invasion Fleet",
-      "list_url": "https://www.bestcoastpairings.com/list/QU55lhjySa8g",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Teslacoil Pascual",
-      "faction": "Tyranids",
-      "detachment": "Invasion Fleet",
-      "list_url": "https://www.bestcoastpairings.com/list/UPDDE4BRdIC4",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Grimor La mother\ud83e\uddad",
+      "player_name": "Morgan  Timpy",
       "faction": "Adeptus Custodes",
       "detachment": "Lions Of The Emperor + Might Of The Moritoi + Solar Watch",
-      "list_url": "https://www.bestcoastpairings.com/list/T7zK3aGX0wjW",
+      "list_url": "https://www.bestcoastpairings.com/list/zN7El9s84LQ4",
       "source": "bcp",
-      "wins": 6,
+      "wins": 5,
       "losses": 0,
       "draws": 0,
-      "games": 6,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Samuele Del Borrello",
+      "faction": "Orks",
+      "detachment": "Blitz Brigade + Brute Bosses + Bully Boyz",
+      "list_url": "https://www.bestcoastpairings.com/list/nuqurcuDGHih",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Gabriele Morvillo",
+      "faction": "Space Marines (Astartes)",
+      "detachment": "Assault Brethren + Deathwatch Support + Terminator Storm Force",
+      "list_url": "https://www.bestcoastpairings.com/list/NfdWGuvps4Zj",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Edmund Dymott",
+      "faction": "Orks",
+      "detachment": "Blitz Brigade + Green Tide + Runt Swarm",
+      "list_url": "https://www.bestcoastpairings.com/list/NfvqWYmmKfKg",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
       "win_rate": 100.0
     }
   ]
