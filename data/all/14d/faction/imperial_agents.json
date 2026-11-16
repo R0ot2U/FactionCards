@@ -1,71 +1,126 @@
 {
   "faction": "Imperial Agents",
   "slug": "imperial_agents",
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "window_days": 14,
   "event_type": "all",
-  "lists": 3,
-  "games": 14,
-  "play_rate": 0.1,
-  "win_rate": 35.7,
-  "trend_delta": -8.2,
+  "lists": 7,
+  "games": 35,
+  "play_rate": 0.2,
+  "win_rate": 37.1,
+  "trend_delta": 2.1,
   "top_detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
-  "ci_lower": 16.3,
+  "ci_lower": 23.2,
   "meta_health": "strongly_under",
   "x0_pct": 0.0,
-  "x1_pct": 0.0,
+  "x1_pct": 14.3,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 0.0,
-    "games": 7
+    "win_rate": 27.8,
+    "games": 18
   },
   "second_turn": {
-    "win_rate": 71.4,
-    "games": 7
+    "win_rate": 47.1,
+    "games": 17
   },
   "detachments": [
     {
       "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
       "base_archetype": "Imperial Agents \u2014 Imperialis Fleet + Veiled Blade Elimination Force",
       "lists": 3,
-      "games": 14,
-      "play_rate": 100.0,
-      "win_rate": 35.7,
+      "games": 15,
+      "play_rate": 42.9,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "x1_pct": 33.3,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 20.0,
+        "games": 10
+      },
+      "second_turn": {
+        "win_rate": 80.0,
+        "games": 5
+      }
+    },
+    {
+      "detachment": "Ordo Hereticus + Purgation Force + Veiled Blade Elimination Force",
+      "base_archetype": "Imperial Agents \u2014 Ordo Hereticus + Purgation Force + Veiled Blade Elimination Force",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 14.3,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 7
+        "win_rate": 33.3,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 71.4,
-        "games": 7
+        "win_rate": 0.0,
+        "games": 2
+      }
+    },
+    {
+      "detachment": "Imperialis Fleet",
+      "base_archetype": "Imperial Agents \u2014 Imperialis Fleet",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 14.3,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": null,
+        "games": 0
+      },
+      "second_turn": {
+        "win_rate": 20.0,
+        "games": 5
       }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 2,
-      "play_rate": 66.7,
+      "lists": 3,
+      "play_rate": 42.9,
       "win_rate": 33.3,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 9.0,
+      "x1_pct": 33.3,
+      "games": 15.0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 4
+        "win_rate": 28.6,
+        "games": 7
       },
       "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 37.5,
+        "games": 8
+      }
+    },
+    {
+      "disposition": "Take and Hold",
+      "lists": 1,
+      "play_rate": 14.3,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 2
       }
     },
     {
       "disposition": "Disruption",
       "lists": 1,
-      "play_rate": 33.3,
+      "play_rate": 14.3,
       "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
@@ -78,11 +133,100 @@
         "win_rate": 100.0,
         "games": 2
       }
+    },
+    {
+      "disposition": "Priority Assets",
+      "lists": 1,
+      "play_rate": 14.3,
+      "win_rate": 60.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      }
+    },
+    {
+      "disposition": "Purge the Foe",
+      "lists": 1,
+      "play_rate": 14.3,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
     }
   ],
   "disposition_matchups": [],
-  "disposition_cross": [],
+  "disposition_cross": [
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Purge the Foe",
+      "games": 5,
+      "wins": 0,
+      "win_rate": 0.0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 2
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Priority Assets",
+      "games": 5,
+      "wins": 3,
+      "win_rate": 60.0,
+      "first_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
+    }
+  ],
   "top_players": [
+    {
+      "player_name": "James Sadler",
+      "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/DXUMTb1qUowB",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "Andreas Thybo Christensen",
+      "detachment": "",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/bH36YghjBTWu",
+      "source": "bcp",
+      "wins": 3,
+      "losses": 2,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 60.0
+    },
     {
       "player_name": "Tim Fingerle",
       "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
@@ -96,48 +240,56 @@
       "win_rate": 40.0
     },
     {
-      "player_name": "H\u00e9ctor S\u00e1nchez",
-      "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/aEwxblipFoZh",
+      "player_name": "Dennis Mortensen",
+      "detachment": "",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/v49E7vl2e2ld",
       "source": "bcp",
       "wins": 2,
-      "losses": 4,
+      "losses": 3,
       "draws": 0,
-      "games": 6,
-      "win_rate": 33.3
+      "games": 5,
+      "win_rate": 40.0
     },
     {
-      "player_name": "Stephen Reeves",
-      "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/U5mAwa8zYCQE",
+      "player_name": "Michael Michaud",
+      "detachment": "Ordo Hereticus + Purgation Force + Veiled Blade Elimination Force",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/BGHQnFnaynqp",
       "source": "bcp",
       "wins": 1,
-      "losses": 2,
+      "losses": 4,
       "draws": 0,
-      "games": 3,
-      "win_rate": 33.3
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Si Bishop",
+      "detachment": "Imperialis Fleet",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/LRuKUFADTxQq",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "V\u00e1clav Stezka",
+      "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/VUleQxYsv38F",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
     }
   ],
   "matchups": [],
   "timeline": [
-    {
-      "week": "2026-W43",
-      "lists": 2,
-      "games": 9,
-      "win_rate": 33.3,
-      "total_lists": 1110,
-      "play_rate": 0.2,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    },
     {
       "week": "2026-W44",
       "lists": 1,
@@ -152,6 +304,22 @@
       "second_turn": {
         "win_rate": 100.0,
         "games": 2
+      }
+    },
+    {
+      "week": "2026-W45",
+      "lists": 6,
+      "games": 30,
+      "win_rate": 36.7,
+      "total_lists": 1910,
+      "play_rate": 0.3,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 15
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 15
       }
     }
   ]

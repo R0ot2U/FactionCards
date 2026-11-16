@@ -1,74 +1,93 @@
 {
   "faction": "Black Templars",
   "slug": "black_templars",
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "window_days": 7,
   "event_type": "team",
   "lists": 4,
   "games": 20,
-  "play_rate": 0.9,
-  "win_rate": 35.0,
-  "trend_delta": -21.4,
-  "top_detachment": "Assault Brethren + Vow-sworn Crusaders",
-  "ci_lower": 18.1,
+  "play_rate": 0.4,
+  "win_rate": 65.0,
+  "trend_delta": 30.0,
+  "top_detachment": "Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
+  "ci_lower": 43.3,
   "meta_health": "strongly_under",
-  "x0_pct": 0.0,
+  "x0_pct": 25.0,
   "x1_pct": 25.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 44.4,
-    "games": 9
+    "win_rate": 57.1,
+    "games": 7
   },
   "second_turn": {
-    "win_rate": 27.3,
-    "games": 11
+    "win_rate": 69.2,
+    "games": 13
   },
   "detachments": [
     {
-      "detachment": "Assault Brethren + Vow-sworn Crusaders",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Vow-sworn Crusaders",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 50.0,
-      "win_rate": 50.0,
-      "x0_pct": 0.0,
-      "x1_pct": 50.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 80.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 20.0,
-        "games": 5
-      }
-    },
-    {
-      "detachment": "Assault Brethren + Ironstorm Spearhead + Phobos Shadow Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironstorm Spearhead + Phobos Shadow Force",
+      "detachment": "Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
+      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
       "lists": 1,
       "games": 5,
       "play_rate": 25.0,
-      "win_rate": 40.0,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "x1_pct": 100.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 100.0,
+        "games": 1
+      },
+      "second_turn": {
+        "win_rate": 75.0,
+        "games": 4
+      }
+    },
+    {
+      "detachment": "Assault Brethren + Fist of the God-Emperor + Ironstorm Spearhead",
+      "base_archetype": "Black Templars \u2014 Assault Brethren + Fist of the God-Emperor + Ironstorm Spearhead",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 25.0,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
         "win_rate": 66.7,
         "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
       }
     },
     {
-      "detachment": "Fist of the God-Emperor + Marshal'S Household + Terminator Storm Force",
-      "base_archetype": "Black Templars \u2014 Fist of the God-Emperor + Marshal'S Household + Terminator Storm Force",
+      "detachment": "Devastator Brethren + Ironclad Champions + Ironstorm Spearhead",
+      "base_archetype": "Black Templars \u2014 Devastator Brethren + Ironclad Champions + Ironstorm Spearhead",
       "lists": 1,
       "games": 5,
       "play_rate": 25.0,
-      "win_rate": 0.0,
+      "win_rate": 100.0,
+      "x0_pct": 100.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 100.0,
+        "games": 1
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 4
+      }
+    },
+    {
+      "detachment": "Assault Brethren + Vow-sworn Crusaders",
+      "base_archetype": "Black Templars \u2014 Assault Brethren + Vow-sworn Crusaders",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 25.0,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
@@ -77,7 +96,7 @@
         "games": 2
       },
       "second_turn": {
-        "win_rate": 0.0,
+        "win_rate": 33.3,
         "games": 3
       }
     }
@@ -85,19 +104,19 @@
   "dispositions": [
     {
       "disposition": "Purge the Foe",
-      "lists": 1,
-      "play_rate": 25.0,
-      "win_rate": 20.0,
+      "lists": 2,
+      "play_rate": 50.0,
+      "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
-      "games": 5.0,
+      "games": 10.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "win_rate": 40.0,
+        "games": 5
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 3
+        "win_rate": 40.0,
+        "games": 5
       }
     },
     {
@@ -110,56 +129,67 @@
       "games": 5.0,
       "first_turn": {
         "win_rate": 100.0,
-        "games": 3
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      }
-    },
-    {
-      "disposition": "Disruption",
-      "lists": 1,
-      "play_rate": 25.0,
-      "win_rate": 40.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 5.0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
+        "win_rate": 75.0,
+        "games": 4
       }
     },
     {
       "disposition": "Priority Assets",
       "lists": 1,
       "play_rate": 25.0,
-      "win_rate": 0.0,
-      "x0_pct": 0.0,
+      "win_rate": 100.0,
+      "x0_pct": 100.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
+        "win_rate": 100.0,
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 3
+        "win_rate": 100.0,
+        "games": 4
       }
     }
   ],
   "disposition_matchups": [],
-  "disposition_cross": [],
+  "disposition_cross": [
+    {
+      "disposition": "Purge the Foe",
+      "opponent_disposition": "Disruption",
+      "games": 6,
+      "wins": 2,
+      "win_rate": 33.3,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 2
+      }
+    }
+  ],
   "top_players": [
     {
-      "player_name": "Hayden Kohr",
-      "detachment": "Assault Brethren + Vow-sworn Crusaders",
+      "player_name": "Alex Lomax",
+      "detachment": "Devastator Brethren + Ironclad Champions + Ironstorm Spearhead",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/mUlvEyHYknkD",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Marvin \u201cMorviumMarv\u201d Langner",
+      "detachment": "Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
       "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/qdcIVO3H2cYX",
+      "list_url": "https://www.bestcoastpairings.com/list/YAnmEQDCrH0F",
       "source": "bcp",
       "wins": 4,
       "losses": 1,
@@ -168,58 +198,46 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Aidan Cornwall",
-      "detachment": "Assault Brethren + Ironstorm Spearhead + Phobos Shadow Force",
-      "disposition": "Disruption",
-      "list_url": "https://www.bestcoastpairings.com/list/GwgyZ4DMAkFv",
+      "player_name": "Tom\u00e1\u0161 Jan\u010d\u00edk",
+      "detachment": "Assault Brethren + Fist of the God-Emperor + Ironstorm Spearhead",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/ohSH3rZhbjDJ",
       "source": "bcp",
-      "wins": 2,
-      "losses": 3,
+      "wins": 3,
+      "losses": 2,
       "draws": 0,
       "games": 5,
-      "win_rate": 40.0
+      "win_rate": 60.0
     },
     {
-      "player_name": "Jacob Shaffer",
+      "player_name": "Callum Bowden",
       "detachment": "Assault Brethren + Vow-sworn Crusaders",
       "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/wO3ffbI1BXLZ",
+      "list_url": "https://www.bestcoastpairings.com/list/Y5arKWAJyPaq",
       "source": "bcp",
       "wins": 1,
       "losses": 4,
       "draws": 0,
       "games": 5,
       "win_rate": 20.0
-    },
-    {
-      "player_name": "Aaron Alexander",
-      "detachment": "Fist of the God-Emperor + Marshal'S Household + Terminator Storm Force",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/tIHaG4gspWpA",
-      "source": "bcp",
-      "wins": 0,
-      "losses": 5,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 0.0
     }
   ],
   "matchups": [],
   "timeline": [
     {
-      "week": "2026-W44",
+      "week": "2026-W45",
       "lists": 4,
       "games": 20,
-      "win_rate": 35.0,
-      "total_lists": 456,
-      "play_rate": 0.9,
+      "win_rate": 65.0,
+      "total_lists": 1117,
+      "play_rate": 0.4,
       "first_turn": {
-        "win_rate": 44.4,
-        "games": 9
+        "win_rate": 57.1,
+        "games": 7
       },
       "second_turn": {
-        "win_rate": 27.3,
-        "games": 11
+        "win_rate": 69.2,
+        "games": 13
       }
     }
   ]

@@ -1,41 +1,60 @@
 {
   "faction": "Genestealer Cults",
   "slug": "genestealer_cults",
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "window_days": 7,
   "event_type": "team",
-  "lists": 2,
-  "games": 10,
-  "play_rate": 0.4,
-  "win_rate": 60.0,
-  "trend_delta": 5.2,
-  "top_detachment": "Biosanctic Broodsurge + Heroes Of The Uprising",
-  "ci_lower": 31.3,
+  "lists": 8,
+  "games": 40,
+  "play_rate": 0.7,
+  "win_rate": 37.5,
+  "trend_delta": -22.5,
+  "top_detachment": "Heroes Of The Uprising + Purestrain Broodswarm + and Xenocult Masses",
+  "ci_lower": 24.2,
   "meta_health": "strongly_under",
-  "x0_pct": 0.0,
-  "x1_pct": 50.0,
+  "x0_pct": 12.5,
+  "x1_pct": 12.5,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 60.0,
-    "games": 5
+    "win_rate": 38.1,
+    "games": 21
   },
   "second_turn": {
-    "win_rate": 60.0,
-    "games": 5
+    "win_rate": 36.8,
+    "games": 19
   },
   "detachments": [
     {
-      "detachment": "Biosanctic Broodsurge + Heroes Of The Uprising",
-      "base_archetype": "Genestealer Cults \u2014 Biosanctic Broodsurge + Heroes Of The Uprising",
+      "detachment": "Heroes Of The Uprising + Purestrain Broodswarm + and Xenocult Masses",
+      "base_archetype": "Genestealer Cults \u2014 Heroes Of The Uprising + Purestrain Broodswarm + and Xenocult Masses",
+      "lists": 2,
+      "games": 10,
+      "play_rate": 25.0,
+      "win_rate": 60.0,
+      "x0_pct": 50.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 80.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 5
+      }
+    },
+    {
+      "detachment": "Xenocreed Congregation + Xenocult Masses",
+      "base_archetype": "Genestealer Cults \u2014 Xenocreed Congregation + Xenocult Masses",
       "lists": 1,
       "games": 5,
-      "play_rate": 50.0,
-      "win_rate": 40.0,
+      "play_rate": 12.5,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 33.3,
+        "win_rate": 66.7,
         "games": 3
       },
       "second_turn": {
@@ -44,11 +63,49 @@
       }
     },
     {
-      "detachment": "Biosanctic Broodsurge + Purestrain Broodswarm",
-      "base_archetype": "Genestealer Cults \u2014 Biosanctic Broodsurge + Purestrain Broodswarm",
+      "detachment": "Heroes Of The Uprising + Purestrain Broodswarm + Xenocult Masses",
+      "base_archetype": "Genestealer Cults \u2014 Heroes Of The Uprising + Purestrain Broodswarm + Xenocult Masses",
       "lists": 1,
       "games": 5,
-      "play_rate": 50.0,
+      "play_rate": 12.5,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
+    },
+    {
+      "detachment": "Brood Brother Auxilia + Heroes Of The Uprising",
+      "base_archetype": "Genestealer Cults \u2014 Brood Brother Auxilia + Heroes Of The Uprising",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 12.5,
+      "win_rate": 0.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      }
+    },
+    {
+      "detachment": "Host Of Ascension",
+      "base_archetype": "Genestealer Cults \u2014 Host Of Ascension",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 12.5,
       "win_rate": 80.0,
       "x0_pct": 0.0,
       "x1_pct": 100.0,
@@ -59,22 +116,156 @@
       },
       "second_turn": {
         "win_rate": 66.7,
+        "games": 3
+      }
+    },
+    {
+      "detachment": "Heroes Of The Uprising + Outlander Claw",
+      "base_archetype": "Genestealer Cults \u2014 Heroes Of The Uprising + Outlander Claw",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 12.5,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 1
+      }
+    },
+    {
+      "detachment": "Biosanctic Broodsurge + Xenocult Masses",
+      "base_archetype": "Genestealer Cults \u2014 Biosanctic Broodsurge + Xenocult Masses",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 12.5,
+      "win_rate": 0.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 0.0,
         "games": 3
       }
     }
   ],
   "dispositions": [
     {
-      "disposition": "Disruption",
-      "lists": 1,
+      "disposition": "Reconnaissance",
+      "lists": 4,
       "play_rate": 50.0,
-      "win_rate": 40.0,
+      "win_rate": 50.0,
+      "x0_pct": 25.0,
+      "x1_pct": 25.0,
+      "games": 20.0,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 12
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 8
+      }
+    },
+    {
+      "disposition": "Disruption",
+      "lists": 3,
+      "play_rate": 37.5,
+      "win_rate": 13.3,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 15.0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 22.2,
+        "games": 9
+      }
+    },
+    {
+      "disposition": "Priority Assets",
+      "lists": 1,
+      "play_rate": 12.5,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
+    }
+  ],
+  "disposition_matchups": [
+    {
+      "opponent_disposition": "Take and Hold",
+      "games": 13,
+      "wins": 2,
+      "win_rate": 15.4,
+      "first_turn": {
         "win_rate": 33.3,
         "games": 3
+      },
+      "second_turn": {
+        "win_rate": 10.0,
+        "games": 10
+      }
+    },
+    {
+      "opponent_disposition": "Priority Assets",
+      "games": 12,
+      "wins": 4,
+      "win_rate": 33.3,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 9
+      },
+      "second_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      }
+    }
+  ],
+  "disposition_cross": [
+    {
+      "disposition": "Disruption",
+      "opponent_disposition": "Take and Hold",
+      "games": 9,
+      "wins": 1,
+      "win_rate": 11.1,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 14.3,
+        "games": 7
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Priority Assets",
+      "games": 7,
+      "wins": 3,
+      "win_rate": 42.9,
+      "first_turn": {
+        "win_rate": 40.0,
+        "games": 5
       },
       "second_turn": {
         "win_rate": 50.0,
@@ -82,31 +273,39 @@
       }
     },
     {
-      "disposition": "Priority Assets",
-      "lists": 1,
-      "play_rate": 50.0,
-      "win_rate": 80.0,
-      "x0_pct": 0.0,
-      "x1_pct": 100.0,
-      "games": 5.0,
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Disruption",
+      "games": 6,
+      "wins": 3,
+      "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 2
+        "win_rate": 40.0,
+        "games": 5
       },
       "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
+        "win_rate": 100.0,
+        "games": 1
       }
     }
   ],
-  "disposition_matchups": [],
-  "disposition_cross": [],
   "top_players": [
     {
-      "player_name": "Harry Wells",
-      "detachment": "Biosanctic Broodsurge + Purestrain Broodswarm",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/rnOrIna6VrPD",
+      "player_name": "Vlasta Dolejsek",
+      "detachment": "Heroes Of The Uprising + Purestrain Broodswarm + and Xenocult Masses",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/tksnsOAB2epi",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Sean McQuaid",
+      "detachment": "Host Of Ascension",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/WVFDSRKYgmby",
       "source": "bcp",
       "wins": 4,
       "losses": 1,
@@ -115,34 +314,109 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Jason Chu",
-      "detachment": "Biosanctic Broodsurge + Heroes Of The Uprising",
-      "disposition": "Disruption",
-      "list_url": "https://www.bestcoastpairings.com/list/rtVoH9JaBJy5",
+      "player_name": "Danny Petersen",
+      "detachment": "Xenocreed Congregation + Xenocult Masses",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/wQskwVvJUMeK",
       "source": "bcp",
-      "wins": 2,
-      "losses": 3,
+      "wins": 3,
+      "losses": 2,
       "draws": 0,
       "games": 5,
-      "win_rate": 40.0
+      "win_rate": 60.0
+    },
+    {
+      "player_name": "Christoffer Bagger",
+      "detachment": "Heroes Of The Uprising + Purestrain Broodswarm + Xenocult Masses",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/Ei0lLKZrru9a",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Laurence Cooper",
+      "detachment": "Heroes Of The Uprising + Outlander Claw",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/tcFdEKxWHceT",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Andy Mollison",
+      "detachment": "Heroes Of The Uprising + Purestrain Broodswarm + and Xenocult Masses",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/PoF0Z7YpyfDA",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Carson Holcomb",
+      "detachment": "Brood Brother Auxilia + Heroes Of The Uprising",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/8TqtW43g0rO6",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
+    },
+    {
+      "player_name": "Alfie Cox",
+      "detachment": "Biosanctic Broodsurge + Xenocult Masses",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/zAuNszEdyEpB",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
     }
   ],
-  "matchups": [],
-  "timeline": [
+  "matchups": [
     {
-      "week": "2026-W44",
-      "lists": 2,
-      "games": 10,
-      "win_rate": 60.0,
-      "total_lists": 456,
-      "play_rate": 0.4,
+      "opponent_faction": "Adeptus Custodes",
+      "games": 5,
+      "wins": 0,
+      "win_rate": 0.0,
       "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": null,
+        "games": 0
       },
       "second_turn": {
-        "win_rate": 60.0,
+        "win_rate": 0.0,
         "games": 5
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W45",
+      "lists": 8,
+      "games": 40,
+      "win_rate": 37.5,
+      "total_lists": 1117,
+      "play_rate": 0.7,
+      "first_turn": {
+        "win_rate": 38.1,
+        "games": 21
+      },
+      "second_turn": {
+        "win_rate": 36.8,
+        "games": 19
       }
     }
   ]

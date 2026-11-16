@@ -1,76 +1,95 @@
 {
   "faction": "Chaos Knights",
   "slug": "chaos_knights",
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "window_days": 14,
   "event_type": "all",
-  "lists": 63,
-  "games": 339,
-  "play_rate": 2.6,
-  "win_rate": 44.5,
-  "trend_delta": -3.1,
+  "lists": 62,
+  "games": 308,
+  "play_rate": 1.9,
+  "win_rate": 40.9,
+  "trend_delta": -1.0,
   "top_detachment": "Houndpack Lance + Hunting Warpack",
-  "ci_lower": 39.3,
+  "ci_lower": 35.6,
   "meta_health": "strongly_under",
   "x0_pct": 3.2,
-  "x1_pct": 9.5,
-  "tournament_wins": 0,
+  "x1_pct": 8.1,
+  "tournament_wins": 1,
   "first_turn": {
-    "win_rate": 48.8,
-    "games": 160
+    "win_rate": 41.1,
+    "games": 151
   },
   "second_turn": {
-    "win_rate": 41.2,
-    "games": 182
+    "win_rate": 40.6,
+    "games": 165
   },
   "detachments": [
     {
       "detachment": "Houndpack Lance + Hunting Warpack",
       "base_archetype": "Chaos Knights \u2014 Houndpack Lance + Hunting Warpack",
-      "lists": 25,
-      "games": 126,
-      "play_rate": 39.7,
-      "win_rate": 56.3,
-      "x0_pct": 8.0,
-      "x1_pct": 20.0,
+      "lists": 30,
+      "games": 141,
+      "play_rate": 48.4,
+      "win_rate": 47.5,
+      "x0_pct": 3.3,
+      "x1_pct": 13.3,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 53.6,
-        "games": 70
+        "win_rate": 44.2,
+        "games": 77
       },
       "second_turn": {
-        "win_rate": 56.8,
-        "games": 66
+        "win_rate": 48.6,
+        "games": 74
       }
     },
     {
       "detachment": "Infernal Lance",
       "base_archetype": "Chaos Knights \u2014 Infernal Lance",
-      "lists": 10,
-      "games": 59,
-      "play_rate": 15.9,
-      "win_rate": 32.2,
+      "lists": 8,
+      "games": 44,
+      "play_rate": 12.9,
+      "win_rate": 43.2,
+      "x0_pct": 12.5,
+      "x1_pct": 0.0,
+      "tournament_wins": 1,
+      "first_turn": {
+        "win_rate": 48.1,
+        "games": 27
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 15
+      }
+    },
+    {
+      "detachment": "Hunting Warpack + Traitoris Lance",
+      "base_archetype": "Chaos Knights \u2014 Hunting Warpack + Traitoris Lance",
+      "lists": 4,
+      "games": 20,
+      "play_rate": 6.5,
+      "win_rate": 15.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 37.5,
-        "games": 36
+        "win_rate": 20.0,
+        "games": 10
       },
       "second_turn": {
-        "win_rate": 26.2,
-        "games": 21
+        "win_rate": 10.0,
+        "games": 10
       }
     },
     {
       "detachment": "No Detachment",
       "base_archetype": "Chaos Knights \u2014 No Detachment",
-      "lists": 10,
-      "games": 59,
-      "play_rate": 15.9,
-      "win_rate": 41.5,
+      "lists": 4,
+      "games": 21,
+      "play_rate": 6.5,
+      "win_rate": 42.9,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
+      "x1_pct": 25.0,
       "tournament_wins": 0,
       "first_turn": {
         "win_rate": null,
@@ -79,30 +98,68 @@
       "second_turn": {
         "win_rate": null,
         "games": 0
-      }
-    },
-    {
-      "detachment": "Houndpack Lance",
-      "base_archetype": "Chaos Knights \u2014 Houndpack Lance",
-      "lists": 3,
-      "games": 15,
-      "play_rate": 4.8,
-      "win_rate": 46.7,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 57.1,
-        "games": 7
       }
     },
     {
       "detachment": "Bastions Of Tyranny + Lords Of Dread",
       "base_archetype": "Chaos Knights \u2014 Bastions Of Tyranny + Lords Of Dread",
+      "lists": 3,
+      "games": 15,
+      "play_rate": 4.8,
+      "win_rate": 33.3,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 80.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 10.0,
+        "games": 10
+      }
+    },
+    {
+      "detachment": "Helhunt Lance + Hunting Warpack",
+      "base_archetype": "Chaos Knights \u2014 Helhunt Lance + Hunting Warpack",
+      "lists": 2,
+      "games": 10,
+      "play_rate": 3.2,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 20.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 60.0,
+        "games": 5
+      }
+    },
+    {
+      "detachment": "Bastions Of Tyranny + Houndpack Lance",
+      "base_archetype": "Chaos Knights \u2014 Bastions Of Tyranny + Houndpack Lance",
+      "lists": 2,
+      "games": 9,
+      "play_rate": 3.2,
+      "win_rate": 33.3,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 20.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 4
+      }
+    },
+    {
+      "detachment": "Helhunt Lance + Iconoclast Fiefdom",
+      "base_archetype": "Chaos Knights \u2014 Helhunt Lance + Iconoclast Fiefdom",
       "lists": 2,
       "games": 10,
       "play_rate": 3.2,
@@ -111,50 +168,50 @@
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
-      }
-    },
-    {
-      "detachment": "Bastions Of Tyranny + Houndpack Lance",
-      "base_archetype": "Chaos Knights \u2014 Bastions Of Tyranny + Houndpack Lance",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 3.2,
-      "win_rate": 85.0,
-      "x0_pct": 0.0,
-      "x1_pct": 50.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 62.5,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 100.0,
+        "win_rate": 33.3,
         "games": 6
+      },
+      "second_turn": {
+        "win_rate": 25.0,
+        "games": 4
       }
     },
     {
-      "detachment": "Helhunt Lance + Hunting Warpack",
-      "base_archetype": "Chaos Knights \u2014 Helhunt Lance + Hunting Warpack",
-      "lists": 2,
-      "games": 11,
-      "play_rate": 3.2,
-      "win_rate": 45.5,
+      "detachment": "Iconoclast Fiefdom + Lords Of Dread",
+      "base_archetype": "Chaos Knights \u2014 Iconoclast Fiefdom + Lords Of Dread",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 1.6,
+      "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 33.3,
+        "win_rate": null,
+        "games": 0
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 5
+      }
+    },
+    {
+      "detachment": "Hunting Warpack + Lords Of Dread",
+      "base_archetype": "Chaos Knights \u2014 Hunting Warpack + Lords Of Dread",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 1.6,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
         "games": 3
       },
       "second_turn": {
         "win_rate": 50.0,
-        "games": 8
+        "games": 2
       }
     },
     {
@@ -177,12 +234,31 @@
       }
     },
     {
-      "detachment": "Hunting Warpack + Traitoris Lance",
-      "base_archetype": "Chaos Knights \u2014 Hunting Warpack + Traitoris Lance",
+      "detachment": "Houndpack Lance",
+      "base_archetype": "Chaos Knights \u2014 Houndpack Lance",
       "lists": 1,
       "games": 5,
       "play_rate": 1.6,
-      "win_rate": 0.0,
+      "win_rate": 60.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 1
+      },
+      "second_turn": {
+        "win_rate": 75.0,
+        "games": 4
+      }
+    },
+    {
+      "detachment": "Bastions Of Tyranny + Traitoris Lance",
+      "base_archetype": "Chaos Knights \u2014 Bastions Of Tyranny + Traitoris Lance",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 1.6,
+      "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
@@ -191,7 +267,7 @@
         "games": 2
       },
       "second_turn": {
-        "win_rate": 0.0,
+        "win_rate": 66.7,
         "games": 3
       }
     },
@@ -232,201 +308,163 @@
         "win_rate": 12.5,
         "games": 8
       }
-    },
-    {
-      "detachment": "Hunting Warpack + Lords Of Dread",
-      "base_archetype": "Chaos Knights \u2014 Hunting Warpack + Lords Of Dread",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 1.6,
-      "win_rate": 30.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Lords Of Dread",
-      "base_archetype": "Chaos Knights \u2014 Lords Of Dread",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 1.6,
-      "win_rate": 30.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 2
-      }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 41,
-      "play_rate": 65.1,
-      "win_rate": 53.8,
-      "x0_pct": 4.9,
-      "x1_pct": 14.6,
-      "games": 213.0,
+      "lists": 37,
+      "play_rate": 59.7,
+      "win_rate": 47.2,
+      "x0_pct": 2.7,
+      "x1_pct": 10.8,
+      "games": 176.0,
       "first_turn": {
-        "win_rate": 52.5,
-        "games": 100
+        "win_rate": 41.7,
+        "games": 84
       },
       "second_turn": {
-        "win_rate": 54.9,
-        "games": 113
+        "win_rate": 52.2,
+        "games": 92
       }
     },
     {
       "disposition": "Purge the Foe",
-      "lists": 13,
-      "play_rate": 20.6,
-      "win_rate": 26.0,
-      "x0_pct": 0.0,
+      "lists": 14,
+      "play_rate": 22.6,
+      "win_rate": 33.8,
+      "x0_pct": 7.1,
       "x1_pct": 0.0,
-      "games": 73.0,
+      "games": 74.0,
       "first_turn": {
-        "win_rate": 35.9,
-        "games": 39
+        "win_rate": 41.5,
+        "games": 41
       },
       "second_turn": {
-        "win_rate": 15.6,
-        "games": 32
+        "win_rate": 25.8,
+        "games": 31
       }
     },
     {
       "disposition": "Priority Assets",
-      "lists": 5,
-      "play_rate": 7.9,
-      "win_rate": 32.3,
+      "lists": 6,
+      "play_rate": 9.7,
+      "win_rate": 33.3,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 31.0,
+      "x1_pct": 16.7,
+      "games": 33.0,
       "first_turn": {
-        "win_rate": 50.0,
+        "win_rate": 36.4,
         "games": 11
       },
       "second_turn": {
-        "win_rate": 22.5,
-        "games": 20
+        "win_rate": 31.8,
+        "games": 22
       }
     },
     {
       "disposition": "Disruption",
-      "lists": 2,
-      "play_rate": 3.2,
-      "win_rate": 41.7,
+      "lists": 3,
+      "play_rate": 4.8,
+      "win_rate": 26.7,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
-      "games": 12.0,
+      "games": 15.0,
       "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 30.0,
+        "games": 10
       },
       "second_turn": {
-        "win_rate": 28.6,
-        "games": 7
+        "win_rate": 20.0,
+        "games": 5
       }
     },
     {
       "disposition": "Take and Hold",
       "lists": 2,
       "play_rate": 3.2,
-      "win_rate": 25.0,
+      "win_rate": 30.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 10.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 4
+        "win_rate": 100.0,
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 8.3,
-        "games": 6
+        "win_rate": 22.2,
+        "games": 9
       }
     }
   ],
   "disposition_matchups": [
     {
       "opponent_disposition": "Take and Hold",
-      "games": 86,
-      "wins": 39,
-      "win_rate": 45.9,
+      "games": 99,
+      "wins": 40,
+      "win_rate": 40.4,
       "first_turn": {
-        "win_rate": 45.0,
-        "games": 40
+        "win_rate": 38.8,
+        "games": 49
       },
       "second_turn": {
-        "win_rate": 46.7,
-        "games": 46
+        "win_rate": 42.0,
+        "games": 50
       }
     },
     {
       "opponent_disposition": "Purge the Foe",
-      "games": 82,
+      "games": 78,
       "wins": 32,
-      "win_rate": 39.6,
+      "win_rate": 41.0,
       "first_turn": {
-        "win_rate": 51.4,
-        "games": 37
+        "win_rate": 42.9,
+        "games": 35
       },
       "second_turn": {
-        "win_rate": 30.0,
-        "games": 45
+        "win_rate": 39.5,
+        "games": 43
       }
     },
     {
       "opponent_disposition": "Priority Assets",
-      "games": 73,
-      "wins": 38,
-      "win_rate": 52.1,
+      "games": 57,
+      "wins": 25,
+      "win_rate": 43.9,
       "first_turn": {
-        "win_rate": 51.4,
-        "games": 35
+        "win_rate": 48.3,
+        "games": 29
       },
       "second_turn": {
-        "win_rate": 52.6,
-        "games": 38
+        "win_rate": 39.3,
+        "games": 28
       }
     },
     {
       "opponent_disposition": "Reconnaissance",
-      "games": 58,
-      "wins": 24,
-      "win_rate": 42.2,
+      "games": 36,
+      "wins": 14,
+      "win_rate": 38.9,
       "first_turn": {
-        "win_rate": 47.9,
-        "games": 24
+        "win_rate": 21.4,
+        "games": 14
       },
       "second_turn": {
-        "win_rate": 38.2,
-        "games": 34
+        "win_rate": 50.0,
+        "games": 22
       }
     },
     {
       "opponent_disposition": "Disruption",
-      "games": 36,
-      "wins": 14,
-      "win_rate": 40.3,
+      "games": 31,
+      "wins": 10,
+      "win_rate": 32.3,
       "first_turn": {
-        "win_rate": 40.5,
-        "games": 21
+        "win_rate": 31.2,
+        "games": 16
       },
       "second_turn": {
-        "win_rate": 40.0,
+        "win_rate": 33.3,
         "games": 15
       }
     }
@@ -435,12 +473,27 @@
     {
       "disposition": "Priority Assets",
       "opponent_disposition": "Take and Hold",
-      "games": 10,
-      "wins": 2,
-      "win_rate": 20.0,
+      "games": 14,
+      "wins": 6,
+      "win_rate": 42.9,
       "first_turn": {
         "win_rate": 33.3,
-        "games": 3
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 8
+      }
+    },
+    {
+      "disposition": "Priority Assets",
+      "opponent_disposition": "Purge the Foe",
+      "games": 8,
+      "wins": 2,
+      "win_rate": 25.0,
+      "first_turn": {
+        "win_rate": 100.0,
+        "games": 1
       },
       "second_turn": {
         "win_rate": 14.3,
@@ -449,103 +502,88 @@
     },
     {
       "disposition": "Priority Assets",
-      "opponent_disposition": "Purge the Foe",
-      "games": 10,
-      "wins": 2,
-      "win_rate": 20.0,
+      "opponent_disposition": "Priority Assets",
+      "games": 7,
+      "wins": 3,
+      "win_rate": 42.9,
       "first_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      },
+      "second_turn": {
         "win_rate": 50.0,
         "games": 4
-      },
-      "second_turn": {
-        "win_rate": 0.0,
-        "games": 6
-      }
-    },
-    {
-      "disposition": "Priority Assets",
-      "opponent_disposition": "Priority Assets",
-      "games": 6,
-      "wins": 3,
-      "win_rate": 58.3,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 3
       }
     },
     {
       "disposition": "Purge the Foe",
       "opponent_disposition": "Take and Hold",
-      "games": 23,
-      "wins": 10,
-      "win_rate": 43.5,
+      "games": 31,
+      "wins": 14,
+      "win_rate": 45.2,
       "first_turn": {
-        "win_rate": 42.9,
-        "games": 14
+        "win_rate": 50.0,
+        "games": 18
       },
       "second_turn": {
-        "win_rate": 44.4,
-        "games": 9
+        "win_rate": 38.5,
+        "games": 13
       }
     },
     {
       "disposition": "Purge the Foe",
       "opponent_disposition": "Purge the Foe",
-      "games": 19,
-      "wins": 1,
-      "win_rate": 5.3,
+      "games": 18,
+      "wins": 5,
+      "win_rate": 27.8,
       "first_turn": {
-        "win_rate": 16.7,
-        "games": 6
+        "win_rate": 33.3,
+        "games": 9
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 13
+        "win_rate": 22.2,
+        "games": 9
       }
     },
     {
       "disposition": "Purge the Foe",
       "opponent_disposition": "Priority Assets",
       "games": 12,
-      "wins": 5,
-      "win_rate": 41.7,
+      "wins": 3,
+      "win_rate": 25.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 8
+        "win_rate": 42.9,
+        "games": 7
       },
       "second_turn": {
-        "win_rate": 25.0,
-        "games": 4
+        "win_rate": 0.0,
+        "games": 5
       }
     },
     {
       "disposition": "Purge the Foe",
       "opponent_disposition": "Reconnaissance",
-      "games": 10,
-      "wins": 2,
-      "win_rate": 20.0,
+      "games": 6,
+      "wins": 3,
+      "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 6
+        "win_rate": 50.0,
+        "games": 4
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 4
+        "win_rate": 50.0,
+        "games": 2
       }
     },
     {
       "disposition": "Purge the Foe",
       "opponent_disposition": "Disruption",
-      "games": 6,
+      "games": 5,
       "wins": 0,
       "win_rate": 0.0,
       "first_turn": {
         "win_rate": 0.0,
-        "games": 4
+        "games": 3
       },
       "second_turn": {
         "win_rate": 0.0,
@@ -554,93 +592,81 @@
     },
     {
       "disposition": "Reconnaissance",
-      "opponent_disposition": "Purge the Foe",
-      "games": 50,
-      "wins": 28,
-      "win_rate": 57.0,
+      "opponent_disposition": "Take and Hold",
+      "games": 49,
+      "wins": 19,
+      "win_rate": 38.8,
       "first_turn": {
-        "win_rate": 57.7,
-        "games": 26
+        "win_rate": 34.8,
+        "games": 23
       },
       "second_turn": {
-        "win_rate": 56.2,
-        "games": 24
+        "win_rate": 42.3,
+        "games": 26
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Purge the Foe",
+      "games": 45,
+      "wins": 23,
+      "win_rate": 51.1,
+      "first_turn": {
+        "win_rate": 45.5,
+        "games": 22
+      },
+      "second_turn": {
+        "win_rate": 56.5,
+        "games": 23
       }
     },
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Priority Assets",
-      "games": 50,
-      "wins": 29,
-      "win_rate": 58.0,
+      "games": 35,
+      "wins": 19,
+      "win_rate": 54.3,
       "first_turn": {
-        "win_rate": 52.2,
-        "games": 23
+        "win_rate": 55.6,
+        "games": 18
       },
       "second_turn": {
-        "win_rate": 63.0,
-        "games": 27
-      }
-    },
-    {
-      "disposition": "Reconnaissance",
-      "opponent_disposition": "Take and Hold",
-      "games": 46,
-      "wins": 24,
-      "win_rate": 53.3,
-      "first_turn": {
-        "win_rate": 47.6,
-        "games": 21
-      },
-      "second_turn": {
-        "win_rate": 58.0,
-        "games": 25
-      }
-    },
-    {
-      "disposition": "Reconnaissance",
-      "opponent_disposition": "Reconnaissance",
-      "games": 34,
-      "wins": 17,
-      "win_rate": 51.5,
-      "first_turn": {
-        "win_rate": 54.2,
-        "games": 12
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 22
+        "win_rate": 52.9,
+        "games": 17
       }
     },
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Disruption",
-      "games": 26,
-      "wins": 11,
-      "win_rate": 42.3,
+      "games": 22,
+      "wins": 9,
+      "win_rate": 40.9,
       "first_turn": {
-        "win_rate": 42.9,
-        "games": 14
+        "win_rate": 40.0,
+        "games": 10
       },
       "second_turn": {
         "win_rate": 41.7,
         "games": 12
       }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Reconnaissance",
+      "games": 19,
+      "wins": 8,
+      "win_rate": 42.1,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 7
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 12
+      }
     }
   ],
   "top_players": [
-    {
-      "player_name": "Vashkhor el art\u00edfice",
-      "detachment": "Houndpack Lance + Hunting Warpack",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/Obbc35eC5mGd",
-      "source": "bcp",
-      "wins": 6,
-      "losses": 0,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 100.0
-    },
     {
       "player_name": "Jack Carter",
       "detachment": "Houndpack Lance + Hunting Warpack",
@@ -654,16 +680,16 @@
       "win_rate": 100.0
     },
     {
-      "player_name": "Ray Calitri",
-      "detachment": "Bastions Of Tyranny + Houndpack Lance",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/nRiNzWkT6eJx",
+      "player_name": "Ratnu Vaidya",
+      "detachment": "Infernal Lance",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/QZuH1XoqUzMr",
       "source": "bcp",
       "wins": 5,
       "losses": 0,
-      "draws": 1,
-      "games": 6,
-      "win_rate": 91.7
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
     },
     {
       "player_name": "Riley Corbitt",
@@ -690,10 +716,10 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Merric Butler",
+      "player_name": "Martin Clouthier",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/M8Yj79RMP7IE",
+      "list_url": "https://www.bestcoastpairings.com/list/gzgFmB3eMUb1",
       "source": "bcp",
       "wins": 4,
       "losses": 1,
@@ -714,10 +740,10 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Ratnu Vaidya",
-      "detachment": "Houndpack Lance + Hunting Warpack",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/QUfvOzFY37hX",
+      "player_name": "Hamish NAUGHTON-NOEL",
+      "detachment": "No Detachment",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/etI1xUJlXWaj",
       "source": "bcp",
       "wins": 4,
       "losses": 1,
@@ -736,18 +762,6 @@
       "draws": 0,
       "games": 4,
       "win_rate": 75.0
-    },
-    {
-      "player_name": "Deabru  \ud83d\udc19 V",
-      "detachment": "No Detachment",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/QmihYK3jsHxw",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 2,
-      "draws": 0,
-      "games": 6,
-      "win_rate": 66.7
     },
     {
       "player_name": "Alfredo Pierini",
@@ -774,10 +788,22 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Anthony Sedgley",
+      "player_name": "Duncan Lundie",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/b3ScBlArc28t",
+      "list_url": "https://www.bestcoastpairings.com/list/4FFH18CjcJUP",
+      "source": "bcp",
+      "wins": 3,
+      "losses": 2,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 60.0
+    },
+    {
+      "player_name": "Chris Ludvigsen",
+      "detachment": "Houndpack Lance + Hunting Warpack",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/HUUYRWK3xiuo",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -798,10 +824,10 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Tom Garland",
+      "player_name": "Joshua Fleuren",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/cykGgW7y2opt",
+      "list_url": "https://www.bestcoastpairings.com/list/keQSUgcAKVhh",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -846,18 +872,6 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Carlos Moral",
-      "detachment": "No Detachment",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/EIfCUVtMIiIT",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 1,
-      "games": 6,
-      "win_rate": 58.3
-    },
-    {
       "player_name": "Ryan Williams",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
@@ -868,59 +882,111 @@
       "draws": 0,
       "games": 10,
       "win_rate": 50.0
+    },
+    {
+      "player_name": "Tim Waters",
+      "detachment": "Houndpack Lance + Hunting Warpack",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/VAnQDbSRjftf",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 5,
+      "draws": 0,
+      "games": 10,
+      "win_rate": 50.0
+    },
+    {
+      "player_name": "Josh Murphy",
+      "detachment": "Iconoclast Fiefdom + Lords Of Dread",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/O53VhmVlXSqj",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
     }
   ],
   "matchups": [
     {
-      "opponent_faction": "Orks",
-      "games": 31,
-      "wins": 17,
-      "win_rate": 56.5,
+      "opponent_faction": "World Eaters",
+      "games": 35,
+      "wins": 12,
+      "win_rate": 35.7,
       "first_turn": {
-        "win_rate": 69.4,
+        "win_rate": 25.0,
         "games": 18
       },
       "second_turn": {
-        "win_rate": 38.5,
-        "games": 13
-      }
-    },
-    {
-      "opponent_faction": "World Eaters",
-      "games": 30,
-      "wins": 9,
-      "win_rate": 31.7,
-      "first_turn": {
-        "win_rate": 19.2,
-        "games": 13
-      },
-      "second_turn": {
-        "win_rate": 41.2,
+        "win_rate": 47.1,
         "games": 17
       }
     },
     {
       "opponent_faction": "Space Marines (Astartes)",
-      "games": 26,
-      "wins": 10,
-      "win_rate": 38.5,
+      "games": 31,
+      "wins": 14,
+      "win_rate": 45.2,
       "first_turn": {
-        "win_rate": 41.7,
-        "games": 12
+        "win_rate": 57.1,
+        "games": 14
       },
       "second_turn": {
-        "win_rate": 35.7,
-        "games": 14
+        "win_rate": 35.3,
+        "games": 17
       }
     },
     {
       "opponent_faction": "Adeptus Custodes",
-      "games": 23,
+      "games": 26,
       "wins": 9,
-      "win_rate": 39.1,
+      "win_rate": 34.6,
       "first_turn": {
-        "win_rate": 46.2,
-        "games": 13
+        "win_rate": 42.9,
+        "games": 14
+      },
+      "second_turn": {
+        "win_rate": 25.0,
+        "games": 12
+      }
+    },
+    {
+      "opponent_faction": "Orks",
+      "games": 22,
+      "wins": 11,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": 58.3,
+        "games": 12
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 10
+      }
+    },
+    {
+      "opponent_faction": "Tyranids",
+      "games": 18,
+      "wins": 5,
+      "win_rate": 27.8,
+      "first_turn": {
+        "win_rate": 12.5,
+        "games": 8
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 10
+      }
+    },
+    {
+      "opponent_faction": "Necrons",
+      "games": 18,
+      "wins": 5,
+      "win_rate": 30.6,
+      "first_turn": {
+        "win_rate": 31.2,
+        "games": 8
       },
       "second_turn": {
         "win_rate": 30.0,
@@ -928,83 +994,13 @@
       }
     },
     {
-      "opponent_faction": "Necrons",
-      "games": 22,
-      "wins": 10,
-      "win_rate": 45.5,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 9
-      },
-      "second_turn": {
-        "win_rate": 42.3,
-        "games": 13
-      }
-    },
-    {
-      "opponent_faction": "Death Guard",
-      "games": 17,
-      "wins": 3,
-      "win_rate": 17.6,
-      "first_turn": {
-        "win_rate": 20.0,
-        "games": 10
-      },
-      "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
-      }
-    },
-    {
-      "opponent_faction": "Emperor's Children",
-      "games": 16,
-      "wins": 8,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 45.5,
-        "games": 11
-      }
-    },
-    {
-      "opponent_faction": "Aeldari",
-      "games": 16,
-      "wins": 8,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 42.9,
-        "games": 7
-      },
-      "second_turn": {
-        "win_rate": 55.6,
-        "games": 9
-      }
-    },
-    {
-      "opponent_faction": "Adepta Sororitas",
-      "games": 14,
-      "wins": 6,
-      "win_rate": 42.9,
-      "first_turn": {
-        "win_rate": 62.5,
-        "games": 8
-      },
-      "second_turn": {
-        "win_rate": 16.7,
-        "games": 6
-      }
-    },
-    {
       "opponent_faction": "Dark Angels",
-      "games": 14,
-      "wins": 2,
-      "win_rate": 14.3,
+      "games": 15,
+      "wins": 3,
+      "win_rate": 20.0,
       "first_turn": {
-        "win_rate": 25.0,
-        "games": 4
+        "win_rate": 40.0,
+        "games": 5
       },
       "second_turn": {
         "win_rate": 10.0,
@@ -1012,27 +1008,13 @@
       }
     },
     {
-      "opponent_faction": "Tyranids",
-      "games": 13,
-      "wins": 6,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 7
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 6
-      }
-    },
-    {
       "opponent_faction": "Adeptus Mechanicus",
-      "games": 13,
-      "wins": 5,
-      "win_rate": 38.5,
+      "games": 12,
+      "wins": 4,
+      "win_rate": 33.3,
       "first_turn": {
-        "win_rate": 20.0,
-        "games": 5
+        "win_rate": 0.0,
+        "games": 4
       },
       "second_turn": {
         "win_rate": 50.0,
@@ -1040,27 +1022,69 @@
       }
     },
     {
-      "opponent_faction": "T'au Empire",
-      "games": 13,
-      "wins": 7,
-      "win_rate": 53.8,
+      "opponent_faction": "Aeldari",
+      "games": 12,
+      "wins": 3,
+      "win_rate": 25.0,
       "first_turn": {
-        "win_rate": 50.0,
+        "win_rate": 33.3,
         "games": 3
       },
       "second_turn": {
-        "win_rate": 55.0,
-        "games": 10
+        "win_rate": 22.2,
+        "games": 9
+      }
+    },
+    {
+      "opponent_faction": "Adepta Sororitas",
+      "games": 11,
+      "wins": 3,
+      "win_rate": 27.3,
+      "first_turn": {
+        "win_rate": 37.5,
+        "games": 8
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      }
+    },
+    {
+      "opponent_faction": "Death Guard",
+      "games": 11,
+      "wins": 2,
+      "win_rate": 18.2,
+      "first_turn": {
+        "win_rate": 16.7,
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 20.0,
+        "games": 5
       }
     },
     {
       "opponent_faction": "Astra Militarum",
-      "games": 12,
-      "wins": 7,
-      "win_rate": 58.3,
+      "games": 10,
+      "wins": 5,
+      "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 42.9,
-        "games": 7
+        "win_rate": 37.5,
+        "games": 8
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 2
+      }
+    },
+    {
+      "opponent_faction": "Grey Knights",
+      "games": 9,
+      "wins": 6,
+      "win_rate": 66.7,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 4
       },
       "second_turn": {
         "win_rate": 80.0,
@@ -1068,149 +1092,105 @@
       }
     },
     {
-      "opponent_faction": "Space Wolves",
-      "games": 10,
-      "wins": 3,
-      "win_rate": 30.0,
+      "opponent_faction": "Chaos Space Marines",
+      "games": 9,
+      "wins": 4,
+      "win_rate": 44.4,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 6
+        "win_rate": 50.0,
+        "games": 2
       },
       "second_turn": {
-        "win_rate": 25.0,
-        "games": 4
+        "win_rate": 42.9,
+        "games": 7
       }
     },
     {
-      "opponent_faction": "Imperial Knights",
+      "opponent_faction": "Space Wolves",
       "games": 9,
-      "wins": 6,
-      "win_rate": 66.7,
+      "wins": 5,
+      "win_rate": 55.6,
       "first_turn": {
-        "win_rate": 71.4,
-        "games": 7
+        "win_rate": 60.0,
+        "games": 5
       },
       "second_turn": {
         "win_rate": 50.0,
-        "games": 2
-      }
-    },
-    {
-      "opponent_faction": "Chaos Space Marines",
-      "games": 8,
-      "wins": 5,
-      "win_rate": 62.5,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    },
-    {
-      "opponent_faction": "Thousand Sons",
-      "games": 7,
-      "wins": 7,
-      "win_rate": 100.0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
         "games": 4
       }
     },
     {
-      "opponent_faction": "Grey Knights",
-      "games": 6,
-      "wins": 4,
-      "win_rate": 75.0,
-      "first_turn": {
-        "win_rate": 83.3,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      }
-    },
-    {
-      "opponent_faction": "Drukhari",
-      "games": 6,
-      "wins": 4,
-      "win_rate": 66.7,
+      "opponent_faction": "Emperor's Children",
+      "games": 9,
+      "wins": 8,
+      "win_rate": 88.9,
       "first_turn": {
         "win_rate": 75.0,
         "games": 4
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "win_rate": 100.0,
+        "games": 5
       }
     },
     {
-      "opponent_faction": "Chaos Daemons",
-      "games": 6,
-      "wins": 2,
+      "opponent_faction": "T'au Empire",
+      "games": 9,
+      "wins": 3,
       "win_rate": 33.3,
       "first_turn": {
         "win_rate": 0.0,
         "games": 2
       },
       "second_turn": {
+        "win_rate": 42.9,
+        "games": 7
+      }
+    },
+    {
+      "opponent_faction": "Imperial Knights",
+      "games": 8,
+      "wins": 5,
+      "win_rate": 62.5,
+      "first_turn": {
+        "win_rate": 60.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      }
+    },
+    {
+      "opponent_faction": "Chaos Daemons",
+      "games": 6,
+      "wins": 3,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": null,
+        "games": 0
+      },
+      "second_turn": {
         "win_rate": 50.0,
-        "games": 4
+        "games": 6
       }
     },
     {
       "opponent_faction": "Leagues of Votann",
       "games": 5,
-      "wins": 1,
-      "win_rate": 20.0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 1
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 4
-      }
-    },
-    {
-      "opponent_faction": "Blood Angels",
-      "games": 5,
       "wins": 3,
       "win_rate": 60.0,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 2
+        "win_rate": 66.7,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
+        "win_rate": 50.0,
+        "games": 2
       }
     }
   ],
   "timeline": [
-    {
-      "week": "2026-W43",
-      "lists": 34,
-      "games": 191,
-      "win_rate": 42.9,
-      "total_lists": 1110,
-      "play_rate": 3.1,
-      "first_turn": {
-        "win_rate": 45.8,
-        "games": 96
-      },
-      "second_turn": {
-        "win_rate": 40.0,
-        "games": 95
-      }
-    },
     {
       "week": "2026-W44",
       "lists": 29,
@@ -1225,6 +1205,22 @@
       "second_turn": {
         "win_rate": 43.4,
         "games": 83
+      }
+    },
+    {
+      "week": "2026-W45",
+      "lists": 33,
+      "games": 160,
+      "win_rate": 35.6,
+      "total_lists": 1910,
+      "play_rate": 1.7,
+      "first_turn": {
+        "win_rate": 32.1,
+        "games": 84
+      },
+      "second_turn": {
+        "win_rate": 39.5,
+        "games": 76
       }
     }
   ]
