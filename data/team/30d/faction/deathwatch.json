@@ -1,27 +1,27 @@
 {
   "faction": "Deathwatch",
   "slug": "deathwatch",
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "window_days": 30,
   "event_type": "team",
-  "lists": 2,
-  "games": 10,
+  "lists": 3,
+  "games": 15,
   "play_rate": 0.1,
-  "win_rate": 90.0,
-  "trend_delta": 27.3,
+  "win_rate": 86.7,
+  "trend_delta": 20.0,
   "top_detachment": "Black Spear Task Force",
-  "ci_lower": 59.6,
+  "ci_lower": 62.1,
   "meta_health": "strongly_over",
-  "x0_pct": 50.0,
-  "x1_pct": 50.0,
+  "x0_pct": 33.3,
+  "x1_pct": 66.7,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 75.0,
-    "games": 4
+    "win_rate": 71.4,
+    "games": 7
   },
   "second_turn": {
     "win_rate": 100.0,
-    "games": 6
+    "games": 8
   },
   "detachments": [
     {
@@ -29,7 +29,7 @@
       "base_archetype": "Deathwatch \u2014 Black Spear Task Force",
       "lists": 2,
       "games": 10,
-      "play_rate": 100.0,
+      "play_rate": 66.7,
       "win_rate": 90.0,
       "x0_pct": 50.0,
       "x1_pct": 50.0,
@@ -42,24 +42,43 @@
         "win_rate": 100.0,
         "games": 6
       }
+    },
+    {
+      "detachment": "Devastator Brethren + Gravis Siege Force + and Terminator Storm Force",
+      "base_archetype": "Deathwatch \u2014 Devastator Brethren + Gravis Siege Force + and Terminator Storm Force",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 33.3,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "x1_pct": 100.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 2
+      }
     }
   ],
   "dispositions": [
     {
       "disposition": "Purge the Foe",
-      "lists": 2,
+      "lists": 3,
       "play_rate": 100.0,
-      "win_rate": 90.0,
-      "x0_pct": 50.0,
-      "x1_pct": 50.0,
-      "games": 10.0,
+      "win_rate": 86.7,
+      "x0_pct": 33.3,
+      "x1_pct": 66.7,
+      "games": 15.0,
       "first_turn": {
-        "win_rate": 75.0,
-        "games": 4
+        "win_rate": 71.4,
+        "games": 7
       },
       "second_turn": {
         "win_rate": 100.0,
-        "games": 6
+        "games": 8
       }
     }
   ],
@@ -77,6 +96,18 @@
       "draws": 0,
       "games": 10,
       "win_rate": 90.0
+    },
+    {
+      "player_name": "Ian Hancock",
+      "detachment": "Devastator Brethren + Gravis Siege Force + and Terminator Storm Force",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/VQq0UJXplyVU",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
     }
   ],
   "matchups": [],
@@ -111,6 +142,22 @@
       "second_turn": {
         "win_rate": 100.0,
         "games": 4
+      }
+    },
+    {
+      "week": "2026-W46",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 80.0,
+      "total_lists": 313,
+      "play_rate": 0.3,
+      "first_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 2
       }
     }
   ]
