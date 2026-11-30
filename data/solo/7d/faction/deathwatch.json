@@ -1,233 +1,76 @@
 {
   "faction": "Deathwatch",
   "slug": "deathwatch",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "window_days": 7,
   "event_type": "solo",
-  "lists": 6,
-  "games": 30,
-  "play_rate": 0.5,
-  "win_rate": 53.3,
-  "trend_delta": 9.3,
-  "top_detachment": "Black Spear Task Force",
-  "ci_lower": 36.1,
+  "lists": 1,
+  "games": 5,
+  "play_rate": 0.2,
+  "win_rate": 20.0,
+  "trend_delta": -33.3,
+  "top_detachment": "Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
+  "ci_lower": 3.6,
   "meta_health": "strongly_under",
   "x0_pct": 0.0,
-  "x1_pct": 33.3,
+  "x1_pct": 0.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 61.1,
-    "games": 18
+    "win_rate": 0.0,
+    "games": 3
   },
   "second_turn": {
-    "win_rate": 41.7,
-    "games": 12
+    "win_rate": 50.0,
+    "games": 2
   },
   "detachments": [
     {
-      "detachment": "Black Spear Task Force",
-      "base_archetype": "Deathwatch \u2014 Black Spear Task Force",
-      "lists": 5,
-      "games": 25,
-      "play_rate": 83.3,
-      "win_rate": 48.0,
-      "x0_pct": 0.0,
-      "x1_pct": 20.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 60.0,
-        "games": 15
-      },
-      "second_turn": {
-        "win_rate": 30.0,
-        "games": 10
-      }
-    },
-    {
-      "detachment": "Devastator Brethren + Gravis Siege Force + Tacticus Firestorm Force",
-      "base_archetype": "Deathwatch \u2014 Devastator Brethren + Gravis Siege Force + Tacticus Firestorm Force",
+      "detachment": "Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
+      "base_archetype": "Deathwatch \u2014 Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
       "lists": 1,
       "games": 5,
-      "play_rate": 16.7,
-      "win_rate": 80.0,
+      "play_rate": 100.0,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
-      "x1_pct": 100.0,
+      "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 66.7,
+        "win_rate": 0.0,
         "games": 3
       },
       "second_turn": {
-        "win_rate": 100.0,
+        "win_rate": 50.0,
         "games": 2
       }
     }
   ],
   "dispositions": [
     {
-      "disposition": "Purge the Foe",
-      "lists": 5,
-      "play_rate": 83.3,
-      "win_rate": 48.0,
-      "x0_pct": 0.0,
-      "x1_pct": 20.0,
-      "games": 25.0,
-      "first_turn": {
-        "win_rate": 60.0,
-        "games": 15
-      },
-      "second_turn": {
-        "win_rate": 30.0,
-        "games": 10
-      }
-    },
-    {
-      "disposition": "Take and Hold",
+      "disposition": "Priority Assets",
       "lists": 1,
-      "play_rate": 16.7,
-      "win_rate": 80.0,
+      "play_rate": 100.0,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
-      "x1_pct": 100.0,
+      "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
-        "win_rate": 66.7,
+        "win_rate": 0.0,
         "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      }
-    }
-  ],
-  "disposition_matchups": [
-    {
-      "opponent_disposition": "Take and Hold",
-      "games": 11,
-      "wins": 5,
-      "win_rate": 45.5,
-      "first_turn": {
-        "win_rate": 37.5,
-        "games": 8
-      },
-      "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      }
-    }
-  ],
-  "disposition_cross": [
-    {
-      "disposition": "Purge the Foe",
-      "opponent_disposition": "Take and Hold",
-      "games": 9,
-      "wins": 4,
-      "win_rate": 44.4,
-      "first_turn": {
-        "win_rate": 42.9,
-        "games": 7
       },
       "second_turn": {
         "win_rate": 50.0,
         "games": 2
       }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "opponent_disposition": "Priority Assets",
-      "games": 7,
-      "wins": 3,
-      "win_rate": 42.9,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "opponent_disposition": "Purge the Foe",
-      "games": 7,
-      "wins": 3,
-      "win_rate": 42.9,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 20.0,
-        "games": 5
-      }
     }
   ],
+  "disposition_matchups": [],
+  "disposition_cross": [],
   "top_players": [
     {
-      "player_name": "Tim Royers",
-      "detachment": "Black Spear Task Force",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/Cm7Dezpnvyr7",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Benjamin Rubenstein",
-      "detachment": "Devastator Brethren + Gravis Siege Force + Tacticus Firestorm Force",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/T5yweDuQYcbi",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Brandon Owens",
-      "detachment": "Black Spear Task Force",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/r5IlnpsFCF4A",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Anna Spray-Wiegert",
-      "detachment": "Black Spear Task Force",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/AY36I7WdWdeW",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Nick Self",
-      "detachment": "Black Spear Task Force",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/8ar9Nbcx38t6",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Odin Preedy",
-      "detachment": "Black Spear Task Force",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/ubOVVrFzyIMI",
+      "player_name": "Christopher McArthur",
+      "detachment": "Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/iLwJvYbIzkd2",
       "source": "bcp",
       "wins": 1,
       "losses": 4,
@@ -236,37 +79,22 @@
       "win_rate": 20.0
     }
   ],
-  "matchups": [
-    {
-      "opponent_faction": "Adeptus Custodes",
-      "games": 6,
-      "wins": 2,
-      "win_rate": 33.3,
-      "first_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    }
-  ],
+  "matchups": [],
   "timeline": [
     {
-      "week": "2026-W46",
-      "lists": 6,
-      "games": 30,
-      "win_rate": 53.3,
-      "total_lists": 1105,
-      "play_rate": 0.5,
+      "week": "2026-W47",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 20.0,
+      "total_lists": 529,
+      "play_rate": 0.2,
       "first_turn": {
-        "win_rate": 61.1,
-        "games": 18
+        "win_rate": 0.0,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 41.7,
-        "games": 12
+        "win_rate": 50.0,
+        "games": 2
       }
     }
   ]

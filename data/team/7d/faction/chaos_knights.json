@@ -1,27 +1,27 @@
 {
   "faction": "Chaos Knights",
   "slug": "chaos_knights",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "window_days": 7,
   "event_type": "team",
-  "lists": 8,
-  "games": 35,
-  "play_rate": 2.6,
-  "win_rate": 41.4,
-  "trend_delta": 9.8,
+  "lists": 16,
+  "games": 80,
+  "play_rate": 2.0,
+  "win_rate": 53.1,
+  "trend_delta": 11.7,
   "top_detachment": "Houndpack Lance + Hunting Warpack",
-  "ci_lower": 26.8,
+  "ci_lower": 42.3,
   "meta_health": "strongly_under",
-  "x0_pct": 0.0,
-  "x1_pct": 12.5,
+  "x0_pct": 12.5,
+  "x1_pct": 18.8,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 42.9,
-    "games": 21
+    "win_rate": 57.0,
+    "games": 50
   },
   "second_turn": {
-    "win_rate": 39.3,
-    "games": 14
+    "win_rate": 46.7,
+    "games": 30
   },
   "detachments": [
     {
@@ -29,32 +29,70 @@
       "base_archetype": "Chaos Knights \u2014 Houndpack Lance + Hunting Warpack",
       "lists": 5,
       "games": 25,
-      "play_rate": 62.5,
-      "win_rate": 54.0,
-      "x0_pct": 0.0,
-      "x1_pct": 20.0,
+      "play_rate": 31.2,
+      "win_rate": 66.0,
+      "x0_pct": 40.0,
+      "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 57.1,
+        "win_rate": 64.3,
         "games": 14
       },
       "second_turn": {
-        "win_rate": 50.0,
+        "win_rate": 68.2,
         "games": 11
+      }
+    },
+    {
+      "detachment": "Helhunt Lance + Hunting Warpack",
+      "base_archetype": "Chaos Knights \u2014 Helhunt Lance + Hunting Warpack",
+      "lists": 2,
+      "games": 10,
+      "play_rate": 12.5,
+      "win_rate": 45.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 37.5,
+        "games": 4
+      }
+    },
+    {
+      "detachment": "No Detachment",
+      "base_archetype": "Chaos Knights \u2014 No Detachment",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 6.2,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "x1_pct": 100.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": null,
+        "games": 0
+      },
+      "second_turn": {
+        "win_rate": null,
+        "games": 0
       }
     },
     {
       "detachment": "Infernal Lance",
       "base_archetype": "Chaos Knights \u2014 Infernal Lance",
-      "lists": 2,
+      "lists": 1,
       "games": 5,
-      "play_rate": 25.0,
-      "win_rate": 0.0,
+      "play_rate": 6.2,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 0.0,
+        "win_rate": 33.3,
         "games": 3
       },
       "second_turn": {
@@ -63,105 +101,186 @@
       }
     },
     {
-      "detachment": "Lords of Dread",
-      "base_archetype": "Chaos Knights \u2014 Lords of Dread",
+      "detachment": "Houndpack Lance + Iconoclast Fiefdom",
+      "base_archetype": "Chaos Knights \u2014 Houndpack Lance + Iconoclast Fiefdom",
       "lists": 1,
       "games": 5,
-      "play_rate": 12.5,
-      "win_rate": 20.0,
+      "play_rate": 6.2,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": null,
-        "games": 0
+        "win_rate": 60.0,
+        "games": 5
       },
       "second_turn": {
         "win_rate": null,
         "games": 0
+      }
+    },
+    {
+      "detachment": "Bastions Of Tyranny + Lords Of Dread",
+      "base_archetype": "Chaos Knights \u2014 Bastions Of Tyranny + Lords Of Dread",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 6.2,
+      "win_rate": 10.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 25.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 3
       }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 5,
-      "play_rate": 62.5,
-      "win_rate": 54.0,
-      "x0_pct": 0.0,
-      "x1_pct": 20.0,
-      "games": 25.0,
+      "lists": 11,
+      "play_rate": 68.8,
+      "win_rate": 53.6,
+      "x0_pct": 18.2,
+      "x1_pct": 9.1,
+      "games": 55.0,
       "first_turn": {
-        "win_rate": 57.1,
-        "games": 14
+        "win_rate": 55.6,
+        "games": 36
       },
       "second_turn": {
         "win_rate": 50.0,
-        "games": 11
+        "games": 19
       }
     },
     {
-      "disposition": "Priority Assets",
+      "disposition": "Disruption",
       "lists": 2,
-      "play_rate": 25.0,
-      "win_rate": 20.0,
+      "play_rate": 12.5,
+      "win_rate": 75.0,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 5.0,
+      "x1_pct": 50.0,
+      "games": 10.0,
       "first_turn": {
-        "win_rate": 25.0,
-        "games": 4
+        "win_rate": 66.7,
+        "games": 6
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 1
+        "win_rate": 87.5,
+        "games": 4
       }
     },
     {
       "disposition": "Purge the Foe",
       "lists": 1,
-      "play_rate": 12.5,
-      "win_rate": 0.0,
+      "play_rate": 6.2,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
-        "win_rate": 0.0,
+        "win_rate": 33.3,
         "games": 3
       },
       "second_turn": {
         "win_rate": 0.0,
         "games": 2
       }
+    },
+    {
+      "disposition": "Priority Assets",
+      "lists": 1,
+      "play_rate": 6.2,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "x1_pct": 100.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 100.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
+    },
+    {
+      "disposition": "Take and Hold",
+      "lists": 1,
+      "play_rate": 6.2,
+      "win_rate": 10.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 25.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      }
     }
   ],
   "disposition_matchups": [
     {
-      "opponent_disposition": "Priority Assets",
-      "games": 10,
-      "wins": 5,
-      "win_rate": 55.0,
+      "opponent_disposition": "Reconnaissance",
+      "games": 23,
+      "wins": 13,
+      "win_rate": 56.5,
       "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 53.8,
+        "games": 13
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 5
+        "win_rate": 60.0,
+        "games": 10
+      }
+    },
+    {
+      "opponent_disposition": "Priority Assets",
+      "games": 21,
+      "wins": 7,
+      "win_rate": 33.3,
+      "first_turn": {
+        "win_rate": 40.0,
+        "games": 15
+      },
+      "second_turn": {
+        "win_rate": 16.7,
+        "games": 6
       }
     },
     {
       "opponent_disposition": "Purge the Foe",
-      "games": 10,
-      "wins": 4,
-      "win_rate": 40.0,
+      "games": 16,
+      "wins": 7,
+      "win_rate": 43.8,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 6
+        "win_rate": 64.3,
+        "games": 7
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 4
+        "win_rate": 27.8,
+        "games": 9
+      }
+    },
+    {
+      "opponent_disposition": "Disruption",
+      "games": 12,
+      "wins": 10,
+      "win_rate": 83.3,
+      "first_turn": {
+        "win_rate": 77.8,
+        "games": 9
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 3
       }
     }
   ],
@@ -169,55 +288,109 @@
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Priority Assets",
-      "games": 9,
+      "games": 14,
       "wins": 5,
-      "win_rate": 61.1,
+      "win_rate": 35.7,
       "first_turn": {
-        "win_rate": 75.0,
-        "games": 4
+        "win_rate": 40.0,
+        "games": 10
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 5
+        "win_rate": 25.0,
+        "games": 4
       }
     },
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Purge the Foe",
-      "games": 8,
-      "wins": 4,
+      "games": 13,
+      "wins": 6,
       "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 40.0,
-        "games": 5
+        "win_rate": 66.7,
+        "games": 6
       },
       "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
+        "win_rate": 35.7,
+        "games": 7
       }
     },
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Reconnaissance",
-      "games": 6,
-      "wins": 3,
-      "win_rate": 50.0,
+      "games": 10,
+      "wins": 6,
+      "win_rate": 60.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 4
+        "win_rate": 33.3,
+        "games": 6
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "win_rate": 100.0,
+        "games": 4
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Disruption",
+      "games": 8,
+      "wins": 6,
+      "win_rate": 75.0,
+      "first_turn": {
+        "win_rate": 71.4,
+        "games": 7
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 1
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Take and Hold",
+      "games": 6,
+      "wins": 4,
+      "win_rate": 66.7,
+      "first_turn": {
+        "win_rate": 60.0,
+        "games": 5
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 1
       }
     }
   ],
   "top_players": [
     {
-      "player_name": "Kaje Weir",
+      "player_name": "Alfonso Delgado",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/rDbdyZTKsioH",
+      "list_url": "https://www.bestcoastpairings.com/list/4wtyNvQjN91X",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "David Morales",
+      "detachment": "Houndpack Lance + Hunting Warpack",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/MWxLBN7YuKRb",
+      "source": "bcp",
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 100.0
+    },
+    {
+      "player_name": "Kenji Caseria",
+      "detachment": "No Detachment",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/aPOICUfM4BfG",
       "source": "bcp",
       "wins": 4,
       "losses": 1,
@@ -226,10 +399,46 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Carlos Pe\u00f1a",
-      "detachment": "Houndpack Lance + Hunting Warpack",
+      "player_name": "Johan Nicolaisen",
+      "detachment": "",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/B7Z3w1gPOfMD",
+      "list_url": "https://www.bestcoastpairings.com/list/cYiW0cBciZNq",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "Calamarc AEPDA",
+      "detachment": "",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/Hb7g9ROiUmYC",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "J\u00e9r\u00e9my Gribaut",
+      "detachment": "Helhunt Lance + Hunting Warpack",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/54Al96jCiFRy",
+      "source": "bcp",
+      "wins": 3,
+      "losses": 1,
+      "draws": 1,
+      "games": 5,
+      "win_rate": 70.0
+    },
+    {
+      "player_name": "Drazel AEGIS",
+      "detachment": "Houndpack Lance + Iconoclast Fiefdom",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/6HvVwTYeZgIh",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -238,10 +447,10 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Pablo Nava Alvarez",
+      "player_name": "Hastur de Carcosa",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/9YnDjhrMiMeO",
+      "list_url": "https://www.bestcoastpairings.com/list/3qIMoaRPg7oy",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -250,10 +459,22 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Mane Grana",
+      "player_name": "Alberto \"Pintorbarbudo\" Jordan Campos",
+      "detachment": "",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/0wQFZCAsDKBj",
+      "source": "bcp",
+      "wins": 3,
+      "losses": 2,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 60.0
+    },
+    {
+      "player_name": "Christian Holtzheimer",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/VhjHKqyL7LoK",
+      "list_url": "https://www.bestcoastpairings.com/list/Fd2YhhAh79Kf",
       "source": "bcp",
       "wins": 2,
       "losses": 3,
@@ -262,10 +483,22 @@
       "win_rate": 40.0
     },
     {
-      "player_name": "Deiniel Deinielson",
+      "player_name": "Gen\u00eds Gonz\u00e1lez",
+      "detachment": "",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/651vObjGkyHz",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "liam cloughley",
       "detachment": "Houndpack Lance + Hunting Warpack",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/R4wVb4Zc6gSa",
+      "list_url": "https://www.bestcoastpairings.com/list/Oshi5Xm0X4pk",
       "source": "bcp",
       "wins": 1,
       "losses": 3,
@@ -274,22 +507,46 @@
       "win_rate": 30.0
     },
     {
-      "player_name": "Daniel Hinse",
-      "detachment": "Lords of Dread",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/oSu9IEVAiHdT",
+      "player_name": "Jens K",
+      "detachment": "Infernal Lance",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/xULE2uIsbiai",
       "source": "bcp",
-      "wins": 0,
-      "losses": 3,
-      "draws": 2,
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
       "games": 5,
       "win_rate": 20.0
     },
     {
-      "player_name": "Adrian Greve",
-      "detachment": "Infernal Lance",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/ruRCMtTszM5U",
+      "player_name": "Jeff Williams",
+      "detachment": "Helhunt Lance + Hunting Warpack",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/BX5SzHUgb8md",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Fenris XIV .",
+      "detachment": "Bastions Of Tyranny + Lords Of Dread",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/PpY5u4yhZq6E",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 4,
+      "draws": 1,
+      "games": 5,
+      "win_rate": 10.0
+    },
+    {
+      "player_name": "Daniel Maiwald",
+      "detachment": "",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/DjP8ZuBDSosv",
       "source": "bcp",
       "wins": 0,
       "losses": 5,
@@ -300,7 +557,49 @@
   ],
   "matchups": [
     {
-      "opponent_faction": "World Eaters",
+      "opponent_faction": "Tyranids",
+      "games": 9,
+      "wins": 6,
+      "win_rate": 66.7,
+      "first_turn": {
+        "win_rate": 71.4,
+        "games": 7
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      }
+    },
+    {
+      "opponent_faction": "T'au Empire",
+      "games": 8,
+      "wins": 3,
+      "win_rate": 37.5,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 60.0,
+        "games": 5
+      }
+    },
+    {
+      "opponent_faction": "Chaos Daemons",
+      "games": 5,
+      "wins": 2,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": 25.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      }
+    },
+    {
+      "opponent_faction": "Orks",
       "games": 5,
       "wins": 2,
       "win_rate": 40.0,
@@ -312,37 +611,23 @@
         "win_rate": 50.0,
         "games": 2
       }
-    },
-    {
-      "opponent_faction": "Necrons",
-      "games": 5,
-      "wins": 3,
-      "win_rate": 60.0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      }
     }
   ],
   "timeline": [
     {
-      "week": "2026-W46",
-      "lists": 8,
-      "games": 35,
-      "win_rate": 41.4,
-      "total_lists": 313,
-      "play_rate": 2.6,
+      "week": "2026-W47",
+      "lists": 16,
+      "games": 80,
+      "win_rate": 53.1,
+      "total_lists": 800,
+      "play_rate": 2.0,
       "first_turn": {
-        "win_rate": 42.9,
-        "games": 21
+        "win_rate": 57.0,
+        "games": 50
       },
       "second_turn": {
-        "win_rate": 39.3,
-        "games": 14
+        "win_rate": 46.7,
+        "games": 30
       }
     }
   ]

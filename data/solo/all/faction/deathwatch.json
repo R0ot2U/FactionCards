@@ -1,36 +1,36 @@
 {
   "faction": "Deathwatch",
   "slug": "deathwatch",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "window_days": 9999,
   "event_type": "solo",
-  "lists": 147,
-  "games": 819,
+  "lists": 148,
+  "games": 829,
   "play_rate": 0.7,
-  "win_rate": 54.6,
+  "win_rate": 54.5,
   "trend_delta": null,
   "top_detachment": "Black Spear Task Force",
-  "ci_lower": 51.2,
+  "ci_lower": 51.1,
   "meta_health": "slightly_over",
   "x0_pct": 5.4,
-  "x1_pct": 14.3,
+  "x1_pct": 14.2,
   "tournament_wins": 5,
   "first_turn": {
-    "win_rate": 56.7,
-    "games": 379
+    "win_rate": 56.3,
+    "games": 382
   },
   "second_turn": {
     "win_rate": 50.1,
-    "games": 413
+    "games": 415
   },
   "detachments": [
     {
       "detachment": "Black Spear Task Force",
       "base_archetype": "Deathwatch \u2014 Black Spear Task Force",
       "lists": 123,
-      "games": 649,
-      "play_rate": 83.7,
-      "win_rate": 54.2,
+      "games": 654,
+      "play_rate": 83.1,
+      "win_rate": 54.3,
       "x0_pct": 5.8,
       "x1_pct": 13.2,
       "tournament_wins": 5,
@@ -48,7 +48,7 @@
       "base_archetype": "Deathwatch \u2014 Bastion Task Force + Librarius Conclave",
       "lists": 7,
       "games": 71,
-      "play_rate": 4.8,
+      "play_rate": 4.7,
       "win_rate": 59.2,
       "x0_pct": 0.0,
       "x1_pct": 28.6,
@@ -155,6 +155,25 @@
       "second_turn": {
         "win_rate": 66.7,
         "games": 3
+      }
+    },
+    {
+      "detachment": "Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
+      "base_archetype": "Deathwatch \u2014 Deathwatch Support + Tactical Brethren + Tacticus Attack Force",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 0.7,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 2
       }
     },
     {
@@ -276,7 +295,7 @@
     {
       "disposition": "Purge the Foe",
       "lists": 106,
-      "play_rate": 72.1,
+      "play_rate": 71.6,
       "win_rate": 53.4,
       "x0_pct": 5.7,
       "x1_pct": 13.2,
@@ -292,25 +311,25 @@
     },
     {
       "disposition": "Priority Assets",
-      "lists": 22,
-      "play_rate": 15.0,
-      "win_rate": 49.6,
-      "x0_pct": 4.5,
-      "x1_pct": 9.1,
-      "games": 141.0,
+      "lists": 23,
+      "play_rate": 15.5,
+      "win_rate": 48.6,
+      "x0_pct": 4.3,
+      "x1_pct": 8.7,
+      "games": 146.0,
       "first_turn": {
-        "win_rate": 46.8,
-        "games": 62
+        "win_rate": 44.6,
+        "games": 65
       },
       "second_turn": {
         "win_rate": 51.9,
-        "games": 79
+        "games": 81
       }
     },
     {
       "disposition": "Take and Hold",
       "lists": 15,
-      "play_rate": 10.2,
+      "play_rate": 10.1,
       "win_rate": 63.2,
       "x0_pct": 6.7,
       "x1_pct": 33.3,
@@ -345,61 +364,61 @@
       "disposition": "Reconnaissance",
       "lists": 2,
       "play_rate": 1.4,
-      "win_rate": 71.4,
+      "win_rate": 69.7,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
-      "games": 28.0,
+      "games": 33.0,
       "first_turn": {
-        "win_rate": 90.0,
-        "games": 10
+        "win_rate": 76.9,
+        "games": 13
       },
       "second_turn": {
-        "win_rate": 61.1,
-        "games": 18
+        "win_rate": 65.0,
+        "games": 20
       }
     }
   ],
   "disposition_matchups": [
     {
       "opponent_disposition": "Take and Hold",
-      "games": 231,
-      "wins": 127,
+      "games": 233,
+      "wins": 128,
       "win_rate": 55.2,
       "first_turn": {
-        "win_rate": 59.8,
-        "games": 112
+        "win_rate": 59.3,
+        "games": 113
       },
       "second_turn": {
-        "win_rate": 50.8,
-        "games": 119
-      }
-    },
-    {
-      "opponent_disposition": "Purge the Foe",
-      "games": 202,
-      "wins": 106,
-      "win_rate": 52.7,
-      "first_turn": {
-        "win_rate": 56.3,
-        "games": 87
-      },
-      "second_turn": {
-        "win_rate": 50.4,
-        "games": 114
+        "win_rate": 51.2,
+        "games": 120
       }
     },
     {
       "opponent_disposition": "Priority Assets",
-      "games": 202,
+      "games": 205,
       "wins": 110,
-      "win_rate": 54.5,
+      "win_rate": 53.7,
       "first_turn": {
-        "win_rate": 55.4,
-        "games": 101
+        "win_rate": 54.4,
+        "games": 103
       },
       "second_turn": {
-        "win_rate": 53.5,
-        "games": 101
+        "win_rate": 52.9,
+        "games": 102
+      }
+    },
+    {
+      "opponent_disposition": "Purge the Foe",
+      "games": 204,
+      "wins": 107,
+      "win_rate": 52.7,
+      "first_turn": {
+        "win_rate": 55.7,
+        "games": 88
+      },
+      "second_turn": {
+        "win_rate": 50.9,
+        "games": 115
       }
     },
     {
@@ -418,12 +437,12 @@
     },
     {
       "opponent_disposition": "Disruption",
-      "games": 55,
-      "wins": 29,
-      "win_rate": 53.6,
+      "games": 56,
+      "wins": 30,
+      "win_rate": 54.5,
       "first_turn": {
-        "win_rate": 55.8,
-        "games": 26
+        "win_rate": 57.4,
+        "games": 27
       },
       "second_turn": {
         "win_rate": 51.7,
@@ -480,12 +499,12 @@
     {
       "disposition": "Priority Assets",
       "opponent_disposition": "Take and Hold",
-      "games": 38,
+      "games": 39,
       "wins": 21,
-      "win_rate": 56.6,
+      "win_rate": 55.1,
       "first_turn": {
-        "win_rate": 66.7,
-        "games": 18
+        "win_rate": 63.2,
+        "games": 19
       },
       "second_turn": {
         "win_rate": 47.5,
@@ -495,16 +514,16 @@
     {
       "disposition": "Priority Assets",
       "opponent_disposition": "Priority Assets",
-      "games": 32,
+      "games": 34,
       "wins": 14,
-      "win_rate": 43.8,
+      "win_rate": 41.2,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 15
+        "win_rate": 31.2,
+        "games": 16
       },
       "second_turn": {
-        "win_rate": 52.9,
-        "games": 17
+        "win_rate": 50.0,
+        "games": 18
       }
     },
     {
@@ -615,12 +634,12 @@
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Priority Assets",
-      "games": 8,
+      "games": 9,
       "wins": 7,
-      "win_rate": 87.5,
+      "win_rate": 77.8,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
+        "win_rate": 75.0,
+        "games": 4
       },
       "second_turn": {
         "win_rate": 80.0,
@@ -630,31 +649,31 @@
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Purge the Foe",
-      "games": 7,
-      "wins": 5,
-      "win_rate": 71.4,
+      "games": 9,
+      "wins": 6,
+      "win_rate": 66.7,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
+        "win_rate": 75.0,
+        "games": 4
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 4
+        "win_rate": 60.0,
+        "games": 5
       }
     },
     {
       "disposition": "Reconnaissance",
       "opponent_disposition": "Take and Hold",
-      "games": 6,
-      "wins": 4,
-      "win_rate": 66.7,
+      "games": 7,
+      "wins": 5,
+      "win_rate": 71.4,
       "first_turn": {
         "win_rate": 100.0,
         "games": 1
       },
       "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 66.7,
+        "games": 6
       }
     },
     {
@@ -978,12 +997,12 @@
   "matchups": [
     {
       "opponent_faction": "Space Marines (Astartes)",
-      "games": 65,
+      "games": 66,
       "wins": 37,
-      "win_rate": 56.9,
+      "win_rate": 56.1,
       "first_turn": {
-        "win_rate": 73.5,
-        "games": 34
+        "win_rate": 71.4,
+        "games": 35
       },
       "second_turn": {
         "win_rate": 38.7,
@@ -1006,26 +1025,26 @@
     },
     {
       "opponent_faction": "Adeptus Custodes",
-      "games": 48,
-      "wins": 31,
-      "win_rate": 64.6,
+      "games": 51,
+      "wins": 33,
+      "win_rate": 64.7,
       "first_turn": {
-        "win_rate": 60.9,
-        "games": 23
+        "win_rate": 58.3,
+        "games": 24
       },
       "second_turn": {
-        "win_rate": 68.0,
-        "games": 25
+        "win_rate": 70.4,
+        "games": 27
       }
     },
     {
       "opponent_faction": "Necrons",
-      "games": 43,
+      "games": 44,
       "wins": 24,
-      "win_rate": 55.8,
+      "win_rate": 54.5,
       "first_turn": {
-        "win_rate": 60.0,
-        "games": 10
+        "win_rate": 54.5,
+        "games": 11
       },
       "second_turn": {
         "win_rate": 54.5,
@@ -1048,16 +1067,16 @@
     },
     {
       "opponent_faction": "Emperor's Children",
-      "games": 38,
+      "games": 39,
       "wins": 19,
-      "win_rate": 50.0,
+      "win_rate": 48.7,
       "first_turn": {
         "win_rate": 60.0,
         "games": 15
       },
       "second_turn": {
-        "win_rate": 43.5,
-        "games": 23
+        "win_rate": 41.7,
+        "games": 24
       }
     },
     {
@@ -1118,12 +1137,12 @@
     },
     {
       "opponent_faction": "Death Guard",
-      "games": 33,
+      "games": 34,
       "wins": 19,
-      "win_rate": 59.1,
+      "win_rate": 57.4,
       "first_turn": {
-        "win_rate": 71.9,
-        "games": 16
+        "win_rate": 67.6,
+        "games": 17
       },
       "second_turn": {
         "win_rate": 47.1,
@@ -1215,6 +1234,20 @@
       }
     },
     {
+      "opponent_faction": "Chaos Knights",
+      "games": 23,
+      "wins": 13,
+      "win_rate": 56.5,
+      "first_turn": {
+        "win_rate": 69.2,
+        "games": 13
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 10
+      }
+    },
+    {
       "opponent_faction": "Adeptus Mechanicus",
       "games": 22,
       "wins": 8,
@@ -1226,20 +1259,6 @@
       "second_turn": {
         "win_rate": 50.0,
         "games": 14
-      }
-    },
-    {
-      "opponent_faction": "Chaos Knights",
-      "games": 22,
-      "wins": 13,
-      "win_rate": 59.1,
-      "first_turn": {
-        "win_rate": 75.0,
-        "games": 12
-      },
-      "second_turn": {
-        "win_rate": 40.0,
-        "games": 10
       }
     },
     {
@@ -1258,12 +1277,12 @@
     },
     {
       "opponent_faction": "Drukhari",
-      "games": 20,
-      "wins": 11,
-      "win_rate": 55.0,
+      "games": 21,
+      "wins": 12,
+      "win_rate": 57.1,
       "first_turn": {
-        "win_rate": 37.5,
-        "games": 8
+        "win_rate": 44.4,
+        "games": 9
       },
       "second_turn": {
         "win_rate": 66.7,
@@ -1692,6 +1711,22 @@
       "second_turn": {
         "win_rate": 41.7,
         "games": 12
+      }
+    },
+    {
+      "week": "2026-W47",
+      "lists": 1,
+      "games": 10,
+      "win_rate": 40.0,
+      "total_lists": 529,
+      "play_rate": 0.2,
+      "first_turn": {
+        "win_rate": 16.7,
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 75.0,
+        "games": 4
       }
     }
   ]
