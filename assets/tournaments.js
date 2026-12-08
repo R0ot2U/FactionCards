@@ -351,6 +351,7 @@ async function init() {
     });
   });
 
+  renderEraButtons(document.getElementById("dataslate-btns"), currentDataslateEra);
   // Dataslate era buttons — client-side filter (no new data fetch)
   document.querySelectorAll("#dataslate-btns .btn").forEach(btn => {
     btn.addEventListener("click", () => {

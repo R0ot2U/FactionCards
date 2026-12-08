@@ -16,6 +16,7 @@
   <span class="subtitle" id="window-label"></span>
   <span class="spacer"></span>
   <a class="nav-link" href="index.html">Factions</a>
+  <a class="nav-link" href="tierlist.html">Tier List</a>
   <a class="nav-link" href="players.html">Players</a>
   <a class="nav-link" href="countries.html">Countries</a>
   <a class="nav-link" href="tournaments.html">Tournaments</a>
@@ -51,6 +52,16 @@
   </div>
 
   <div id="content" class="loading">Loading faction data…</div>
+
+  <div class="panel" id="detachment-tier-panel">
+    <div class="panel-title">Detachment Tier List <span class="panel-note" id="det-tier-note"></span></div>
+    <div class="controls">
+      <div class="btn-group" id="era-btns" role="group" aria-label="Dataslate filter (detachment tier list only)"></div>
+      <span style="color:var(--dim);font-size:0.75rem;">Dataslate filter applies to this tier list only</span>
+    </div>
+    <div id="detachment-tier" class="loading">Loading detachment tiers…</div>
+    <p class="tier-note">Each tile is a detachment combination, tiered by fixed win-rate bands (S ≥ 58% … F &lt; 36%). Uses the window, event type and turn filters above.</p>
+  </div>
 </main>
 
 <footer id="site-footer"></footer>

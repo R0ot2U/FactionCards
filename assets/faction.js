@@ -4,6 +4,7 @@ let currentSlug = "";
 let currentEventType = getEventType();
 let currentWindow = getWindow();
 let currentTurnFilter = getTurnFilter();
+let currentEra = getDataslateEra();
 
 async function loadFactionData(slug, eventType, windowDays) {
   const backUrl = `index.html?event_type=${encodeURIComponent(eventType)}&window=${encodeURIComponent(windowDays)}`;
@@ -56,10 +57,43 @@ async function loadFactionData(slug, eventType, windowDays) {
   return { data, manifest, backUrl, usedFallback, mapData };
 }
 
+// Detachment-combination tier list (independent of the main faction bundle; honours the
+// window / event type / turn filters plus its own dataslate era filter).
+async function renderDetachmentTiers() {
+  const box = document.getElementById("detachment-tier");
+  const note = document.getElementById("det-tier-note");
+  if (!box) return;
+  let r;
+  try {
+    r = await loadTierData(dataRoot(currentEventType, currentWindow), currentEra);
+  } catch (_) {
+    box.className = "empty";
+    box.textContent = "No detachment tier data for this window / event type.";
+    note.textContent = "";
+    return;
+  }
+  const fac = (r.data.factions || []).find(f => f.slug === currentSlug);
+  if (!fac || !fac.detachments?.length) {
+    box.className = "empty";
+    box.textContent = "No detachment data for this faction in this selection.";
+    note.textContent = "";
+    return;
+  }
+  box.className = "";
+  const minGames = r.data.min_games ?? 5;
+  const items = fac.detachments.map(d => ({ name: d.detachment, obj: d, lists: d.lists }));
+  const { shown, hidden } = renderTiers(box, items, { minGames, kind: "chip" });
+  const parts = [`${shown} combinations`];
+  if (hidden) parts.push(`${hidden} hidden (< ${minGames} games)`);
+  if (r.fellBack) parts.push(`no ${eraLabel(currentEra)} data — showing all eras`);
+  note.textContent = `(${parts.join(" · ")}${turnLabel()})`;
+}
+
 function renderFactionPage(result) {
   if (!result) return;
 
   const { data, manifest, backUrl, usedFallback, mapData } = result;
+  renderDetachmentTiers();
 
   // Update links
   const backLink = document.getElementById("back-link");
@@ -256,6 +290,17 @@ async function init() {
   document.querySelectorAll("#turn-filter-btns .btn").forEach(b => {
     b.classList.toggle("active", b.dataset.val === currentTurnFilter);
   });
+
+  renderEraButtons(document.getElementById("era-btns"), currentEra);
+  document.querySelectorAll("#era-btns .btn").forEach(btn => btn.addEventListener("click", () => {
+    if (btn.dataset.val === currentEra) return;
+    currentEra = btn.dataset.val;
+    document.querySelectorAll("#era-btns .btn").forEach(b => b.classList.toggle("active", b === btn));
+    const url = new URL(window.location);
+    if (currentEra === "all") url.searchParams.delete("dataslate_era"); else url.searchParams.set("dataslate_era", currentEra);
+    history.replaceState(null, "", url);
+    renderDetachmentTiers();
+  }));
 
   // Set up filter button handlers (once)
   setupFilterButtons();

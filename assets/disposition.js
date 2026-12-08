@@ -5,7 +5,7 @@ let dispositionManifest = null;
 let currentEventType = getEventType();
 let currentWindow = getWindow();
 let currentDisposition = getDisposition();
-let currentDataslateEra = getDataslateEra();  // all | launch | 2026-07-22
+let currentDataslateEra = getDataslateEra();  // a DATASLATE_ERAS value (see app.js)
 
 function getDisposition() {
   const params = new URLSearchParams(window.location.search);

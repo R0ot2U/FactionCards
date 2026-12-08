@@ -20,7 +20,7 @@ let allData = null;
 let manifest = {};
 let currentEventType = getEventType();
 let currentWindow = getWindow();
-let currentDataslateEra = getDataslateEra();  // all | launch | 2026-07-22
+let currentDataslateEra = getDataslateEra();  // a DATASLATE_ERAS value (see app.js)
 let currentDispositionTab = DISPOSITIONS[0];
 let currentArmiesDetachmentsMode = "armies";
 let currentTopSortBy = "win_rate";
@@ -545,6 +545,7 @@ function wireFilterButtons() {
     });
   });
 
+  renderEraButtons(document.getElementById("dataslate-btns"), currentDataslateEra);
   // Dataslate era toggle — re-fetches the era-scoped bundle (no client-side filter,
   // since disposition stats are pre-aggregated per era server-side).
   document.querySelectorAll("#dataslate-btns .btn").forEach(btn => {

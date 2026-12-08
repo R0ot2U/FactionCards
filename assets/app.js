@@ -13,7 +13,8 @@ const DATASLATE_ERAS = [
   { value: "launch", label: "Launch", title: "Pre-dataslate (before 2026-07-22)" },
   { value: "2026-07-22", label: "Dataslate 1", badge: "DS1", title: "First dataslate (2026-07-22 to 2026-08-25)" },
   { value: "2026-08-26", label: "Dataslate 2", badge: "DS2", title: "Second dataslate (2026-08-26 to 2026-09-29)" },
-  { value: "2026-09-30", label: "Dataslate 3", badge: "DS3", title: "Third dataslate (2026-09-30+)" },
+  { value: "2026-09-30", label: "Dataslate 3", badge: "DS3", title: "Third dataslate (2026-09-30 to 2026-12-08)" },
+  { value: "2026-12-09", label: "Dataslate 4", badge: "DS4", title: "Fourth dataslate (2026-12-09+)" },
 ];
 
 // Cache manifest loaded once on page load
@@ -315,4 +316,116 @@ if (typeof window !== 'undefined' && typeof MutationObserver !== 'undefined') {
   });
 
   window.addEventListener('resize', debounce(hideModebarOnMobile, 250));
+}
+
+
+// ── Tier lists ────────────────────────────────────────────────────────────────
+// Shared by tierlist.html (factions) and faction.html (detachment combinations).
+// Same fixed win-rate bands as the TNIRankings tier list (percent here, since the
+// site data stores win_rate as 0–100). Bands are absolute, not percentile ranks, so
+// a tier can legitimately be empty or crowded as the meta shifts.
+const TIERS = [
+  { key: "S", min: 58, color: "#f5c518" },
+  { key: "A", min: 54, color: "#4caf50" },
+  { key: "B", min: 50, color: "#8bc34a" },
+  { key: "C", min: 46, color: "#ffc107" },
+  { key: "D", min: 42, color: "#ff9800" },
+  { key: "E", min: 36, color: "#ff5722" },
+  { key: "F", min: -Infinity, color: "#f44336" },
+];
+
+function tierFor(winRatePct) {
+  return TIERS.find(t => winRatePct >= t.min) || TIERS[TIERS.length - 1];
+}
+
+function tierEsc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// Faction image slug: lowercase, non a-z0-9 runs collapsed to "-" (assets/factions/<slug>.png).
+function tierImageSlug(name) {
+  return (name || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+function tierInitials(name) {
+  const words = (name || "").split(/[\s(),'-]+/).filter(Boolean);
+  return words.slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
+}
+
+// Fetch tierlist[.era].json for a data root, falling back to the all-era bundle when
+// that era has no data for the window. Resolves {data, fellBack}; rejects if neither loads.
+async function loadTierData(root, era) {
+  if (era && era !== "all") {
+    try {
+      return { data: await fetchJSON(`${root}/tierlist.${era}.json`), fellBack: false };
+    } catch (_) { /* fall through to all-era */ }
+    return { data: await fetchJSON(`${root}/tierlist.json`), fellBack: true };
+  }
+  return { data: await fetchJSON(`${root}/tierlist.json`), fellBack: false };
+}
+
+// Build dataslate-era buttons (from DATASLATE_ERAS) inside `el`, marking `current` active.
+function renderEraButtons(el, current) {
+  if (!el) return;
+  el.innerHTML = DATASLATE_ERAS.map(e =>
+    `<button class="btn${e.value === current ? " active" : ""}" data-val="${e.value}"${e.title ? ` title="${tierEsc(e.title)}"` : ""}>${tierEsc(e.label)}</button>`
+  ).join("");
+}
+
+// Render S–F rows into `container`.
+// items: [{name, obj, href?}] where obj carries win_rate/games (+ first_turn/second_turn) —
+//        the current turn filter picks which win rate/games are used (ftWinRate/ftGames).
+// opts:  {minGames, kind: "tile" | "chip"}
+// Returns {shown, hidden} (hidden = items dropped for too few games or no data).
+function renderTiers(container, items, opts = {}) {
+  const minGames = opts.minGames ?? 5;
+  const kind = opts.kind || "tile";
+  const buckets = new Map(TIERS.map(t => [t.key, []]));
+  let shown = 0, hidden = 0;
+
+  for (const it of items) {
+    const wr = ftWinRate(it.obj);
+    const games = ftGames(it.obj);
+    if (wr == null || games < minGames) { hidden++; continue; }
+    buckets.get(tierFor(wr).key).push({ ...it, wr, games });
+    shown++;
+  }
+  for (const list of buckets.values()) list.sort((a, b) => b.wr - a.wr);
+
+  const tile = it => {
+    const inner = `
+      <div class="tier-tile-img-wrap">
+        <img src="assets/factions/${tierImageSlug(it.name)}.png" alt="${tierEsc(it.name)}" loading="lazy"
+             onerror="this.onerror=null;this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="tier-tile-fallback" style="display:none;">${tierEsc(tierInitials(it.name))}</div>
+      </div>
+      <div class="tier-tile-name">${tierEsc(it.name)}</div>
+      <div class="tier-tile-wr" title="${it.games} games">${it.wr.toFixed(1)}% · ${it.games}g</div>`;
+    return it.href
+      ? `<a class="tier-tile" href="${tierEsc(it.href)}">${inner}</a>`
+      : `<div class="tier-tile">${inner}</div>`;
+  };
+  const chip = it => `
+    <div class="tier-chip">
+      <div class="tier-chip-name">${tierEsc(it.name)}</div>
+      <div class="tier-chip-meta">${it.wr.toFixed(1)}% · ${it.games} games${it.lists != null ? ` · ${it.lists} list${it.lists === 1 ? "" : "s"}` : ""}</div>
+    </div>`;
+  const render = kind === "chip" ? chip : tile;
+
+  container.innerHTML = TIERS.map((t, i) => {
+    const list = buckets.get(t.key);
+    const range = t.min === -Infinity ? `< ${TIERS[i - 1].min}%` : `≥ ${t.min}%`;
+    const body = list.length ? list.map(render).join("") : `<div class="tier-empty">None in this tier.</div>`;
+    return `
+      <div class="tier-row">
+        <div class="tier-badge" style="background:${t.color}">
+          <div>${t.key}</div>
+          <div class="tier-badge-range">${range}</div>
+        </div>
+        <div class="tier-body">${body}</div>
+      </div>`;
+  }).join("");
+
+  return { shown, hidden };
 }
