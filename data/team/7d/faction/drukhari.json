@@ -1,92 +1,54 @@
 {
   "faction": "Drukhari",
   "slug": "drukhari",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 7,
   "event_type": "team",
-  "lists": 5,
-  "games": 25,
-  "play_rate": 1.4,
-  "win_rate": 32.0,
-  "trend_delta": -8.7,
-  "top_detachment": "Exhibition Of Slaughter + Skysplinter Assault",
-  "ci_lower": 17.2,
+  "lists": 4,
+  "games": 20,
+  "play_rate": 1.7,
+  "win_rate": 42.5,
+  "trend_delta": 10.5,
+  "top_detachment": "Exhibition Of Slaughter + Reaper's Wager",
+  "ci_lower": 23.8,
   "meta_health": "strongly_under",
   "x0_pct": 0.0,
-  "x1_pct": 0.0,
+  "x1_pct": 25.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 41.7,
+    "win_rate": 37.5,
     "games": 12
   },
   "second_turn": {
-    "win_rate": 23.1,
-    "games": 13
+    "win_rate": 50.0,
+    "games": 8
   },
   "detachments": [
     {
-      "detachment": "Exhibition Of Slaughter + Skysplinter Assault",
-      "base_archetype": "Drukhari \u2014 Exhibition Of Slaughter + Skysplinter Assault",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 40.0,
-      "win_rate": 30.0,
+      "detachment": "Exhibition Of Slaughter + Reaper's Wager",
+      "base_archetype": "Drukhari \u2014 Exhibition Of Slaughter + Reaper's Wager",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 25.0,
+      "win_rate": 80.0,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
+      "x1_pct": 100.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 40.0,
-        "games": 5
+        "win_rate": 66.7,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 20.0,
-        "games": 5
+        "win_rate": 100.0,
+        "games": 2
       }
     },
     {
-      "detachment": "Exhibition Of Slaughter + Realspace Raiders",
-      "base_archetype": "Drukhari \u2014 Exhibition Of Slaughter + Realspace Raiders",
+      "detachment": "Skysplinter Assault",
+      "base_archetype": "Drukhari \u2014 Skysplinter Assault",
       "lists": 1,
       "games": 5,
-      "play_rate": 20.0,
-      "win_rate": 0.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 1
-      },
-      "second_turn": {
-        "win_rate": 0.0,
-        "games": 4
-      }
-    },
-    {
-      "detachment": "Exhibition Of Slaughter + Kabalite Cartel",
-      "base_archetype": "Drukhari \u2014 Exhibition Of Slaughter + Kabalite Cartel",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 20.0,
-      "win_rate": 40.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 0.0,
-        "games": 1
-      }
-    },
-    {
-      "detachment": "Skysplinter Assault + Tools Of Torment",
-      "base_archetype": "Drukhari \u2014 Skysplinter Assault + Tools Of Torment",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 20.0,
+      "play_rate": 25.0,
       "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
@@ -99,24 +61,60 @@
         "win_rate": 66.7,
         "games": 3
       }
+    },
+    {
+      "detachment": "Exhibition Of Slaughter + Kabalite Cartel",
+      "base_archetype": "Drukhari \u2014 Exhibition Of Slaughter + Kabalite Cartel",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 25.0,
+      "win_rate": 0.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 1
+      }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 5,
-      "play_rate": 100.0,
-      "win_rate": 32.0,
+      "lists": 3,
+      "play_rate": 75.0,
+      "win_rate": 56.7,
       "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 25.0,
+      "x1_pct": 33.3,
+      "games": 15.0,
       "first_turn": {
-        "win_rate": 41.7,
-        "games": 12
+        "win_rate": 56.2,
+        "games": 8
       },
       "second_turn": {
-        "win_rate": 23.1,
-        "games": 13
+        "win_rate": 57.1,
+        "games": 7
+      }
+    },
+    {
+      "disposition": "Disruption",
+      "lists": 1,
+      "play_rate": 25.0,
+      "win_rate": 0.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 1
       }
     }
   ],
@@ -124,41 +122,38 @@
   "disposition_cross": [
     {
       "disposition": "Reconnaissance",
-      "opponent_disposition": "Priority Assets",
-      "games": 7,
-      "wins": 2,
-      "win_rate": 28.6,
+      "opponent_disposition": "Purge the Foe",
+      "games": 6,
+      "wins": 3,
+      "win_rate": 58.3,
       "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 0.0,
+        "win_rate": 62.5,
         "games": 4
-      }
-    },
-    {
-      "disposition": "Reconnaissance",
-      "opponent_disposition": "Take and Hold",
-      "games": 5,
-      "wins": 0,
-      "win_rate": 0.0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 3
+        "win_rate": 50.0,
+        "games": 2
       }
     }
   ],
   "top_players": [
     {
-      "player_name": "Joritz Diaz",
-      "detachment": "Skysplinter Assault + Tools Of Torment",
+      "player_name": "Jonhy  Segura",
+      "detachment": "Exhibition Of Slaughter + Reaper's Wager",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/cp4A6BFMqrqb",
+      "list_url": "https://www.bestcoastpairings.com/list/2X8QRhuoB3wF",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "Nacho Jhinbe",
+      "detachment": "Skysplinter Assault",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/euzRMzZm2qzi",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -167,46 +162,22 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Matt Hearne",
-      "detachment": "Exhibition Of Slaughter + Skysplinter Assault",
+      "player_name": "Alberto P\u00e9rez Ventana Pallares",
+      "detachment": "",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/IESY7QR3MqtI",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Bill Inglis",
-      "detachment": "Exhibition Of Slaughter + Kabalite Cartel",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/BSk8ZwgmMO4i",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Jia Wei Tan",
-      "detachment": "Exhibition Of Slaughter + Skysplinter Assault",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/h20fBUIVVBr3",
+      "list_url": "https://www.bestcoastpairings.com/list/SjC658Nthl2r",
       "source": "bcp",
       "wins": 1,
-      "losses": 4,
-      "draws": 0,
+      "losses": 3,
+      "draws": 1,
       "games": 5,
-      "win_rate": 20.0
+      "win_rate": 30.0
     },
     {
-      "player_name": "Robert Saunders",
-      "detachment": "Exhibition Of Slaughter + Realspace Raiders",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/EgIzRM9RasqC",
+      "player_name": "Fernando Iba\u00f1ez Rivero",
+      "detachment": "Exhibition Of Slaughter + Kabalite Cartel",
+      "disposition": "Disruption",
+      "list_url": "https://www.bestcoastpairings.com/list/2c17cn8SHEde",
       "source": "bcp",
       "wins": 0,
       "losses": 5,
@@ -218,19 +189,19 @@
   "matchups": [],
   "timeline": [
     {
-      "week": "2026-W48",
-      "lists": 5,
-      "games": 25,
-      "win_rate": 32.0,
-      "total_lists": 347,
-      "play_rate": 1.4,
+      "week": "2026-W49",
+      "lists": 4,
+      "games": 20,
+      "win_rate": 42.5,
+      "total_lists": 229,
+      "play_rate": 1.7,
       "first_turn": {
-        "win_rate": 41.7,
+        "win_rate": 37.5,
         "games": 12
       },
       "second_turn": {
-        "win_rate": 23.1,
-        "games": 13
+        "win_rate": 50.0,
+        "games": 8
       }
     }
   ]

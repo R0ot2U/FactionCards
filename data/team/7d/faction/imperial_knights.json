@@ -1,268 +1,195 @@
 {
   "faction": "Imperial Knights",
   "slug": "imperial_knights",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 7,
   "event_type": "team",
-  "lists": 9,
-  "games": 45,
-  "play_rate": 2.6,
-  "win_rate": 45.6,
-  "trend_delta": -0.1,
-  "top_detachment": "Dominus Foebreakers + Valourstrike Lance",
-  "ci_lower": 31.9,
+  "lists": 7,
+  "games": 35,
+  "play_rate": 3.1,
+  "win_rate": 42.9,
+  "trend_delta": -2.7,
+  "top_detachment": "Freeblade Company",
+  "ci_lower": 28.0,
   "meta_health": "strongly_under",
-  "x0_pct": 0.0,
+  "x0_pct": 14.3,
   "x1_pct": 0.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 46.2,
+    "win_rate": 57.7,
     "games": 13
   },
   "second_turn": {
-    "win_rate": 45.3,
-    "games": 32
+    "win_rate": 34.1,
+    "games": 22
   },
   "detachments": [
     {
-      "detachment": "Dominus Foebreakers + Valourstrike Lance",
-      "base_archetype": "Imperial Knights \u2014 Dominus Foebreakers + Valourstrike Lance",
-      "lists": 4,
-      "games": 20,
-      "play_rate": 44.4,
-      "win_rate": 55.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 57.1,
-        "games": 7
-      },
-      "second_turn": {
-        "win_rate": 53.8,
-        "games": 13
-      }
-    },
-    {
       "detachment": "Freeblade Company",
       "base_archetype": "Imperial Knights \u2014 Freeblade Company",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 22.2,
-      "win_rate": 35.0,
-      "x0_pct": 0.0,
+      "lists": 4,
+      "games": 20,
+      "play_rate": 57.1,
+      "win_rate": 40.0,
+      "x0_pct": 25.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
+        "win_rate": 66.7,
+        "games": 6
       },
       "second_turn": {
-        "win_rate": 43.8,
-        "games": 8
+        "win_rate": 28.6,
+        "games": 14
       }
     },
     {
-      "detachment": "Questoris Companions",
-      "base_archetype": "Imperial Knights \u2014 Questoris Companions",
+      "detachment": "Dominus Foebreakers + Valourstrike Lance",
+      "base_archetype": "Imperial Knights \u2014 Dominus Foebreakers + Valourstrike Lance",
       "lists": 1,
       "games": 5,
-      "play_rate": 11.1,
-      "win_rate": 60.0,
+      "play_rate": 14.3,
+      "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": null,
-        "games": 0
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    }
-  ],
-  "dispositions": [
-    {
-      "disposition": "Priority Assets",
-      "lists": 5,
-      "play_rate": 55.6,
-      "win_rate": 48.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 25.0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 8
-      },
-      "second_turn": {
-        "win_rate": 47.1,
-        "games": 17
-      }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "lists": 3,
-      "play_rate": 33.3,
-      "win_rate": 36.7,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 15.0,
-      "first_turn": {
-        "win_rate": 40.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 35.0,
-        "games": 10
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "lists": 1,
-      "play_rate": 11.1,
-      "win_rate": 60.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 5.0,
-      "first_turn": {
-        "win_rate": null,
-        "games": 0
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    }
-  ],
-  "disposition_matchups": [
-    {
-      "opponent_disposition": "Purge the Foe",
-      "games": 16,
-      "wins": 8,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 12
-      }
-    },
-    {
-      "opponent_disposition": "Take and Hold",
-      "games": 11,
-      "wins": 4,
-      "win_rate": 40.9,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 9
-      }
-    }
-  ],
-  "disposition_cross": [
-    {
-      "disposition": "Priority Assets",
-      "opponent_disposition": "Purge the Foe",
-      "games": 10,
-      "wins": 5,
-      "win_rate": 50.0,
       "first_turn": {
         "win_rate": 66.7,
         "games": 3
       },
       "second_turn": {
-        "win_rate": 42.9,
-        "games": 7
+        "win_rate": 0.0,
+        "games": 2
+      }
+    }
+  ],
+  "dispositions": [
+    {
+      "disposition": "Purge the Foe",
+      "lists": 7,
+      "play_rate": 100.0,
+      "win_rate": 42.9,
+      "x0_pct": 14.3,
+      "x1_pct": 0.0,
+      "games": 35.0,
+      "first_turn": {
+        "win_rate": 57.7,
+        "games": 13
+      },
+      "second_turn": {
+        "win_rate": 34.1,
+        "games": 22
+      }
+    }
+  ],
+  "disposition_matchups": [
+    {
+      "opponent_disposition": "Disruption",
+      "games": 10,
+      "wins": 5,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": 75.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 33.3,
+        "games": 6
+      }
+    }
+  ],
+  "disposition_cross": [
+    {
+      "disposition": "Purge the Foe",
+      "opponent_disposition": "Disruption",
+      "games": 10,
+      "wins": 5,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": 75.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 33.3,
+        "games": 6
       }
     },
     {
-      "disposition": "Priority Assets",
+      "disposition": "Purge the Foe",
+      "opponent_disposition": "Reconnaissance",
+      "games": 9,
+      "wins": 3,
+      "win_rate": 38.9,
+      "first_turn": {
+        "win_rate": 66.7,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 25.0,
+        "games": 6
+      }
+    },
+    {
+      "disposition": "Purge the Foe",
       "opponent_disposition": "Take and Hold",
       "games": 7,
       "wins": 3,
       "win_rate": 42.9,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 1
+        "win_rate": 50.0,
+        "games": 2
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 6
+        "win_rate": 40.0,
+        "games": 5
+      }
+    },
+    {
+      "disposition": "Purge the Foe",
+      "opponent_disposition": "Priority Assets",
+      "games": 6,
+      "wins": 3,
+      "win_rate": 50.0,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 3
       }
     }
   ],
   "top_players": [
     {
-      "player_name": "James Fisher",
-      "detachment": "Questoris Companions",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/36dY3CTGjfSd",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Cory Rosser",
-      "detachment": "Dominus Foebreakers + Valourstrike Lance",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/kjCPD0cmZZCs",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "\u00c1lvaro Segura",
-      "detachment": "Dominus Foebreakers + Valourstrike Lance",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/z7ycyQUBYPnX",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Josu\u00e9 Sot\u00e9s",
-      "detachment": "Dominus Foebreakers + Valourstrike Lance",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/ZGibeiEzmoLE",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Steve Peterson",
+      "player_name": "El Monje EmilioZC",
       "detachment": "Freeblade Company",
       "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/HfbhXPgkjno3",
+      "list_url": "https://www.bestcoastpairings.com/list/u41T3xVjQuTC",
       "source": "bcp",
-      "wins": 2,
-      "losses": 2,
-      "draws": 1,
+      "wins": 5,
+      "losses": 0,
+      "draws": 0,
       "games": 5,
-      "win_rate": 50.0
+      "win_rate": 100.0
     },
     {
-      "player_name": "Alain Bendoiro",
+      "player_name": "Daniel Jimenez Martin",
       "detachment": "",
       "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/Yqb9cpLFZB6k",
+      "list_url": "https://www.bestcoastpairings.com/list/xGAfb4ndJVcF",
+      "source": "bcp",
+      "wins": 3,
+      "losses": 0,
+      "draws": 2,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "Adam Ashforth",
+      "detachment": "Dominus Foebreakers + Valourstrike Lance",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/Q574XMJFrThY",
       "source": "bcp",
       "wins": 2,
       "losses": 3,
@@ -271,10 +198,10 @@
       "win_rate": 40.0
     },
     {
-      "player_name": "Jason Kwon",
-      "detachment": "Dominus Foebreakers + Valourstrike Lance",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/eHYwV2uHlAau",
+      "player_name": "Tanke Gordillo Morales",
+      "detachment": "Freeblade Company",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/NfHbT5yyaD6b",
       "source": "bcp",
       "wins": 2,
       "losses": 3,
@@ -283,10 +210,10 @@
       "win_rate": 40.0
     },
     {
-      "player_name": "Ryan Hazzard",
-      "detachment": "Freeblade Company",
+      "player_name": "Daniel Mu\u00f1oz Ballesteros",
+      "detachment": "",
       "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/2YQhDouO7rgO",
+      "list_url": "https://www.bestcoastpairings.com/list/1PhUlwVeQMXK",
       "source": "bcp",
       "wins": 1,
       "losses": 4,
@@ -295,49 +222,61 @@
       "win_rate": 20.0
     },
     {
-      "player_name": "Ricardo Rodr\u00edguez",
-      "detachment": "",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/nO29Vm5IEje8",
+      "player_name": "Ad\u00e1n Padilla",
+      "detachment": "Freeblade Company",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/HW5UFbUQS1Bz",
       "source": "bcp",
       "wins": 1,
       "losses": 4,
       "draws": 0,
       "games": 5,
       "win_rate": 20.0
+    },
+    {
+      "player_name": "Ra\u00fal  Enr\u00edquez S\u00e1ez",
+      "detachment": "Freeblade Company",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/HfY3I5sm2gIu",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
     }
   ],
   "matchups": [
     {
       "opponent_faction": "Adeptus Custodes",
-      "games": 9,
+      "games": 5,
       "wins": 1,
-      "win_rate": 11.1,
+      "win_rate": 30.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "win_rate": 37.5,
+        "games": 4
       },
       "second_turn": {
         "win_rate": 0.0,
-        "games": 7
+        "games": 1
       }
     }
   ],
   "timeline": [
     {
-      "week": "2026-W48",
-      "lists": 9,
-      "games": 45,
-      "win_rate": 45.6,
-      "total_lists": 347,
-      "play_rate": 2.6,
+      "week": "2026-W49",
+      "lists": 7,
+      "games": 35,
+      "win_rate": 42.9,
+      "total_lists": 229,
+      "play_rate": 3.1,
       "first_turn": {
-        "win_rate": 46.2,
+        "win_rate": 57.7,
         "games": 13
       },
       "second_turn": {
-        "win_rate": 45.3,
-        "games": 32
+        "win_rate": 34.1,
+        "games": 22
       }
     }
   ]

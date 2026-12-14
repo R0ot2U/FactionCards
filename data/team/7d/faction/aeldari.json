@@ -1,421 +1,195 @@
 {
   "faction": "Aeldari",
   "slug": "aeldari",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 7,
   "event_type": "team",
-  "lists": 12,
-  "games": 60,
-  "play_rate": 3.5,
-  "win_rate": 42.5,
-  "trend_delta": -6.9,
-  "top_detachment": "Armoured Warhost + Spirit Conclave",
-  "ci_lower": 30.8,
+  "lists": 6,
+  "games": 30,
+  "play_rate": 2.6,
+  "win_rate": 35.0,
+  "trend_delta": -7.5,
+  "top_detachment": "Armoured Warhost + Windrider Host",
+  "ci_lower": 20.5,
   "meta_health": "strongly_under",
-  "x0_pct": 8.3,
-  "x1_pct": 0.0,
+  "x0_pct": 0.0,
+  "x1_pct": 16.7,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 48.2,
-    "games": 28
+    "win_rate": 25.0,
+    "games": 12
   },
   "second_turn": {
-    "win_rate": 37.5,
-    "games": 32
+    "win_rate": 41.7,
+    "games": 18
   },
   "detachments": [
     {
-      "detachment": "Armoured Warhost + Spirit Conclave",
-      "base_archetype": "Aeldari \u2014 Armoured Warhost + Spirit Conclave",
+      "detachment": "Armoured Warhost + Windrider Host",
+      "base_archetype": "Aeldari \u2014 Armoured Warhost + Windrider Host",
       "lists": 2,
       "games": 10,
+      "play_rate": 33.3,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 25.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 16.7,
+        "games": 6
+      }
+    },
+    {
+      "detachment": "Aspect Host",
+      "base_archetype": "Aeldari \u2014 Aspect Host",
+      "lists": 2,
+      "games": 10,
+      "play_rate": 33.3,
+      "win_rate": 30.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 42.9,
+        "games": 7
+      }
+    },
+    {
+      "detachment": "Armoured Warhost + Seer Council",
+      "base_archetype": "Aeldari \u2014 Armoured Warhost + Seer Council",
+      "lists": 1,
+      "games": 5,
+      "play_rate": 16.7,
+      "win_rate": 80.0,
+      "x0_pct": 0.0,
+      "x1_pct": 100.0,
+      "tournament_wins": 0,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 100.0,
+        "games": 3
+      }
+    },
+    {
+      "detachment": "Armoured Warhost + Spirit Conclave",
+      "base_archetype": "Aeldari \u2014 Armoured Warhost + Spirit Conclave",
+      "lists": 1,
+      "games": 5,
       "play_rate": 16.7,
       "win_rate": 30.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 25.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 6
-      }
-    },
-    {
-      "detachment": "Armoured Warhost + Seer Council",
-      "base_archetype": "Aeldari \u2014 Armoured Warhost + Seer Council",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 16.7,
-      "win_rate": 40.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 40.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 40.0,
-        "games": 5
-      }
-    },
-    {
-      "detachment": "Fateful Performance + Warhost",
-      "base_archetype": "Aeldari \u2014 Fateful Performance + Warhost",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 20.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
         "win_rate": 33.3,
         "games": 3
-      }
-    },
-    {
-      "detachment": "Path Of The Outcast + Seer Council",
-      "base_archetype": "Aeldari \u2014 Path Of The Outcast + Seer Council",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 60.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Fateful Performance + Serpent's Brood",
-      "base_archetype": "Aeldari \u2014 Fateful Performance + Serpent's Brood",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 20.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 0.0,
-        "games": 3
-      }
-    },
-    {
-      "detachment": "Armoured Warhost + Windrider Host",
-      "base_archetype": "Aeldari \u2014 Armoured Warhost + Windrider Host",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 50.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
         "win_rate": 25.0,
         "games": 2
-      },
-      "second_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      }
-    },
-    {
-      "detachment": "Aspect Host",
-      "base_archetype": "Aeldari \u2014 Aspect Host",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 20.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    },
-    {
-      "detachment": "Path Of The Outcast + Spirit Conclave",
-      "base_archetype": "Aeldari \u2014 Path Of The Outcast + Spirit Conclave",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 100.0,
-      "x0_pct": 100.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Spirit Conclave + Twilight Flickers",
-      "base_archetype": "Aeldari \u2014 Spirit Conclave + Twilight Flickers",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 8.3,
-      "win_rate": 60.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
       }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 6,
-      "play_rate": 50.0,
-      "win_rate": 41.7,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 30.0,
-      "first_turn": {
-        "win_rate": 39.3,
-        "games": 14
-      },
-      "second_turn": {
-        "win_rate": 43.8,
-        "games": 16
-      }
-    },
-    {
-      "disposition": "Take and Hold",
       "lists": 3,
-      "play_rate": 25.0,
-      "win_rate": 53.3,
-      "x0_pct": 33.3,
+      "play_rate": 50.0,
+      "win_rate": 16.7,
+      "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 15.0,
       "first_turn": {
-        "win_rate": 71.4,
-        "games": 7
+        "win_rate": 11.1,
+        "games": 9
       },
       "second_turn": {
-        "win_rate": 37.5,
+        "win_rate": 25.0,
+        "games": 6
+      }
+    },
+    {
+      "disposition": "Priority Assets",
+      "lists": 2,
+      "play_rate": 33.3,
+      "win_rate": 70.0,
+      "x0_pct": 0.0,
+      "x1_pct": 50.0,
+      "games": 10.0,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 2
+      },
+      "second_turn": {
+        "win_rate": 75.0,
         "games": 8
       }
     },
     {
       "disposition": "Disruption",
       "lists": 1,
-      "play_rate": 8.3,
+      "play_rate": 16.7,
       "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "lists": 1,
-      "play_rate": 8.3,
-      "win_rate": 20.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 5.0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "win_rate": 100.0,
+        "games": 1
       },
       "second_turn": {
         "win_rate": 0.0,
-        "games": 3
-      }
-    },
-    {
-      "disposition": "Priority Assets",
-      "lists": 1,
-      "play_rate": 8.3,
-      "win_rate": 60.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 5.0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
+        "games": 4
       }
     }
   ],
-  "disposition_matchups": [
-    {
-      "opponent_disposition": "Take and Hold",
-      "games": 18,
-      "wins": 5,
-      "win_rate": 27.8,
-      "first_turn": {
-        "win_rate": 30.0,
-        "games": 10
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 8
-      }
-    },
-    {
-      "opponent_disposition": "Priority Assets",
-      "games": 15,
-      "wins": 3,
-      "win_rate": 20.0,
-      "first_turn": {
-        "win_rate": 25.0,
-        "games": 8
-      },
-      "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
-      }
-    },
-    {
-      "opponent_disposition": "Reconnaissance",
-      "games": 12,
-      "wins": 8,
-      "win_rate": 66.7,
-      "first_turn": {
-        "win_rate": 80.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 57.1,
-        "games": 7
-      }
-    }
-  ],
+  "disposition_matchups": [],
   "disposition_cross": [
     {
       "disposition": "Reconnaissance",
-      "opponent_disposition": "Priority Assets",
-      "games": 9,
+      "opponent_disposition": "Purge the Foe",
+      "games": 5,
       "wins": 1,
-      "win_rate": 11.1,
+      "win_rate": 30.0,
       "first_turn": {
-        "win_rate": 0.0,
-        "games": 5
+        "win_rate": 33.3,
+        "games": 3
       },
       "second_turn": {
         "win_rate": 25.0,
-        "games": 4
-      }
-    },
-    {
-      "disposition": "Reconnaissance",
-      "opponent_disposition": "Take and Hold",
-      "games": 8,
-      "wins": 2,
-      "win_rate": 25.0,
-      "first_turn": {
-        "win_rate": 25.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 4
-      }
-    },
-    {
-      "disposition": "Reconnaissance",
-      "opponent_disposition": "Reconnaissance",
-      "games": 7,
-      "wins": 5,
-      "win_rate": 71.4,
-      "first_turn": {
-        "win_rate": 100.0,
         "games": 2
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
       }
     }
   ],
   "top_players": [
     {
-      "player_name": "Fernando Mart\u00ednez",
-      "detachment": "Path Of The Outcast + Spirit Conclave",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/ZyKT4rNgVcII",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Melinda Aldham",
-      "detachment": "Armoured Warhost + Spirit Conclave",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/AD8u87iwk4Yw",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Nic Leong",
-      "detachment": "Path Of The Outcast + Seer Council",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/xDXAqrn3Nsm4",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Dale Welten",
+      "player_name": "David Hainsworth",
       "detachment": "Armoured Warhost + Seer Council",
       "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/aXfaWqOmTXLj",
+      "list_url": "https://www.bestcoastpairings.com/list/UbM9gLs4ESBA",
+      "source": "bcp",
+      "wins": 4,
+      "losses": 1,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 80.0
+    },
+    {
+      "player_name": "Alejandro Capi Caparr\u00f3s",
+      "detachment": "Aspect Host",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/aaW7iJmTa328",
       "source": "bcp",
       "wins": 3,
       "losses": 2,
@@ -424,46 +198,34 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Steven Hammond",
-      "detachment": "Spirit Conclave + Twilight Flickers",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/PR7bwsgsVazG",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 1,
-      "draws": 2,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Findlay Schofield",
-      "detachment": "Armoured Warhost + Windrider Host",
+      "player_name": "Ben Jordan",
+      "detachment": "Armoured Warhost + Spirit Conclave",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/l5VLtB9JjYg5",
+      "list_url": "https://www.bestcoastpairings.com/list/rKNfsUIC2P3X",
       "source": "bcp",
-      "wins": 2,
-      "losses": 2,
+      "wins": 1,
+      "losses": 3,
       "draws": 1,
       "games": 5,
-      "win_rate": 50.0
+      "win_rate": 30.0
     },
     {
-      "player_name": "Carlos Arricibita",
-      "detachment": "",
+      "player_name": "Mitch Daly",
+      "detachment": "Armoured Warhost + Windrider Host",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/a1ZJ2uTeGFtP",
+      "list_url": "https://www.bestcoastpairings.com/list/T5rIyauA2lgj",
       "source": "bcp",
-      "wins": 2,
-      "losses": 3,
+      "wins": 1,
+      "losses": 4,
       "draws": 0,
       "games": 5,
-      "win_rate": 40.0
+      "win_rate": 20.0
     },
     {
-      "player_name": "Chris McMiles",
-      "detachment": "Fateful Performance + Warhost",
+      "player_name": "Edward Libby",
+      "detachment": "Armoured Warhost + Windrider Host",
       "disposition": "Disruption",
-      "list_url": "https://www.bestcoastpairings.com/list/6iIj70JIyJAA",
+      "list_url": "https://www.bestcoastpairings.com/list/13Gud7JEEOM9",
       "source": "bcp",
       "wins": 1,
       "losses": 4,
@@ -472,46 +234,10 @@
       "win_rate": 20.0
     },
     {
-      "player_name": "Darel XP",
-      "detachment": "Fateful Performance + Serpent's Brood",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/VmsLxyJUNfgr",
-      "source": "bcp",
-      "wins": 1,
-      "losses": 4,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 20.0
-    },
-    {
-      "player_name": "Richard Northam",
+      "player_name": "Juan Cruz Torres",
       "detachment": "Aspect Host",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/2DXOWYhUYjiS",
-      "source": "bcp",
-      "wins": 1,
-      "losses": 4,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 20.0
-    },
-    {
-      "player_name": "Aidan Fish",
-      "detachment": "Armoured Warhost + Seer Council",
-      "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/5o4Cga23YcXz",
-      "source": "bcp",
-      "wins": 1,
-      "losses": 4,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 20.0
-    },
-    {
-      "player_name": "Brennen Duck",
-      "detachment": "Armoured Warhost + Spirit Conclave",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/46ATJGNTMLRv",
+      "list_url": "https://www.bestcoastpairings.com/list/vBSr87W2p6N9",
       "source": "bcp",
       "wins": 0,
       "losses": 5,
@@ -522,63 +248,49 @@
   ],
   "matchups": [
     {
-      "opponent_faction": "Adeptus Custodes",
-      "games": 8,
-      "wins": 3,
-      "win_rate": 43.8,
-      "first_turn": {
-        "win_rate": 62.5,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 4
-      }
-    },
-    {
-      "opponent_faction": "Leagues of Votann",
+      "opponent_faction": "Orks",
       "games": 6,
-      "wins": 1,
-      "win_rate": 16.7,
+      "wins": 0,
+      "win_rate": 8.3,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 3
+        "win_rate": 0.0,
+        "games": 2
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 3
+        "win_rate": 12.5,
+        "games": 4
       }
     },
     {
-      "opponent_faction": "Chaos Daemons",
+      "opponent_faction": "Adeptus Custodes",
       "games": 5,
-      "wins": 4,
-      "win_rate": 80.0,
+      "wins": 2,
+      "win_rate": 40.0,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
-      },
-      "second_turn": {
         "win_rate": 50.0,
         "games": 2
+      },
+      "second_turn": {
+        "win_rate": 33.3,
+        "games": 3
       }
     }
   ],
   "timeline": [
     {
-      "week": "2026-W48",
-      "lists": 12,
-      "games": 60,
-      "win_rate": 42.5,
-      "total_lists": 347,
-      "play_rate": 3.5,
+      "week": "2026-W49",
+      "lists": 6,
+      "games": 30,
+      "win_rate": 35.0,
+      "total_lists": 229,
+      "play_rate": 2.6,
       "first_turn": {
-        "win_rate": 48.2,
-        "games": 28
+        "win_rate": 25.0,
+        "games": 12
       },
       "second_turn": {
-        "win_rate": 37.5,
-        "games": 32
+        "win_rate": 41.7,
+        "games": 18
       }
     }
   ]

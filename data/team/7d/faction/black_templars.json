@@ -1,65 +1,46 @@
 {
   "faction": "Black Templars",
   "slug": "black_templars",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 7,
   "event_type": "team",
-  "lists": 2,
-  "games": 10,
-  "play_rate": 0.6,
-  "win_rate": 40.0,
-  "trend_delta": -10.0,
-  "top_detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
-  "ci_lower": 16.8,
+  "lists": 1,
+  "games": 5,
+  "play_rate": 0.4,
+  "win_rate": 60.0,
+  "trend_delta": 20.0,
+  "top_detachment": "Fist of the God-Emperor + Vow-Sworn Crusaders",
+  "ci_lower": 23.1,
   "meta_health": "strongly_under",
   "x0_pct": 0.0,
-  "x1_pct": 50.0,
+  "x1_pct": 0.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 33.3,
-    "games": 6
+    "win_rate": 0.0,
+    "games": 1
   },
   "second_turn": {
-    "win_rate": 50.0,
+    "win_rate": 75.0,
     "games": 4
   },
   "detachments": [
     {
-      "detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
+      "detachment": "Fist of the God-Emperor + Vow-Sworn Crusaders",
+      "base_archetype": "Black Templars \u2014 Fist of the God-Emperor + Vow-Sworn Crusaders",
       "lists": 1,
       "games": 5,
-      "play_rate": 50.0,
-      "win_rate": 80.0,
-      "x0_pct": 0.0,
-      "x1_pct": 100.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Gauntlet Task Force + Ironstorm Spearhead + and Marshal's Household",
-      "base_archetype": "Black Templars \u2014 Gauntlet Task Force + Ironstorm Spearhead + and Marshal's Household",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 50.0,
-      "win_rate": 0.0,
+      "play_rate": 100.0,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
         "win_rate": 0.0,
-        "games": 3
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 2
+        "win_rate": 75.0,
+        "games": 4
       }
     }
   ],
@@ -67,35 +48,18 @@
     {
       "disposition": "Take and Hold",
       "lists": 1,
-      "play_rate": 50.0,
-      "win_rate": 80.0,
-      "x0_pct": 0.0,
-      "x1_pct": 100.0,
-      "games": 5.0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      }
-    },
-    {
-      "disposition": "Priority Assets",
-      "lists": 1,
-      "play_rate": 50.0,
-      "win_rate": 0.0,
+      "play_rate": 100.0,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
         "win_rate": 0.0,
-        "games": 3
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 0.0,
-        "games": 2
+        "win_rate": 75.0,
+        "games": 4
       }
     }
   ],
@@ -103,45 +67,33 @@
   "disposition_cross": [],
   "top_players": [
     {
-      "player_name": "Shi Hong",
-      "detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
+      "player_name": "Jakub G\u0119sikowski",
+      "detachment": "Fist of the God-Emperor + Vow-Sworn Crusaders",
       "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/XPyDMYpo2CyF",
+      "list_url": "https://www.bestcoastpairings.com/list/nE8ZSLYfYlxG",
       "source": "bcp",
-      "wins": 4,
-      "losses": 1,
+      "wins": 3,
+      "losses": 2,
       "draws": 0,
       "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Alex Lee",
-      "detachment": "Gauntlet Task Force + Ironstorm Spearhead + and Marshal's Household",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/pJ9xkKFvIlqG",
-      "source": "bcp",
-      "wins": 0,
-      "losses": 5,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 0.0
+      "win_rate": 60.0
     }
   ],
   "matchups": [],
   "timeline": [
     {
-      "week": "2026-W48",
-      "lists": 2,
-      "games": 10,
-      "win_rate": 40.0,
-      "total_lists": 347,
-      "play_rate": 0.6,
+      "week": "2026-W49",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 60.0,
+      "total_lists": 229,
+      "play_rate": 0.4,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 6
+        "win_rate": 0.0,
+        "games": 1
       },
       "second_turn": {
-        "win_rate": 50.0,
+        "win_rate": 75.0,
         "games": 4
       }
     }

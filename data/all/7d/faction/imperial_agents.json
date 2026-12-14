@@ -1,65 +1,65 @@
 {
   "faction": "Imperial Agents",
   "slug": "imperial_agents",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 7,
   "event_type": "all",
-  "lists": 2,
-  "games": 13,
-  "play_rate": 0.1,
-  "win_rate": 23.1,
-  "trend_delta": -14.9,
+  "lists": 3,
+  "games": 16,
+  "play_rate": 0.3,
+  "win_rate": 40.6,
+  "trend_delta": 17.5,
   "top_detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
-  "ci_lower": 8.2,
+  "ci_lower": 20.8,
   "meta_health": "strongly_under",
   "x0_pct": 0.0,
   "x1_pct": 0.0,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 33.3,
+    "win_rate": 58.3,
     "games": 6
   },
   "second_turn": {
-    "win_rate": 14.3,
-    "games": 7
+    "win_rate": 30.0,
+    "games": 10
   },
   "detachments": [
     {
       "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
       "base_archetype": "Imperial Agents \u2014 Imperialis Fleet + Veiled Blade Elimination Force",
-      "lists": 2,
-      "games": 13,
+      "lists": 3,
+      "games": 16,
       "play_rate": 100.0,
-      "win_rate": 23.1,
+      "win_rate": 40.6,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 33.3,
+        "win_rate": 58.3,
         "games": 6
       },
       "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
+        "win_rate": 30.0,
+        "games": 10
       }
     }
   ],
   "dispositions": [
     {
       "disposition": "Reconnaissance",
-      "lists": 2,
+      "lists": 3,
       "play_rate": 100.0,
-      "win_rate": 23.1,
+      "win_rate": 40.6,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
-      "games": 13.0,
+      "games": 16.0,
       "first_turn": {
-        "win_rate": 33.3,
+        "win_rate": 58.3,
         "games": 6
       },
       "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
+        "win_rate": 30.0,
+        "games": 10
       }
     }
   ],
@@ -67,12 +67,27 @@
   "disposition_cross": [
     {
       "disposition": "Reconnaissance",
-      "opponent_disposition": "Purge the Foe",
+      "opponent_disposition": "Take and Hold",
       "games": 5,
       "wins": 2,
       "win_rate": 40.0,
       "first_turn": {
-        "win_rate": 50.0,
+        "win_rate": null,
+        "games": 0
+      },
+      "second_turn": {
+        "win_rate": 40.0,
+        "games": 5
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "opponent_disposition": "Purge the Foe",
+      "games": 5,
+      "wins": 1,
+      "win_rate": 30.0,
+      "first_turn": {
+        "win_rate": 25.0,
         "games": 2
       },
       "second_turn": {
@@ -83,46 +98,58 @@
   ],
   "top_players": [
     {
-      "player_name": "Nick \"Doots\" Toomey",
+      "player_name": "Joey Jonas",
       "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/F4ty1V3dd5L4",
+      "list_url": "https://www.bestcoastpairings.com/list/MxTsoPnQCrY6",
       "source": "bcp",
       "wins": 3,
-      "losses": 5,
+      "losses": 3,
       "draws": 0,
-      "games": 8,
-      "win_rate": 37.5
+      "games": 6,
+      "win_rate": 50.0
     },
     {
-      "player_name": "Caleb Prestwich",
+      "player_name": "Brian Luffman",
       "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
       "disposition": "Reconnaissance",
-      "list_url": "https://www.bestcoastpairings.com/list/bGvtt3P5obsI",
+      "list_url": "https://www.bestcoastpairings.com/list/KWuzuWDVxNpU",
       "source": "bcp",
-      "wins": 0,
-      "losses": 5,
+      "wins": 2,
+      "losses": 2,
+      "draws": 1,
+      "games": 5,
+      "win_rate": 50.0
+    },
+    {
+      "player_name": "Daniel Paterson",
+      "detachment": "Imperialis Fleet + Veiled Blade Elimination Force",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/jttH0wtwuXme",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
       "draws": 0,
       "games": 5,
-      "win_rate": 0.0
+      "win_rate": 20.0
     }
   ],
   "matchups": [],
   "timeline": [
     {
-      "week": "2026-W48",
-      "lists": 2,
-      "games": 13,
-      "win_rate": 23.1,
-      "total_lists": 2005,
-      "play_rate": 0.1,
+      "week": "2026-W49",
+      "lists": 3,
+      "games": 16,
+      "win_rate": 40.6,
+      "total_lists": 1068,
+      "play_rate": 0.3,
       "first_turn": {
-        "win_rate": 33.3,
+        "win_rate": 58.3,
         "games": 6
       },
       "second_turn": {
-        "win_rate": 14.3,
-        "games": 7
+        "win_rate": 30.0,
+        "games": 10
       }
     }
   ]

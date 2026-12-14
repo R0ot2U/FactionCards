@@ -1,54 +1,35 @@
 {
   "faction": "Black Templars",
   "slug": "black_templars",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 14,
   "event_type": "team",
-  "lists": 10,
-  "games": 47,
-  "play_rate": 0.9,
-  "win_rate": 47.9,
-  "trend_delta": -10.1,
-  "top_detachment": "Assault Brethren + Marshal'S Household + Tacticus Attack Force",
-  "ci_lower": 34.3,
+  "lists": 3,
+  "games": 15,
+  "play_rate": 0.5,
+  "win_rate": 46.7,
+  "trend_delta": -0.9,
+  "top_detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
+  "ci_lower": 24.8,
   "meta_health": "strongly_under",
-  "x0_pct": 10.0,
-  "x1_pct": 20.0,
+  "x0_pct": 0.0,
+  "x1_pct": 33.3,
   "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 48.1,
-    "games": 26
+    "win_rate": 28.6,
+    "games": 7
   },
   "second_turn": {
-    "win_rate": 47.6,
-    "games": 21
+    "win_rate": 62.5,
+    "games": 8
   },
   "detachments": [
-    {
-      "detachment": "Assault Brethren + Marshal'S Household + Tacticus Attack Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Marshal'S Household + Tacticus Attack Force",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 20.0,
-      "win_rate": 70.0,
-      "x0_pct": 50.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 6
-      },
-      "second_turn": {
-        "win_rate": 75.0,
-        "games": 4
-      }
-    },
     {
       "detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
       "base_archetype": "Black Templars \u2014 Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
       "lists": 1,
       "games": 5,
-      "play_rate": 10.0,
+      "play_rate": 33.3,
       "win_rate": 80.0,
       "x0_pct": 0.0,
       "x1_pct": 100.0,
@@ -63,31 +44,12 @@
       }
     },
     {
-      "detachment": "Assault Brethren + Marshal'S Household + Phobos Shadow Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Marshal'S Household + Phobos Shadow Force",
+      "detachment": "Fist of the God-Emperor + Vow-Sworn Crusaders",
+      "base_archetype": "Black Templars \u2014 Fist of the God-Emperor + Vow-Sworn Crusaders",
       "lists": 1,
       "games": 5,
-      "play_rate": 10.0,
-      "win_rate": 40.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 16.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 75.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 10.0,
-      "win_rate": 20.0,
+      "play_rate": 33.3,
+      "win_rate": 60.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "tournament_wins": 0,
@@ -96,46 +58,8 @@
         "games": 1
       },
       "second_turn": {
-        "win_rate": 25.0,
+        "win_rate": 75.0,
         "games": 4
-      }
-    },
-    {
-      "detachment": "Ironstorm Spearhead + Marshal'S Household + Tactical Brethren",
-      "base_archetype": "Black Templars \u2014 Ironstorm Spearhead + Marshal'S Household + Tactical Brethren",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 10.0,
-      "win_rate": 80.0,
-      "x0_pct": 0.0,
-      "x1_pct": 100.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      }
-    },
-    {
-      "detachment": "Assault Brethren + Ironstorm Spearhead + and Terminator Storm Force",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Ironstorm Spearhead + and Terminator Storm Force",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 10.0,
-      "win_rate": 50.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 3
       }
     },
     {
@@ -143,7 +67,7 @@
       "base_archetype": "Black Templars \u2014 Gauntlet Task Force + Ironstorm Spearhead + and Marshal's Household",
       "lists": 1,
       "games": 5,
-      "play_rate": 10.0,
+      "play_rate": 33.3,
       "win_rate": 0.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
@@ -155,91 +79,38 @@
       "second_turn": {
         "win_rate": 0.0,
         "games": 2
-      }
-    },
-    {
-      "detachment": "Assault Brethren + Gauntlet Task Force + Marshal'S Household",
-      "base_archetype": "Black Templars \u2014 Assault Brethren + Gauntlet Task Force + Marshal'S Household",
-      "lists": 1,
-      "games": 5,
-      "play_rate": 10.0,
-      "win_rate": 40.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "tournament_wins": 0,
-      "first_turn": {
-        "win_rate": 40.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": null,
-        "games": 0
       }
     }
   ],
   "dispositions": [
     {
       "disposition": "Take and Hold",
-      "lists": 4,
-      "play_rate": 40.0,
-      "win_rate": 62.5,
-      "x0_pct": 25.0,
-      "x1_pct": 25.0,
-      "games": 20.0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 9
-      },
-      "second_turn": {
-        "win_rate": 59.1,
-        "games": 11
-      }
-    },
-    {
-      "disposition": "Priority Assets",
-      "lists": 4,
-      "play_rate": 40.0,
-      "win_rate": 40.0,
+      "lists": 2,
+      "play_rate": 66.7,
+      "win_rate": 70.0,
       "x0_pct": 0.0,
-      "x1_pct": 25.0,
-      "games": 20.0,
+      "x1_pct": 50.0,
+      "games": 10.0,
       "first_turn": {
-        "win_rate": 42.9,
-        "games": 14
+        "win_rate": 50.0,
+        "games": 4
       },
       "second_turn": {
-        "win_rate": 33.3,
+        "win_rate": 83.3,
         "games": 6
       }
     },
     {
-      "disposition": "Disruption",
+      "disposition": "Priority Assets",
       "lists": 1,
-      "play_rate": 10.0,
-      "win_rate": 40.0,
+      "play_rate": 33.3,
+      "win_rate": 0.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
       "games": 5.0,
       "first_turn": {
-        "win_rate": 16.7,
+        "win_rate": 0.0,
         "games": 3
-      },
-      "second_turn": {
-        "win_rate": 75.0,
-        "games": 2
-      }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "lists": 1,
-      "play_rate": 10.0,
-      "win_rate": 0.0,
-      "x0_pct": 0.0,
-      "x1_pct": 0.0,
-      "games": 2.0,
-      "first_turn": {
-        "win_rate": null,
-        "games": 0
       },
       "second_turn": {
         "win_rate": 0.0,
@@ -247,110 +118,9 @@
       }
     }
   ],
-  "disposition_matchups": [
-    {
-      "opponent_disposition": "Purge the Foe",
-      "games": 12,
-      "wins": 6,
-      "win_rate": 54.2,
-      "first_turn": {
-        "win_rate": 58.3,
-        "games": 6
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 6
-      }
-    },
-    {
-      "opponent_disposition": "Priority Assets",
-      "games": 11,
-      "wins": 5,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 8
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 3
-      }
-    },
-    {
-      "opponent_disposition": "Reconnaissance",
-      "games": 11,
-      "wins": 5,
-      "win_rate": 45.5,
-      "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 6
-      }
-    }
-  ],
-  "disposition_cross": [
-    {
-      "disposition": "Priority Assets",
-      "opponent_disposition": "Reconnaissance",
-      "games": 5,
-      "wins": 3,
-      "win_rate": 60.0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Priority Assets",
-      "games": 6,
-      "wins": 4,
-      "win_rate": 66.7,
-      "first_turn": {
-        "win_rate": 75.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 2
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Purge the Foe",
-      "games": 5,
-      "wins": 3,
-      "win_rate": 60.0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 1
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 4
-      }
-    }
-  ],
+  "disposition_matchups": [],
+  "disposition_cross": [],
   "top_players": [
-    {
-      "player_name": "David Perez",
-      "detachment": "Assault Brethren + Marshal'S Household + Tacticus Attack Force",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/foiWV6HMl3rr",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
     {
       "player_name": "Shi Hong",
       "detachment": "Assault Brethren + Ironclad Champions + and Tacticus Attack Force",
@@ -364,76 +134,16 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Samuel Edwards",
-      "detachment": "Ironstorm Spearhead + Marshal'S Household + Tactical Brethren",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/O5vfko8ZXApl",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Lennart Lorenz",
-      "detachment": "Assault Brethren + Ironstorm Spearhead + and Terminator Storm Force",
+      "player_name": "Jakub G\u0119sikowski",
+      "detachment": "Fist of the God-Emperor + Vow-Sworn Crusaders",
       "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/PKmOcPy0GYVB",
+      "list_url": "https://www.bestcoastpairings.com/list/nE8ZSLYfYlxG",
       "source": "bcp",
-      "wins": 2,
+      "wins": 3,
       "losses": 2,
-      "draws": 1,
-      "games": 5,
-      "win_rate": 50.0
-    },
-    {
-      "player_name": "Chris Hamilton",
-      "detachment": "Assault Brethren + Marshal'S Household + Phobos Shadow Force",
-      "disposition": "Disruption",
-      "list_url": "https://www.bestcoastpairings.com/list/pok8GdUCszUS",
-      "source": "bcp",
-      "wins": 1,
-      "losses": 2,
-      "draws": 2,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Oscar H\u00e5kansson",
-      "detachment": "Assault Brethren + Marshal'S Household + Tacticus Attack Force",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/o766Ylv3Piyh",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
       "draws": 0,
       "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Gontran El Korb",
-      "detachment": "Assault Brethren + Gauntlet Task Force + Marshal'S Household",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/2d6FdadAaPAS",
-      "source": "bcp",
-      "wins": 2,
-      "losses": 3,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 40.0
-    },
-    {
-      "player_name": "Stefan Norberg",
-      "detachment": "Assault Brethren + Ironstorm Spearhead + Terminator Storm Force",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/DP6FDoRl3Qui",
-      "source": "bcp",
-      "wins": 1,
-      "losses": 4,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 20.0
+      "win_rate": 60.0
     },
     {
       "player_name": "Alex Lee",
@@ -451,22 +161,6 @@
   "matchups": [],
   "timeline": [
     {
-      "week": "2026-W47",
-      "lists": 8,
-      "games": 37,
-      "win_rate": 50.0,
-      "total_lists": 800,
-      "play_rate": 1.0,
-      "first_turn": {
-        "win_rate": 52.5,
-        "games": 20
-      },
-      "second_turn": {
-        "win_rate": 47.1,
-        "games": 17
-      }
-    },
-    {
       "week": "2026-W48",
       "lists": 2,
       "games": 10,
@@ -479,6 +173,22 @@
       },
       "second_turn": {
         "win_rate": 50.0,
+        "games": 4
+      }
+    },
+    {
+      "week": "2026-W49",
+      "lists": 1,
+      "games": 5,
+      "win_rate": 60.0,
+      "total_lists": 229,
+      "play_rate": 0.4,
+      "first_turn": {
+        "win_rate": 0.0,
+        "games": 1
+      },
+      "second_turn": {
+        "win_rate": 75.0,
         "games": 4
       }
     }

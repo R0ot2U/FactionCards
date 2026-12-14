@@ -1,84 +1,65 @@
 {
   "faction": "Adeptus Mechanicus",
   "slug": "adeptus_mechanicus",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "window_days": 14,
   "event_type": "team",
-  "lists": 30,
-  "games": 150,
-  "play_rate": 2.6,
-  "win_rate": 61.0,
-  "trend_delta": 2.5,
-  "top_detachment": "Cohort Cybernetica + Eradication Cohort",
-  "ci_lower": 53.0,
-  "meta_health": "slightly_over",
-  "x0_pct": 13.3,
-  "x1_pct": 36.7,
-  "tournament_wins": 1,
+  "lists": 17,
+  "games": 85,
+  "play_rate": 3.0,
+  "win_rate": 41.2,
+  "trend_delta": -19.6,
+  "top_detachment": "Cohort Cybernetica + Lords Of The Forge",
+  "ci_lower": 31.3,
+  "meta_health": "strongly_under",
+  "x0_pct": 0.0,
+  "x1_pct": 17.6,
+  "tournament_wins": 0,
   "first_turn": {
-    "win_rate": 61.1,
-    "games": 81
+    "win_rate": 42.5,
+    "games": 40
   },
   "second_turn": {
-    "win_rate": 60.9,
-    "games": 69
+    "win_rate": 40.0,
+    "games": 45
   },
   "detachments": [
     {
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Eradication Cohort",
-      "lists": 15,
-      "games": 75,
-      "play_rate": 50.0,
-      "win_rate": 58.0,
-      "x0_pct": 13.3,
-      "x1_pct": 33.3,
-      "tournament_wins": 1,
-      "first_turn": {
-        "win_rate": 56.2,
-        "games": 40
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 35
-      }
-    },
-    {
       "detachment": "Cohort Cybernetica + Lords Of The Forge",
       "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Lords Of The Forge",
-      "lists": 11,
-      "games": 55,
-      "play_rate": 36.7,
-      "win_rate": 69.1,
-      "x0_pct": 9.1,
-      "x1_pct": 45.5,
+      "lists": 9,
+      "games": 45,
+      "play_rate": 52.9,
+      "win_rate": 51.1,
+      "x0_pct": 0.0,
+      "x1_pct": 22.2,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 70.0,
-        "games": 30
+        "win_rate": 60.0,
+        "games": 20
       },
       "second_turn": {
-        "win_rate": 68.0,
+        "win_rate": 44.0,
         "games": 25
       }
     },
     {
-      "detachment": "Haloscreed Battle Clade",
-      "base_archetype": "Adeptus Mechanicus \u2014 Haloscreed Battle Clade",
-      "lists": 2,
-      "games": 10,
-      "play_rate": 6.7,
-      "win_rate": 50.0,
-      "x0_pct": 50.0,
-      "x1_pct": 0.0,
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica + Eradication Cohort",
+      "lists": 5,
+      "games": 25,
+      "play_rate": 29.4,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "x1_pct": 20.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 6
+        "win_rate": 26.7,
+        "games": 15
       },
       "second_turn": {
-        "win_rate": 50.0,
-        "games": 4
+        "win_rate": 60.0,
+        "games": 10
       }
     },
     {
@@ -86,7 +67,7 @@
       "base_archetype": "Adeptus Mechanicus \u2014 Eradication Cohort",
       "lists": 1,
       "games": 5,
-      "play_rate": 3.3,
+      "play_rate": 5.9,
       "win_rate": 20.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
@@ -101,115 +82,118 @@
       }
     },
     {
-      "detachment": "Cohort Cybernetica",
-      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Cybernetica",
+      "detachment": "Cohort Acquisitus + Eradication Cohort",
+      "base_archetype": "Adeptus Mechanicus \u2014 Cohort Acquisitus + Eradication Cohort",
       "lists": 1,
       "games": 5,
-      "play_rate": 3.3,
-      "win_rate": 80.0,
+      "play_rate": 5.9,
+      "win_rate": 20.0,
       "x0_pct": 0.0,
-      "x1_pct": 100.0,
+      "x1_pct": 0.0,
       "tournament_wins": 0,
       "first_turn": {
-        "win_rate": 75.0,
-        "games": 4
+        "win_rate": 33.3,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 100.0,
-        "games": 1
+        "win_rate": 0.0,
+        "games": 2
       }
     }
   ],
   "dispositions": [
     {
-      "disposition": "Take and Hold",
-      "lists": 15,
-      "play_rate": 50.0,
-      "win_rate": 62.7,
-      "x0_pct": 13.3,
-      "x1_pct": 46.7,
-      "games": 75.0,
+      "disposition": "Priority Assets",
+      "lists": 9,
+      "play_rate": 52.9,
+      "win_rate": 44.4,
+      "x0_pct": 0.0,
+      "x1_pct": 22.2,
+      "games": 45.0,
       "first_turn": {
-        "win_rate": 63.1,
-        "games": 42
+        "win_rate": 57.1,
+        "games": 21
       },
       "second_turn": {
-        "win_rate": 62.1,
-        "games": 33
+        "win_rate": 33.3,
+        "games": 24
       }
     },
     {
-      "disposition": "Priority Assets",
-      "lists": 12,
-      "play_rate": 40.0,
-      "win_rate": 64.2,
-      "x0_pct": 16.7,
-      "x1_pct": 33.3,
-      "games": 60.0,
+      "disposition": "Take and Hold",
+      "lists": 5,
+      "play_rate": 29.4,
+      "win_rate": 40.0,
+      "x0_pct": 0.0,
+      "x1_pct": 20.0,
+      "games": 25.0,
       "first_turn": {
-        "win_rate": 63.6,
-        "games": 33
+        "win_rate": 25.0,
+        "games": 12
       },
       "second_turn": {
-        "win_rate": 64.8,
-        "games": 27
+        "win_rate": 53.8,
+        "games": 13
       }
     },
     {
       "disposition": "Purge the Foe",
-      "lists": 3,
-      "play_rate": 10.0,
+      "lists": 2,
+      "play_rate": 11.8,
       "win_rate": 40.0,
       "x0_pct": 0.0,
       "x1_pct": 0.0,
-      "games": 15.0,
+      "games": 10.0,
       "first_turn": {
-        "win_rate": 33.3,
-        "games": 6
+        "win_rate": 25.0,
+        "games": 4
       },
       "second_turn": {
-        "win_rate": 44.4,
-        "games": 9
+        "win_rate": 50.0,
+        "games": 6
+      }
+    },
+    {
+      "disposition": "Reconnaissance",
+      "lists": 1,
+      "play_rate": 5.9,
+      "win_rate": 20.0,
+      "x0_pct": 0.0,
+      "x1_pct": 0.0,
+      "games": 5.0,
+      "first_turn": {
+        "win_rate": 33.3,
+        "games": 3
+      },
+      "second_turn": {
+        "win_rate": 0.0,
+        "games": 2
       }
     }
   ],
   "disposition_matchups": [
     {
       "opponent_disposition": "Take and Hold",
-      "games": 37,
-      "wins": 18,
-      "win_rate": 48.6,
+      "games": 23,
+      "wins": 9,
+      "win_rate": 39.1,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 24
-      },
-      "second_turn": {
-        "win_rate": 46.2,
+        "win_rate": 38.5,
         "games": 13
-      }
-    },
-    {
-      "opponent_disposition": "Priority Assets",
-      "games": 34,
-      "wins": 19,
-      "win_rate": 57.4,
-      "first_turn": {
-        "win_rate": 53.3,
-        "games": 15
       },
       "second_turn": {
-        "win_rate": 60.5,
-        "games": 19
+        "win_rate": 40.0,
+        "games": 10
       }
     },
     {
-      "opponent_disposition": "Purge the Foe",
-      "games": 33,
-      "wins": 18,
-      "win_rate": 56.1,
+      "opponent_disposition": "Reconnaissance",
+      "games": 19,
+      "wins": 9,
+      "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 57.9,
-        "games": 19
+        "win_rate": 40.0,
+        "games": 5
       },
       "second_turn": {
         "win_rate": 53.6,
@@ -217,31 +201,45 @@
       }
     },
     {
-      "opponent_disposition": "Reconnaissance",
-      "games": 23,
-      "wins": 19,
-      "win_rate": 84.8,
+      "opponent_disposition": "Priority Assets",
+      "games": 19,
+      "wins": 9,
+      "win_rate": 50.0,
       "first_turn": {
-        "win_rate": 87.5,
+        "win_rate": 58.3,
         "games": 12
       },
       "second_turn": {
-        "win_rate": 81.8,
-        "games": 11
+        "win_rate": 35.7,
+        "games": 7
+      }
+    },
+    {
+      "opponent_disposition": "Purge the Foe",
+      "games": 13,
+      "wins": 4,
+      "win_rate": 34.6,
+      "first_turn": {
+        "win_rate": 28.6,
+        "games": 7
+      },
+      "second_turn": {
+        "win_rate": 41.7,
+        "games": 6
       }
     },
     {
       "opponent_disposition": "Disruption",
-      "games": 21,
-      "wins": 15,
-      "win_rate": 71.4,
+      "games": 11,
+      "wins": 2,
+      "win_rate": 22.7,
       "first_turn": {
-        "win_rate": 77.8,
-        "games": 9
+        "win_rate": 33.3,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 66.7,
-        "games": 12
+        "win_rate": 18.8,
+        "games": 8
       }
     }
   ],
@@ -249,12 +247,42 @@
     {
       "disposition": "Priority Assets",
       "opponent_disposition": "Priority Assets",
-      "games": 14,
-      "wins": 8,
-      "win_rate": 60.7,
+      "games": 13,
+      "wins": 7,
+      "win_rate": 57.7,
+      "first_turn": {
+        "win_rate": 62.5,
+        "games": 8
+      },
+      "second_turn": {
+        "win_rate": 50.0,
+        "games": 5
+      }
+    },
+    {
+      "disposition": "Priority Assets",
+      "opponent_disposition": "Take and Hold",
+      "games": 12,
+      "wins": 4,
+      "win_rate": 33.3,
+      "first_turn": {
+        "win_rate": 50.0,
+        "games": 6
+      },
+      "second_turn": {
+        "win_rate": 16.7,
+        "games": 6
+      }
+    },
+    {
+      "disposition": "Priority Assets",
+      "opponent_disposition": "Reconnaissance",
+      "games": 11,
+      "wins": 6,
+      "win_rate": 59.1,
       "first_turn": {
         "win_rate": 66.7,
-        "games": 6
+        "games": 3
       },
       "second_turn": {
         "win_rate": 56.2,
@@ -264,244 +292,55 @@
     {
       "disposition": "Priority Assets",
       "opponent_disposition": "Purge the Foe",
-      "games": 13,
-      "wins": 7,
-      "win_rate": 53.8,
+      "games": 5,
+      "wins": 1,
+      "win_rate": 20.0,
       "first_turn": {
-        "win_rate": 50.0,
-        "games": 8
+        "win_rate": 33.3,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 0.0,
+        "games": 2
       }
     },
     {
-      "disposition": "Priority Assets",
-      "opponent_disposition": "Reconnaissance",
-      "games": 12,
-      "wins": 11,
-      "win_rate": 95.8,
-      "first_turn": {
-        "win_rate": 91.7,
-        "games": 6
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 6
-      }
-    },
-    {
-      "disposition": "Priority Assets",
-      "opponent_disposition": "Disruption",
-      "games": 10,
-      "wins": 7,
-      "win_rate": 70.0,
-      "first_turn": {
-        "win_rate": 80.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    },
-    {
-      "disposition": "Priority Assets",
+      "disposition": "Take and Hold",
       "opponent_disposition": "Take and Hold",
       "games": 10,
       "wins": 4,
-      "win_rate": 45.0,
+      "win_rate": 40.0,
       "first_turn": {
-        "win_rate": 50.0,
+        "win_rate": 28.6,
         "games": 7
       },
       "second_turn": {
-        "win_rate": 33.3,
+        "win_rate": 66.7,
         "games": 3
-      }
-    },
-    {
-      "disposition": "Purge the Foe",
-      "opponent_disposition": "Priority Assets",
-      "games": 6,
-      "wins": 2,
-      "win_rate": 33.3,
-      "first_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 33.3,
-        "games": 3
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Take and Hold",
-      "games": 24,
-      "wins": 12,
-      "win_rate": 52.1,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 17
-      },
-      "second_turn": {
-        "win_rate": 57.1,
-        "games": 7
       }
     },
     {
       "disposition": "Take and Hold",
       "opponent_disposition": "Purge the Foe",
-      "games": 18,
-      "wins": 11,
-      "win_rate": 63.9,
+      "games": 7,
+      "wins": 2,
+      "win_rate": 35.7,
       "first_turn": {
-        "win_rate": 70.0,
-        "games": 10
+        "win_rate": 0.0,
+        "games": 3
       },
       "second_turn": {
-        "win_rate": 56.2,
-        "games": 8
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Priority Assets",
-      "games": 14,
-      "wins": 9,
-      "win_rate": 64.3,
-      "first_turn": {
-        "win_rate": 50.0,
-        "games": 6
-      },
-      "second_turn": {
-        "win_rate": 75.0,
-        "games": 8
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Reconnaissance",
-      "games": 10,
-      "wins": 8,
-      "win_rate": 80.0,
-      "first_turn": {
-        "win_rate": 100.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
-      }
-    },
-    {
-      "disposition": "Take and Hold",
-      "opponent_disposition": "Disruption",
-      "games": 9,
-      "wins": 6,
-      "win_rate": 66.7,
-      "first_turn": {
-        "win_rate": 75.0,
+        "win_rate": 62.5,
         "games": 4
-      },
-      "second_turn": {
-        "win_rate": 60.0,
-        "games": 5
       }
     }
   ],
   "top_players": [
     {
-      "player_name": "Andrew Lewis",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/kvFsSgPGpbSW",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Stefan H\u00e4rle",
-      "detachment": "Haloscreed Battle Clade",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/QHOBuq7oYYFi",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Falco RR",
-      "detachment": "Cohort Cybernetica + Lords Of The Forge",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/lLcyzhoP8whl",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
-    {
-      "player_name": "Quentin Tridon",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/K3bLIjlVAuHk",
-      "source": "bcp",
-      "wins": 5,
-      "losses": 0,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 100.0
-    },
-    {
       "player_name": "Jordan Ceglinski",
       "detachment": "Cohort Cybernetica + Lords Of The Forge",
       "disposition": "Priority Assets",
       "list_url": "https://www.bestcoastpairings.com/list/N6YHEs6qXdih",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 0,
-      "draws": 1,
-      "games": 5,
-      "win_rate": 90.0
-    },
-    {
-      "player_name": "Patricio Campos",
-      "detachment": "Cohort Cybernetica + Lords Of The Forge",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/mOGg4bHqM6bd",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 0,
-      "draws": 1,
-      "games": 5,
-      "win_rate": 90.0
-    },
-    {
-      "player_name": "Emil Eriksson",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/rDLbqGo9U40a",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 0,
-      "draws": 1,
-      "games": 5,
-      "win_rate": 90.0
-    },
-    {
-      "player_name": "Eero Saukkonen",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/JcTQoyzHBtqr",
       "source": "bcp",
       "wins": 4,
       "losses": 0,
@@ -534,86 +373,14 @@
       "win_rate": 80.0
     },
     {
-      "player_name": "Johannes Einemo",
+      "player_name": "Kuba Paluch",
       "detachment": "Cohort Cybernetica + Lords Of The Forge",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/BaChNiZmnwo8",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Malte H\u00f6fs",
-      "detachment": "Cohort Cybernetica + Lords Of The Forge",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/dSQUKvBrwInw",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Carlos Arguello",
-      "detachment": "Cohort Cybernetica",
       "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/YozjlzTBfq93",
+      "list_url": "https://www.bestcoastpairings.com/list/xo3qmExXUK39",
       "source": "bcp",
-      "wins": 4,
+      "wins": 2,
       "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Anric CM",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/zTI30SDOoMID",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Anthony Gauthier",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/Gz5WqswQOSm9",
-      "source": "bcp",
-      "wins": 4,
-      "losses": 1,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 80.0
-    },
-    {
-      "player_name": "Daniel Havard",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Purge the Foe",
-      "list_url": "https://www.bestcoastpairings.com/list/zrNoPQiD9Q36",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
-      "games": 5,
-      "win_rate": 60.0
-    },
-    {
-      "player_name": "Andreas Nauck",
-      "detachment": "Cohort Cybernetica + Eradication Cohort",
-      "disposition": "Take and Hold",
-      "list_url": "https://www.bestcoastpairings.com/list/CRpCQwjvH5J9",
-      "source": "bcp",
-      "wins": 3,
-      "losses": 2,
-      "draws": 0,
+      "draws": 2,
       "games": 5,
       "win_rate": 60.0
     },
@@ -630,10 +397,10 @@
       "win_rate": 60.0
     },
     {
-      "player_name": "Harry Baker",
+      "player_name": "Micha\u0142 Paduch",
       "detachment": "Cohort Cybernetica + Lords Of The Forge",
       "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/rTkV3jbud2xo",
+      "list_url": "https://www.bestcoastpairings.com/list/0LEKWAd09jJu",
       "source": "bcp",
       "wins": 2,
       "losses": 2,
@@ -642,191 +409,225 @@
       "win_rate": 50.0
     },
     {
-      "player_name": "Sam Fisher",
-      "detachment": "Cohort Cybernetica + Lords Of The Forge",
-      "disposition": "Priority Assets",
-      "list_url": "https://www.bestcoastpairings.com/list/BUy7S5G7Quxv",
+      "player_name": "Owen Thomson",
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/bAiC84venQ2K",
       "source": "bcp",
       "wins": 2,
-      "losses": 2,
-      "draws": 1,
+      "losses": 3,
+      "draws": 0,
       "games": 5,
-      "win_rate": 50.0
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Daniel Sanders",
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/n1E1ZwCux248",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Borja \"Bopra\"  Camacho",
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "disposition": "Purge the Foe",
+      "list_url": "https://www.bestcoastpairings.com/list/lxHm9qnOAfxN",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Corey Stawicki",
+      "detachment": "Cohort Cybernetica + Lords Of The Forge",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/lcsyir4dozOM",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Manu Venturi",
+      "detachment": "Cohort Cybernetica + Lords Of The Forge",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/i6b13Xju4EQW",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Obacne Encabo Ruiz",
+      "detachment": "Cohort Cybernetica + Lords Of The Forge",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/o9CZ89ktOFYr",
+      "source": "bcp",
+      "wins": 2,
+      "losses": 3,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 40.0
+    },
+    {
+      "player_name": "Jayden Lim",
+      "detachment": "Eradication Cohort",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/9ZTVrmVXAu1y",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Szymon Czajka",
+      "detachment": "Cohort Acquisitus + Eradication Cohort",
+      "disposition": "Reconnaissance",
+      "list_url": "https://www.bestcoastpairings.com/list/pX0phr3McgFD",
+      "source": "bcp",
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 20.0
+    },
+    {
+      "player_name": "Sam Willoughby",
+      "detachment": "Cohort Cybernetica + Eradication Cohort",
+      "disposition": "Take and Hold",
+      "list_url": "https://www.bestcoastpairings.com/list/QWAd2GVTWKgp",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
+    },
+    {
+      "player_name": "Jose Salvador Castillo",
+      "detachment": "",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/QvaeA2bnEyq9",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
+    },
+    {
+      "player_name": "Manuel Jesus Mart\u00edn Barrera",
+      "detachment": "Cohort Cybernetica + Lords Of The Forge",
+      "disposition": "Priority Assets",
+      "list_url": "https://www.bestcoastpairings.com/list/piAUIzYTbFbD",
+      "source": "bcp",
+      "wins": 0,
+      "losses": 5,
+      "draws": 0,
+      "games": 5,
+      "win_rate": 0.0
     }
   ],
   "matchups": [
     {
       "opponent_faction": "Space Marines (Astartes)",
-      "games": 19,
-      "wins": 8,
-      "win_rate": 44.7,
+      "games": 10,
+      "wins": 4,
+      "win_rate": 40.0,
       "first_turn": {
-        "win_rate": 59.1,
-        "games": 11
+        "win_rate": 50.0,
+        "games": 6
       },
       "second_turn": {
         "win_rate": 25.0,
-        "games": 8
-      }
-    },
-    {
-      "opponent_faction": "Adeptus Custodes",
-      "games": 16,
-      "wins": 8,
-      "win_rate": 53.1,
-      "first_turn": {
-        "win_rate": 28.6,
-        "games": 7
-      },
-      "second_turn": {
-        "win_rate": 72.2,
-        "games": 9
+        "games": 4
       }
     },
     {
       "opponent_faction": "Orks",
-      "games": 11,
-      "wins": 7,
-      "win_rate": 63.6,
-      "first_turn": {
-        "win_rate": 71.4,
-        "games": 7
-      },
-      "second_turn": {
-        "win_rate": 50.0,
-        "games": 4
-      }
-    },
-    {
-      "opponent_faction": "World Eaters",
-      "games": 11,
-      "wins": 5,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 80.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 25.0,
-        "games": 6
-      }
-    },
-    {
-      "opponent_faction": "Death Guard",
-      "games": 9,
-      "wins": 6,
-      "win_rate": 72.2,
-      "first_turn": {
-        "win_rate": 80.0,
-        "games": 5
-      },
-      "second_turn": {
-        "win_rate": 62.5,
-        "games": 4
-      }
-    },
-    {
-      "opponent_faction": "Necrons",
       "games": 8,
-      "wins": 6,
-      "win_rate": 75.0,
+      "wins": 1,
+      "win_rate": 12.5,
       "first_turn": {
-        "win_rate": 60.0,
-        "games": 5
+        "win_rate": 25.0,
+        "games": 4
       },
       "second_turn": {
-        "win_rate": 100.0,
-        "games": 3
+        "win_rate": 0.0,
+        "games": 4
+      }
+    },
+    {
+      "opponent_faction": "T'au Empire",
+      "games": 8,
+      "wins": 4,
+      "win_rate": 56.2,
+      "first_turn": {
+        "win_rate": 25.0,
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 87.5,
+        "games": 4
       }
     },
     {
       "opponent_faction": "Tyranids",
       "games": 7,
-      "wins": 5,
-      "win_rate": 71.4,
+      "wins": 3,
+      "win_rate": 42.9,
       "first_turn": {
         "win_rate": 100.0,
         "games": 1
       },
       "second_turn": {
-        "win_rate": 66.7,
+        "win_rate": 33.3,
         "games": 6
       }
     },
     {
-      "opponent_faction": "T'au Empire",
-      "games": 6,
-      "wins": 5,
-      "win_rate": 83.3,
+      "opponent_faction": "Adeptus Custodes",
+      "games": 7,
+      "wins": 3,
+      "win_rate": 42.9,
       "first_turn": {
-        "win_rate": 75.0,
-        "games": 4
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 2
-      }
-    },
-    {
-      "opponent_faction": "Drukhari",
-      "games": 6,
-      "wins": 5,
-      "win_rate": 83.3,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
-        "win_rate": 100.0,
-        "games": 3
-      }
-    },
-    {
-      "opponent_faction": "Space Wolves",
-      "games": 5,
-      "wins": 2,
-      "win_rate": 50.0,
-      "first_turn": {
-        "win_rate": 66.7,
-        "games": 3
-      },
-      "second_turn": {
         "win_rate": 25.0,
-        "games": 2
+        "games": 4
+      },
+      "second_turn": {
+        "win_rate": 66.7,
+        "games": 3
       }
     },
     {
-      "opponent_faction": "Chaos Knights",
+      "opponent_faction": "Leagues of Votann",
       "games": 5,
-      "wins": 4,
-      "win_rate": 80.0,
+      "wins": 1,
+      "win_rate": 30.0,
       "first_turn": {
-        "win_rate": 100.0,
-        "games": 1
+        "win_rate": null,
+        "games": 0
       },
       "second_turn": {
-        "win_rate": 75.0,
-        "games": 4
+        "win_rate": 30.0,
+        "games": 5
       }
     }
   ],
   "timeline": [
-    {
-      "week": "2026-W47",
-      "lists": 21,
-      "games": 105,
-      "win_rate": 65.7,
-      "total_lists": 800,
-      "play_rate": 2.6,
-      "first_turn": {
-        "win_rate": 71.3,
-        "games": 54
-      },
-      "second_turn": {
-        "win_rate": 59.8,
-        "games": 51
-      }
-    },
     {
       "week": "2026-W48",
       "lists": 9,
@@ -841,6 +642,22 @@
       "second_turn": {
         "win_rate": 63.9,
         "games": 18
+      }
+    },
+    {
+      "week": "2026-W49",
+      "lists": 8,
+      "games": 40,
+      "win_rate": 31.2,
+      "total_lists": 229,
+      "play_rate": 3.5,
+      "first_turn": {
+        "win_rate": 46.2,
+        "games": 13
+      },
+      "second_turn": {
+        "win_rate": 24.1,
+        "games": 27
       }
     }
   ]
